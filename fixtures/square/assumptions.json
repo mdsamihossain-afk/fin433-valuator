@@ -1,0 +1,23 @@
+{
+  "beta": 0.5139,
+  "rf": 0.1039,
+  "rm": 0.1452067073709289,
+  "tax_wacc": 0.225,
+  "tax_fcff": 0.275,
+  "rd": 0.07180108728407804,
+  "gross_debt": 1429079652,
+  "net_debt_fcff": 814539826,
+  "g": 0.0582,
+  "industry_pe": 20.1,
+  "peer_pb": 2.04,
+  "peer_roa": 6.1,
+  "peer_roe": 11.6,
+  "payout": 0.342032549626486,
+  "weights": {
+    "ddm_gordon": 0.3,
+    "ddm_pe": 0.2,
+    "fcff_gordon": 0.05,
+    "fcff_pe": 0.05,
+    "relative": 0.4
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "ddm_gordon": {
+    "low": 125.08,
+    "high": 248.13
+  },
+  "ddm_pe": {
+    "low": 453.56,
+    "high": 632.47
+  },
+  "fcff_gordon": {
+    "low": 831.37,
+    "high": 1274.17
+  },
+  "fcff_pe": {
+    "low": 629.8,
+    "high": 700.48
+  },
+  "relative": {
+    "low": 440.69,
+    "high": 657.65
+  }
+}

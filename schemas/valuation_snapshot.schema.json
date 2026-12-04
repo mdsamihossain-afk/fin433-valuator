@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fin433.local/schemas/valuation_snapshot.schema.json",
+  "title": "FIN433 Canonical Valuation Snapshot",
+  "type": "object",
+  "required": [
+    "meta",
+    "company",
+    "market",
+    "assumptions",
+    "wacc",
+    "methods",
+    "weights",
+    "outputs"
+  ],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["schema_version", "as_of_date", "exchange", "ticker", "job_identity"],
+      "properties": {
+        "schema_version": { "type": "string" },
+        "as_of_date": { "type": "string" },
+        "exchange": { "type": "string" },
+        "ticker": { "type": "string" },
+        "job_identity": { "type": "string" },
+        "upload_snapshot_hash": { "type": "string" },
+        "assumptions_hash": { "type": "string" },
+        "provenance": { "type": "array", "items": { "type": "object" } },
+        "warnings": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "company": { "type": "object" },
+    "market": {
+      "type": "object",
+      "required": ["price", "as_of_date", "shares_outstanding"],
+      "properties": {
+        "price": { "type": "number" },
+        "as_of_date": { "type": "string" },
+        "shares_outstanding": { "type": "number" }
+      }
+    },
+    "assumptions": { "type": "object" },
+    "wacc": {
+      "type": "object",
+      "required": ["cost_of_equity", "wacc", "equity_value", "debt_value"],
+      "properties": {
+        "cost_of_equity": { "type": "number" },
+        "wacc": { "type": "number" },
+        "equity_value": { "type": "number" },
+        "debt_value": { "type": "number" },
+        "weight_equity": { "type": "number" },
+        "weight_debt": { "type": "number" }
+      }
+    },
+    "methods": {
+      "type": "object",
+      "required": ["ddm_gordon", "ddm_pe", "fcff_gordon", "fcff_pe", "relative"],
+      "properties": {
+        "ddm_gordon": { "type": "number" },
+        "ddm_pe": { "type": "number" },
+        "fcff_gordon": { "type": "number" },
+        "fcff_pe": { "type": "number" },
+        "relative": { "type": "number" }
+      }
+    },
+    "weights": {
+      "type": "object",
+      "required": ["ddm_gordon", "ddm_pe", "fcff_gordon", "fcff_pe", "relative"],
+      "description": "Source of truth for weighted IV — Weights_Football sheet"
+    },
+    "outputs": {
+      "type": "object",
+      "required": ["weighted_iv", "market_price", "upside", "recommendation"],
+      "properties": {
+        "weighted_iv": { "type": "number" },
+        "market_price": { "type": "number" },
+        "upside": { "type": "number" },
+        "recommendation": { "type": "string", "enum": ["BUY", "HOLD", "SELL"] }
+      }
+    },
+    "peers": { "type": "object" },
+    "forecast": { "type": "object" },
+    "statements": { "type": "object" },
+    "ratios": { "type": "object" },
+    "football_ranges": { "type": "object" },
+    "relative_inputs": { "type": "object" }
+  }
+}

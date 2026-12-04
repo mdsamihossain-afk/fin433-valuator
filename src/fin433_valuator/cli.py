@@ -1,0 +1,191 @@
+"""CLI: init / validate / run for FIN433 valuation packs."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import shutil
+import sys
+from pathlib import Path
+
+from fin433_valuator import __version__
+from fin433_valuator.engine import run_valuation
+from fin433_valuator.excel_export import export_workbook
+from fin433_valuator.ingest import load_upload_pack
+from fin433_valuator.validate import validate_pack
+
+
+def _package_root() -> Path:
+    return Path(__file__).resolve().parents[2]
+
+
+def _fixtures_square() -> Path:
+    return _package_root() / "fixtures" / "square"
+
+
+def cmd_init(args: argparse.Namespace) -> int:
+    dest = Path(args.dir)
+    dest.mkdir(parents=True, exist_ok=True)
+    src = _fixtures_square()
+    if not src.is_dir():
+        print(f"error: sample fixtures not found at {src}", file=sys.stderr)
+        return 1
+
+    copied = []
+    for path in src.iterdir():
+        if path.is_file():
+            target = dest / path.name
+            if target.exists() and not args.force:
+                print(f"skip (exists): {target}")
+                continue
+            shutil.copy2(path, target)
+            copied.append(target.name)
+
+    print(f"Initialized upload pack in {dest}")
+    print(f"Copied {len(copied)} file(s) from Square sample schema.")
+    print("Edit the JSON/CSV files, then: fin433-valuator validate --uploads", dest)
+    return 0
+
+
+def cmd_validate(args: argparse.Namespace) -> int:
+    try:
+        pack = load_upload_pack(args.uploads)
+    except (OSError, ValueError, FileNotFoundError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+
+    result = validate_pack(pack)
+    for w in result.warnings:
+        print(f"warning: {w}")
+    if result.errors:
+        for e in result.errors:
+            print(f"error: {e}", file=sys.stderr)
+        print("INVALID", file=sys.stderr)
+        return 1
+
+    print("VALID")
+    print(f"  exchange={pack.manifest.get('exchange')} ticker={pack.manifest.get('ticker')}")
+    print(f"  as_of={pack.market.get('as_of_date')} price={pack.market.get('price')}")
+    print(f"  upload_hash={pack.upload_hash}")
+    if result.warnings:
+        print(f"  warnings={len(result.warnings)}")
+    return 0
+
+
+def cmd_run(args: argparse.Namespace) -> int:
+    try:
+        pack = load_upload_pack(args.uploads)
+    except (OSError, ValueError, FileNotFoundError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+
+    result = validate_pack(pack)
+    for w in result.warnings:
+        print(f"warning: {w}")
+    if result.errors:
+        for e in result.errors:
+            print(f"error: {e}", file=sys.stderr)
+        return 1
+
+    snapshot = run_valuation(pack, warnings=result.warnings)
+
+    out_dir = Path(args.out)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    ticker = pack.manifest.get("ticker", "TICKER")
+    as_of = pack.market.get("as_of_date", "asof")
+    json_path = out_dir / f"FIN433-{ticker}-{as_of}-snapshot.json"
+    xlsx_path = out_dir / f"FIN433-{ticker}-{as_of}.xlsx"
+
+    json_path.write_text(json.dumps(snapshot, indent=2), encoding="utf-8")
+    export_workbook(snapshot, xlsx_path)
+
+    outs = snapshot["outputs"]
+    wacc = snapshot["wacc"]["wacc"]
+    print("OK")
+    print(f"  WACC={wacc * 100:.4f}%")
+    print(f"  methods={ {k: round(v, 2) for k, v in snapshot['methods'].items()} }")
+    print(f"  weighted_iv={outs['weighted_iv']:.4f}")
+    print(f"  market={outs['market_price']:.2f}")
+    print(f"  upside={outs['upside'] * 100:.2f}%")
+    print(f"  recommendation={outs['recommendation']}")
+    print(f"  snapshot={json_path}")
+    print(f"  workbook={xlsx_path}")
+
+    if args.check_targets and pack.manifest.get("targets"):
+        targets = pack.manifest["targets"]
+        tol_iv = float(args.iv_tolerance)
+        tol_wacc = float(args.wacc_tolerance)
+        ok = True
+        if "weighted_iv" in targets:
+            delta = abs(outs["weighted_iv"] - float(targets["weighted_iv"]))
+            print(f"  target IV {targets['weighted_iv']} delta={delta:.6f} (tol {tol_iv})")
+            if delta > tol_iv:
+                ok = False
+        if "wacc" in targets:
+            delta = abs(wacc - float(targets["wacc"]))
+            print(f"  target WACC {targets['wacc']} delta={delta:.8f} (tol {tol_wacc})")
+            if delta > tol_wacc:
+                ok = False
+        if not ok:
+            print("TARGET MISS", file=sys.stderr)
+            return 2
+        print("TARGETS OK")
+    return 0
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        prog="fin433-valuator",
+        description="DSE-first, upload-only FIN433 valuation CLI + Excel exporter",
+    )
+    parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
+    sub = parser.add_subparsers(dest="command", required=True)
+
+    p_init = sub.add_parser("init", help="Create a sample upload pack (Square schema)")
+    p_init.add_argument(
+        "--dir",
+        default="uploads",
+        help="Destination directory for sample upload files (default: uploads)",
+    )
+    p_init.add_argument("--force", action="store_true", help="Overwrite existing files")
+    p_init.set_defaults(func=cmd_init)
+
+    p_val = sub.add_parser("validate", help="Validate an upload pack")
+    p_val.add_argument(
+        "--uploads",
+        required=True,
+        help="Directory containing manifest.json + upload files",
+    )
+    p_val.set_defaults(func=cmd_validate)
+
+    p_run = sub.add_parser("run", help="Run valuation and export Excel + JSON snapshot")
+    p_run.add_argument("--uploads", required=True, help="Upload pack directory")
+    p_run.add_argument(
+        "--out",
+        default="out",
+        help="Output directory for xlsx + snapshot JSON (default: out)",
+    )
+    p_run.add_argument(
+        "--check-targets",
+        action="store_true",
+        help="If manifest.targets present, assert IV/WACC within tolerance",
+    )
+    p_run.add_argument("--iv-tolerance", default="0.05", help="IV absolute tolerance (default 0.05)")
+    p_run.add_argument(
+        "--wacc-tolerance",
+        default="0.0005",
+        help="WACC absolute tolerance (default 0.0005)",
+    )
+    p_run.set_defaults(func=cmd_run)
+
+    return parser
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = build_parser()
+    args = parser.parse_args(argv)
+    return int(args.func(args))
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,59 @@
+{
+  "subject_ticker": "SQPH",
+  "peers": [
+    {
+      "ticker": "SQPH",
+      "name": "SQPH",
+      "pe": 8.3,
+      "pb": 1.5,
+      "roa": 17.4,
+      "roe": 18.3,
+      "is_subject": true
+    },
+    {
+      "ticker": "RENATA",
+      "name": "Reneta",
+      "pe": 19.7,
+      "pb": 1.6,
+      "roa": 4.9,
+      "roe": 8.4,
+      "is_subject": false
+    },
+    {
+      "ticker": "ACMELAB",
+      "name": "ACMELAB",
+      "pe": 7.1,
+      "pb": 0.7,
+      "roa": 4.3,
+      "roe": 9.5,
+      "is_subject": false
+    },
+    {
+      "ticker": "BXPHARMA",
+      "name": "BXPHARMA",
+      "pe": 9.0,
+      "pb": 1.1,
+      "roa": 8.9,
+      "roe": 13.4,
+      "is_subject": false
+    },
+    {
+      "ticker": "IBNSINA",
+      "name": "IBNSINA",
+      "pe": 15.1,
+      "pb": 2.5,
+      "roa": 9.4,
+      "roe": 17.8,
+      "is_subject": false
+    },
+    {
+      "ticker": "BEACONPHARMA",
+      "name": "BEACONPHARMA",
+      "pe": 49.6,
+      "pb": 4.3,
+      "roa": 3.0,
+      "roe": 8.9,
+      "is_subject": false
+    }
+  ]
+}

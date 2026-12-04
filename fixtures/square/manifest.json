@@ -1,0 +1,22 @@
+{
+  "exchange": "DSE",
+  "ticker": "SQURPHARMA",
+  "as_of_date": "2025-09-06",
+  "files": {
+    "company": "company.json",
+    "market": "market.json",
+    "assumptions": "assumptions.json",
+    "peers": "peers.json",
+    "relative": "relative.json",
+    "forecast": "forecast.json",
+    "income_statement": "income_statement.csv",
+    "balance_sheet": "balance_sheet.csv",
+    "ratios": "ratios.json",
+    "football_ranges": "football_ranges.json"
+  },
+  "targets": {
+    "wacc": 0.124626,
+    "weighted_iv": 459.06,
+    "market_price": 221.7
+  }
+}
