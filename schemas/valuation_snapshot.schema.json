@@ -78,6 +78,19 @@
         "recommendation": { "type": "string", "enum": ["BUY", "HOLD", "SELL"] }
       }
     },
+    "standards": {
+      "type": "object",
+      "required": ["decision_grade", "confidence_label", "checks", "unresolved_blockers"],
+      "properties": {
+        "decision_grade": { "type": "boolean" },
+        "confidence_label": { "type": "string", "enum": ["high", "medium", "low"] },
+        "checks": { "type": "array", "items": { "type": "object" } },
+        "unresolved_blockers": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": "array", "items": { "type": "string" } },
+        "source_hierarchy": { "type": "array", "items": { "type": "string" } },
+        "source_notes": { "type": "array", "items": { "type": "object" } }
+      }
+    },
     "peers": { "type": "object" },
     "forecast": { "type": "object" },
     "statements": { "type": "object" },

@@ -1,10 +1,15 @@
 # fin433-valuator
 
-DSE-first, upload-only CLI that turns a FIN433 upload pack into a locked valuation snapshot (JSON) and a 10-sheet Excel workbook with live formulas.
+CLI-first valuation scaffold that turns a structured upload pack into:
+- a locked valuation snapshot (JSON),
+- a 10-sheet Excel workbook with live formulas,
+- and a standards block for decision-grade gating.
 
-Pilot golden path: **Square Pharmaceuticals (`SQURPHARMA` / SQPH)** → weighted IV **≈ 459.06** vs market **221.70**, WACC **≈ 12.46%**.
+Supported workflows:
+- **DSE upload-first** (original FIN433 path)
+- **US workflow mode** using **Yahoo Finance + SEC CompanyFacts** bootstrap (`fetch-us`)
 
-## Locked v1 decisions
+## DSE locked v1 decisions
 
 | Decision | Choice |
 | --- | --- |
@@ -34,11 +39,19 @@ python -m pip install -e ".[dev]"
 # sample upload schema (Square fixture copy)
 python -m fin433_valuator init --dir uploads
 
+# sample upload schema (US demo)
+python -m fin433_valuator init --mode us --dir uploads-us
+
 # validate uploads
 python -m fin433_valuator validate --uploads fixtures/square
 
 # run → JSON snapshot + Excel
 python -m fin433_valuator run --uploads fixtures/square --out out --check-targets
+
+# US workflow bootstrap from Yahoo + SEC (with demo fallback if fetch fails)
+python -m fin433_valuator fetch-us --ticker AAPL --dir fixtures/us_aapl
+python -m fin433_valuator validate --uploads fixtures/us_aapl
+python -m fin433_valuator run --uploads fixtures/us_aapl --out out
 ```
 
 Equivalent entrypoint after install: `fin433-valuator …`.
@@ -59,6 +72,7 @@ Directory with `manifest.json` plus role files:
 | balance_sheet | `balance_sheet.csv` or `.xlsx` | yes |
 | ratios | `ratios.json` | optional |
 | football_ranges | `football_ranges.json` | optional |
+| provenance | `provenance.json` | optional but strongly recommended |
 
 See `fixtures/square/` for a complete exemplar and `schemas/` for JSON shapes.
 
@@ -82,6 +96,31 @@ See `fixtures/square/` for a complete exemplar and `schemas/` for JSON shapes.
 }
 ```
 
+### Standards metadata in `manifest.json` (recommended)
+
+```json
+{
+  "standards": {
+    "source_hierarchy": ["exchange", "sec_filing", "company_audited_report", "secondary_data_vendor", "manual_estimate"],
+    "required_fields": {
+      "market": ["price", "as_of_date", "shares_outstanding"],
+      "assumptions": ["beta", "rf", "rm", "rd", "tax_wacc", "g"],
+      "relative": ["q1_eps", "q2_eps", "q3_eps", "fy_eps"]
+    },
+    "source_notes": [
+      { "source_type": "sec_filing", "name": "SEC CompanyFacts", "detail": "Historical fundamentals" }
+    ]
+  }
+}
+```
+
+The run snapshot now includes:
+- `standards.decision_grade` (true/false)
+- `standards.confidence_label` (high/medium/low)
+- `standards.checks[]`
+- `standards.unresolved_blockers[]`
+- `standards.source_notes[]`
+
 ## Excel sheet contract
 
 1. `Cover_Assumptions`
@@ -104,10 +143,21 @@ python -m pytest -q
 ```
 
 Square golden asserts weighted IV within **0.05** of **459.06** and WACC within **0.0005** of **12.4626%**.
+US smoke fixture test asserts command flow and standards metadata presence.
 
-## Out of scope (this MVP)
+## US decision-grade checklist template
 
-Vendor/scraped market APIs, non-DSE first-class support, web UI / Excel add-in, report/slides export (next phase after Excel parity).
+Template path:
+
+`docs/us-decision-grade-checklist-template.md`
+
+Use this to enforce source hierarchy, timestamp lock, contradiction checks, confidence labels, and publication gate.
+
+## Limitations
+
+- `fetch-us` is a bootstrap path; it can still include estimates when upstream fields are unavailable.
+- Decision-grade output requires all hard blockers closed (see checklist + standards block in snapshot).
+- Web UI / Excel add-in / report-slide automation are out of scope here.
 
 ## Reference originals
 

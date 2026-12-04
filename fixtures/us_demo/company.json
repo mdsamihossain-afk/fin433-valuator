@@ -1,0 +1,8 @@
+{
+  "name": "USDEMO Demo Corp",
+  "ticker": "USDEMO",
+  "ticker_short": "USDEMO",
+  "exchange": "US",
+  "currency": "USD",
+  "course": "FIN433"
+}
