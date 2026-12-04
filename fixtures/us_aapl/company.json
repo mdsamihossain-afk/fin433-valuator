@@ -1,0 +1,8 @@
+{
+  "name": "AAPL Demo Corp",
+  "ticker": "AAPL",
+  "ticker_short": "AAPL",
+  "exchange": "US",
+  "currency": "USD",
+  "course": "FIN433"
+}

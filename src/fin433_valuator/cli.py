@@ -12,6 +12,7 @@ from fin433_valuator import __version__
 from fin433_valuator.engine import run_valuation
 from fin433_valuator.excel_export import export_workbook
 from fin433_valuator.ingest import load_upload_pack
+from fin433_valuator.us_workflow import build_us_fixture
 from fin433_valuator.validate import validate_pack
 
 
@@ -23,10 +24,17 @@ def _fixtures_square() -> Path:
     return _package_root() / "fixtures" / "square"
 
 
+def _fixtures_us_demo() -> Path:
+    return _package_root() / "fixtures" / "us_demo"
+
+
 def cmd_init(args: argparse.Namespace) -> int:
     dest = Path(args.dir)
     dest.mkdir(parents=True, exist_ok=True)
-    src = _fixtures_square()
+    if args.mode == "us":
+        src = _fixtures_us_demo()
+    else:
+        src = _fixtures_square()
     if not src.is_dir():
         print(f"error: sample fixtures not found at {src}", file=sys.stderr)
         return 1
@@ -42,8 +50,31 @@ def cmd_init(args: argparse.Namespace) -> int:
             copied.append(target.name)
 
     print(f"Initialized upload pack in {dest}")
-    print(f"Copied {len(copied)} file(s) from Square sample schema.")
+    print(f"Copied {len(copied)} file(s) from {'US demo' if args.mode == 'us' else 'Square'} sample schema.")
     print("Edit the JSON/CSV files, then: fin433-valuator validate --uploads", dest)
+    return 0
+
+
+def cmd_fetch_us(args: argparse.Namespace) -> int:
+    dest = Path(args.dir)
+    try:
+        result = build_us_fixture(
+            ticker=args.ticker,
+            out_dir=dest,
+            as_of_date=args.as_of,
+            use_demo_on_error=not args.no_demo_fallback,
+        )
+    except Exception as exc:
+        print(f"error: failed to build US fixture: {exc}", file=sys.stderr)
+        return 1
+
+    print("US FIXTURE READY")
+    print(f"  ticker={args.ticker.upper()}")
+    print(f"  dir={result.fixture_dir}")
+    print(f"  used_live_data={result.used_live_data}")
+    for note in result.notes:
+        print(f"  note={note}")
+    print(f"  next: fin433-valuator validate --uploads {result.fixture_dir}")
     return 0
 
 
@@ -101,6 +132,7 @@ def cmd_run(args: argparse.Namespace) -> int:
 
     outs = snapshot["outputs"]
     wacc = snapshot["wacc"]["wacc"]
+    standards = snapshot.get("standards", {})
     print("OK")
     print(f"  WACC={wacc * 100:.4f}%")
     print(f"  methods={ {k: round(v, 2) for k, v in snapshot['methods'].items()} }")
@@ -108,6 +140,11 @@ def cmd_run(args: argparse.Namespace) -> int:
     print(f"  market={outs['market_price']:.2f}")
     print(f"  upside={outs['upside'] * 100:.2f}%")
     print(f"  recommendation={outs['recommendation']}")
+    if standards:
+        print(f"  decision_grade={standards.get('decision_grade')}")
+        print(f"  confidence={standards.get('confidence_label')}")
+        if standards.get("unresolved_blockers"):
+            print(f"  blockers={standards.get('unresolved_blockers')}")
     print(f"  snapshot={json_path}")
     print(f"  workbook={xlsx_path}")
 
@@ -141,14 +178,39 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     sub = parser.add_subparsers(dest="command", required=True)
 
-    p_init = sub.add_parser("init", help="Create a sample upload pack (Square schema)")
+    p_init = sub.add_parser("init", help="Create a sample upload pack (Square or US demo schema)")
     p_init.add_argument(
         "--dir",
         default="uploads",
         help="Destination directory for sample upload files (default: uploads)",
     )
+    p_init.add_argument(
+        "--mode",
+        choices=["dse", "us"],
+        default="dse",
+        help="Sample pack mode: dse (Square) or us (Yahoo+SEC-ready demo)",
+    )
     p_init.add_argument("--force", action="store_true", help="Overwrite existing files")
     p_init.set_defaults(func=cmd_init)
+
+    p_fetch = sub.add_parser("fetch-us", help="Build a US fixture using Yahoo Finance + SEC CompanyFacts")
+    p_fetch.add_argument("--ticker", required=True, help="US ticker symbol, e.g., AAPL")
+    p_fetch.add_argument(
+        "--dir",
+        required=True,
+        help="Output fixture directory (manifest + files will be written here)",
+    )
+    p_fetch.add_argument(
+        "--as-of",
+        default=None,
+        help="Locked valuation date YYYY-MM-DD (optional; defaults in builder)",
+    )
+    p_fetch.add_argument(
+        "--no-demo-fallback",
+        action="store_true",
+        help="Fail instead of writing demo fixture when network/data fetch fails",
+    )
+    p_fetch.set_defaults(func=cmd_fetch_us)
 
     p_val = sub.add_parser("validate", help="Validate an upload pack")
     p_val.add_argument(
