@@ -78,7 +78,29 @@
         "recommendation": { "type": "string", "enum": ["BUY", "HOLD", "SELL"] }
       }
     },
+    "standards": {
+      "type": "object",
+      "required": ["decision_grade", "confidence_label", "checks", "unresolved_blockers"],
+      "properties": {
+        "decision_grade": { "type": "boolean" },
+        "confidence_label": { "type": "string", "enum": ["high", "medium", "low"] },
+        "checks": { "type": "array", "items": { "type": "object" } },
+        "unresolved_blockers": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": "array", "items": { "type": "string" } },
+        "source_hierarchy": { "type": "array", "items": { "type": "string" } },
+        "source_notes": { "type": "array", "items": { "type": "object" } }
+      }
+    },
     "peers": { "type": "object" },
+    "peer_decision_diff": {
+      "type": "object",
+      "description": "Subject vs top peers relative BUY/HOLD/SELL positioning; does not override decision_grade",
+      "properties": {
+        "relative_positioning": { "type": "string", "enum": ["BUY", "HOLD", "SELL"] },
+        "composite_standing_0_to_1": { "type": "number" },
+        "source": { "type": "string" }
+      }
+    },
     "forecast": { "type": "object" },
     "statements": { "type": "object" },
     "ratios": { "type": "object" },

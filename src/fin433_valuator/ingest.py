@@ -37,6 +37,7 @@ class UploadPack:
     balance_sheet: list[list[Any]]
     ratios: dict[str, Any] = field(default_factory=dict)
     football_ranges: dict[str, Any] = field(default_factory=dict)
+    extra_metadata: dict[str, Any] = field(default_factory=dict)
     provenance: list[dict[str, Any]] = field(default_factory=list)
     upload_hash: str = ""
 
@@ -121,6 +122,15 @@ def load_upload_pack(uploads_dir: Path | str) -> UploadPack:
 
     optional_ratios = resolved.get("ratios")
     optional_football = resolved.get("football_ranges")
+    optional_provenance = resolved.get("provenance")
+    optional_reconciliation = resolved.get("reconciliation")
+    optional_standards = manifest.get("standards") if isinstance(manifest.get("standards"), dict) else {}
+
+    extra_metadata: dict[str, Any] = {"standards": optional_standards}
+    if optional_provenance:
+        extra_metadata["provenance_file"] = _read_json(optional_provenance)
+    if optional_reconciliation:
+        extra_metadata["reconciliation"] = _read_json(optional_reconciliation)
 
     pack = UploadPack(
         root=root,
@@ -135,6 +145,7 @@ def load_upload_pack(uploads_dir: Path | str) -> UploadPack:
         balance_sheet=_read_table(resolved["balance_sheet"]),
         ratios=_read_json(optional_ratios) if optional_ratios else {},
         football_ranges=_read_json(optional_football) if optional_football else {},
+        extra_metadata=extra_metadata,
         provenance=provenance,
         upload_hash=digest.hexdigest()[:16],
     )

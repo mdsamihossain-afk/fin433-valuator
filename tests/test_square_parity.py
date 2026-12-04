@@ -70,6 +70,7 @@ def test_excel_sheet_contract(square_pack, tmp_path):
         "Relative",
         "Weights_Football",
         "Ratios",
+        "Peer_Diff",
     ]
     assert wb.sheetnames == expected
     # Live formulas on key cells

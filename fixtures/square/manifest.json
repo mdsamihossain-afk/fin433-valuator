@@ -12,7 +12,40 @@
     "income_statement": "income_statement.csv",
     "balance_sheet": "balance_sheet.csv",
     "ratios": "ratios.json",
-    "football_ranges": "football_ranges.json"
+    "football_ranges": "football_ranges.json",
+    "provenance": "provenance.json"
+  },
+  "standards": {
+    "source_hierarchy": [
+      "exchange",
+      "company_audited_report",
+      "company_interim_report",
+      "regulator",
+      "secondary_data_vendor",
+      "manual_estimate"
+    ],
+    "required_fields": {
+      "market": ["price", "as_of_date", "shares_outstanding"],
+      "assumptions": ["beta", "rf", "rm", "rd", "tax_wacc", "g"],
+      "relative": ["q1_eps", "q2_eps", "q3_eps", "fy_eps"]
+    },
+    "source_notes": [
+      {
+        "source_type": "exchange",
+        "name": "DSE price lock",
+        "detail": "SQURPHARMA market price, shares, and 52-week range locked as-of 2025-09-06"
+      },
+      {
+        "source_type": "company_audited_report",
+        "name": "Square Pharmaceuticals audited/interim pack",
+        "detail": "Income statement, balance sheet, forecast bridge, and assumption anchors from course upload pack"
+      },
+      {
+        "source_type": "exchange",
+        "name": "DSE peer snapshot",
+        "detail": "Peer PE/PB/ROA/ROE with subject excluded from averages"
+      }
+    ]
   },
   "targets": {
     "wacc": 0.124626,

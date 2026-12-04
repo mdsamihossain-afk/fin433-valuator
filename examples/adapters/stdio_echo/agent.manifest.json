@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "id": "stdio-echo-qual",
+  "display_name": "Stdio echo qualitative fixture agent",
+  "transport": "stdio",
+  "command": ["python", "-m", "fin433_valuator.agents.stdio_echo"],
+  "cwd": null,
+  "capabilities": ["qualitative", "citation_check", "reddit_context"],
+  "env_passthrough": [],
+  "timeout_sec": 30,
+  "max_output_bytes": 1048576,
+  "egress": {
+    "mode": "deny",
+    "allowlist": []
+  },
+  "sandbox": {
+    "network": "none",
+    "fs_read": ["$JOB_DIR"],
+    "fs_write": ["$AGENT_SCRATCH"]
+  },
+  "model_default": "echo-fixture",
+  "prompt_version": "qual-v1.0"
+}

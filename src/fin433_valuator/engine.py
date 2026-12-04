@@ -7,6 +7,8 @@ import json
 from typing import Any
 
 from fin433_valuator.ingest import UploadPack
+from fin433_valuator.peer_diff import compute_peer_decision_diff
+from fin433_valuator.standards import evaluate_standards
 
 
 SCHEMA_VERSION = "1.0.0"
@@ -325,6 +327,12 @@ def run_valuation(pack: UploadPack, warnings: list[str] | None = None) -> dict[s
             "averages_excl_subject": peer_avgs,
             "industry_pe_used": industry_pe,
         },
+        "peer_decision_diff": compute_peer_decision_diff(
+            pack.peers,
+            str(subject),
+            top_n=5,
+            source_label="upload_peers",
+        ),
         "forecast": pack.forecast,
         "relative_inputs": {
             **pack.relative,
@@ -342,4 +350,18 @@ def run_valuation(pack: UploadPack, warnings: list[str] | None = None) -> dict[s
         "ratios": pack.ratios,
         "football_ranges": pack.football_ranges,
     }
+    standards = evaluate_standards(pack, snapshot)
+    snapshot["standards"] = {
+        "decision_grade": standards.decision_grade,
+        "confidence_label": standards.confidence_label,
+        "checks": standards.checks,
+        "unresolved_blockers": standards.unresolved_blockers,
+        "notes": standards.notes,
+        "source_hierarchy": pack.manifest.get("standards", {}).get("source_hierarchy", []),
+        "source_notes": pack.manifest.get("standards", {}).get("source_notes", []),
+    }
+    if isinstance(pack.extra_metadata.get("provenance_file"), dict):
+        snapshot["standards"]["provenance_file"] = pack.extra_metadata["provenance_file"]
+    if isinstance(pack.extra_metadata.get("reconciliation"), dict):
+        snapshot["standards"]["reconciliation"] = pack.extra_metadata["reconciliation"]
     return snapshot

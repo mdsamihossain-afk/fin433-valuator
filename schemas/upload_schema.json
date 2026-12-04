@@ -41,6 +41,26 @@
         "weighted_iv": { "type": "number" },
         "market_price": { "type": "number" }
       }
+    },
+    "standards": {
+      "type": "object",
+      "properties": {
+        "source_hierarchy": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "required_fields": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        },
+        "source_notes": {
+          "type": "array",
+          "items": { "type": "object" }
+        }
+      }
     }
   },
   "additionalProperties": true
