@@ -39,3 +39,7 @@ python -m fin433_valuator agent register --manifest examples/adapters/openai_htt
 3. Peer relative BUY/HOLD/SELL never overrides absolute IV recommendation or `decision_grade`.
 4. Agent hook MVP: stdio echo + HTTP allowlist contract + builtin Reddit; deeper Ollama/Cursor adapters remain plan roadmap.
 5. This branch is based on `cursor/us-yahoo-standards-f5f6` (US Yahoo/SEC + standards) until that lands on `master`.
+
+## PR
+
+https://github.com/mdsamihossain-afk/fin433-valuator/pull/2
