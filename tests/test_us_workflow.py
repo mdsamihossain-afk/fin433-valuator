@@ -45,6 +45,7 @@ def test_us_demo_fixture_and_standards(tmp_path: Path):
         "Relative",
         "Weights_Football",
         "Ratios",
+        "Peer_Diff",
     ]
     # Ensure standards metadata survives JSON serialization path
     snap_path = tmp_path / "snap.json"

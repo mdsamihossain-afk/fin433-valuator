@@ -1,4 +1,4 @@
-"""CLI: init / validate / run for FIN433 valuation packs."""
+"""CLI: init / validate / run / agent for FIN433 valuation packs."""
 
 from __future__ import annotations
 
@@ -9,9 +9,17 @@ import sys
 from pathlib import Path
 
 from fin433_valuator import __version__
+from fin433_valuator.agents.host import (
+    accept_proposals,
+    invoke_agent,
+    list_agents,
+    register_agent,
+    reject_proposals,
+)
 from fin433_valuator.engine import run_valuation
 from fin433_valuator.excel_export import export_workbook
 from fin433_valuator.ingest import load_upload_pack
+from fin433_valuator.peer_diff import compute_peer_decision_diff, enrich_peers_from_yahoo
 from fin433_valuator.us_workflow import build_us_fixture
 from fin433_valuator.validate import validate_pack
 
@@ -118,7 +126,29 @@ def cmd_run(args: argparse.Namespace) -> int:
             print(f"error: {e}", file=sys.stderr)
         return 1
 
+    peer_source = "upload_peers"
+    if getattr(args, "refresh_peers", False):
+        rows = list(pack.peers.get("peers") or [])
+        enriched, notes = enrich_peers_from_yahoo(rows)
+        pack.peers = {**pack.peers, "peers": enriched}
+        peer_source = "upload_peers+yahoo_public"
+        for n in notes:
+            result.warnings.append(n)
+            print(f"warning: {n}")
+
     snapshot = run_valuation(pack, warnings=result.warnings)
+    # Recompute peer diff with accurate source label after optional Yahoo enrich
+    subject = (
+        pack.peers.get("subject_ticker")
+        or pack.company.get("ticker_short")
+        or pack.company.get("ticker")
+    )
+    snapshot["peer_decision_diff"] = compute_peer_decision_diff(
+        pack.peers,
+        str(subject),
+        top_n=int(getattr(args, "peer_top_n", 5) or 5),
+        source_label=peer_source,
+    )
 
     out_dir = Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -133,6 +163,7 @@ def cmd_run(args: argparse.Namespace) -> int:
     outs = snapshot["outputs"]
     wacc = snapshot["wacc"]["wacc"]
     standards = snapshot.get("standards", {})
+    pdiff = snapshot.get("peer_decision_diff") or {}
     print("OK")
     print(f"  WACC={wacc * 100:.4f}%")
     print(f"  methods={ {k: round(v, 2) for k, v in snapshot['methods'].items()} }")
@@ -140,6 +171,7 @@ def cmd_run(args: argparse.Namespace) -> int:
     print(f"  market={outs['market_price']:.2f}")
     print(f"  upside={outs['upside'] * 100:.2f}%")
     print(f"  recommendation={outs['recommendation']}")
+    print(f"  peer_relative={pdiff.get('relative_positioning')}")
     if standards:
         print(f"  decision_grade={standards.get('decision_grade')}")
         print(f"  confidence={standards.get('confidence_label')}")
@@ -147,6 +179,23 @@ def cmd_run(args: argparse.Namespace) -> int:
             print(f"  blockers={standards.get('unresolved_blockers')}")
     print(f"  snapshot={json_path}")
     print(f"  workbook={xlsx_path}")
+
+    if getattr(args, "reddit_context", False):
+        query = args.reddit_query or f"{ticker} stock"
+        try:
+            inv = invoke_agent(
+                agent_id="builtin-reddit-public",
+                capability="reddit_context",
+                out_dir=out_dir,
+                snapshot=snapshot,
+                use_builtin_reddit=True,
+                extra={"query": query, "limit": int(args.reddit_limit)},
+            )
+            print(f"  reddit_context={out_dir / 'qualitative' / 'reddit_context.json'}")
+            print(f"  agent_run={inv['run_dir']}")
+            print("  note=Reddit context is qualitative only; decision_grade unchanged")
+        except Exception as exc:
+            print(f"warning: reddit context skipped: {exc}")
 
     if args.check_targets and pack.manifest.get("targets"):
         targets = pack.manifest["targets"]
@@ -167,6 +216,104 @@ def cmd_run(args: argparse.Namespace) -> int:
             print("TARGET MISS", file=sys.stderr)
             return 2
         print("TARGETS OK")
+    return 0
+
+
+def cmd_agent_register(args: argparse.Namespace) -> int:
+    try:
+        dest = register_agent(args.manifest, project_root=_package_root())
+    except (OSError, ValueError, json.JSONDecodeError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+    print(f"REGISTERED {dest}")
+    return 0
+
+
+def cmd_agent_list(args: argparse.Namespace) -> int:
+    agents = list_agents(project_root=_package_root())
+    if not agents:
+        print("No agents registered (also available: builtin-reddit-public)")
+        return 0
+    for a in agents:
+        print(f"{a['id']}\t{a.get('transport')}\t{','.join(a.get('capabilities') or [])}\t{a.get('path')}")
+    print("builtin-reddit-public\tbuiltin\treddit_context,qualitative\t(built-in free Reddit search)")
+    return 0
+
+
+def cmd_agent_invoke(args: argparse.Namespace) -> int:
+    snapshot = None
+    if args.snapshot:
+        snapshot = json.loads(Path(args.snapshot).read_text(encoding="utf-8"))
+    elif args.job:
+        snap_candidates = list(Path(args.job).glob("*-snapshot.json"))
+        if snap_candidates:
+            snapshot = json.loads(snap_candidates[0].read_text(encoding="utf-8"))
+    out_dir = Path(args.out)
+    extra = {}
+    if args.query:
+        extra["query"] = args.query
+    if args.limit:
+        extra["limit"] = args.limit
+    use_builtin = args.agent in {"builtin-reddit-public", "reddit-public"}
+    try:
+        result = invoke_agent(
+            agent_id=args.agent,
+            capability=args.capability,
+            out_dir=out_dir,
+            snapshot=snapshot,
+            project_root=_package_root(),
+            extra=extra or None,
+            use_builtin_reddit=use_builtin,
+        )
+    except Exception as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+    print("INVOKED")
+    print(f"  invoke_id={result['invoke_id']}")
+    print(f"  run_dir={result['run_dir']}")
+    print(f"  status={result['response'].get('status')}")
+    print("  note=Proposals pending accept; cannot mutate decision_grade")
+    return 0
+
+
+def cmd_agent_review(args: argparse.Namespace) -> int:
+    run_dir = Path(args.run_dir) if args.run_dir else None
+    if args.run_id and args.out:
+        run_dir = Path(args.out) / "agent" / "runs" / args.run_id
+    if run_dir is None:
+        print("error: provide --run-dir or --run-id with --out", file=sys.stderr)
+        return 1
+    review_path = run_dir / "review.json"
+    if not review_path.is_file():
+        print(f"error: missing {review_path}", file=sys.stderr)
+        return 1
+    print(review_path.read_text(encoding="utf-8"))
+    return 0
+
+
+def cmd_agent_accept(args: argparse.Namespace) -> int:
+    run_dir = Path(args.run_dir) if args.run_dir else Path(args.out) / "agent" / "runs" / args.run_id
+    items = None if args.items == "all" else [x.strip() for x in args.items.split(",") if x.strip()]
+    try:
+        review = accept_proposals(run_dir, items)
+    except Exception as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+    print("ACCEPTED (qualitative sidecar scope only)")
+    print(json.dumps(review, indent=2))
+    return 0
+
+
+def cmd_agent_reject(args: argparse.Namespace) -> int:
+    run_dir = Path(args.run_dir) if args.run_dir else Path(args.out) / "agent" / "runs" / args.run_id
+    items = None if args.items == "all" else [x.strip() for x in args.items.split(",") if x.strip()]
+    try:
+        review = reject_proposals(run_dir, items, reason=args.reason or "")
+    except Exception as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+    print("REJECTED")
+    print(json.dumps(review, indent=2))
     return 0
 
 
@@ -238,7 +385,77 @@ def build_parser() -> argparse.ArgumentParser:
         default="0.0005",
         help="WACC absolute tolerance (default 0.0005)",
     )
+    p_run.add_argument(
+        "--refresh-peers",
+        action="store_true",
+        help="Best-effort Yahoo public enrich of peer PE/PB/ROA/ROE before peer-diff",
+    )
+    p_run.add_argument(
+        "--peer-top-n",
+        default="5",
+        help="Top N peers for decision-diff comparison (default 5)",
+    )
+    p_run.add_argument(
+        "--reddit-context",
+        action="store_true",
+        help="Optional: fetch public Reddit search context via builtin agent hook (qualitative only)",
+    )
+    p_run.add_argument(
+        "--reddit-query",
+        default=None,
+        help="Override Reddit search query (default: <ticker> stock)",
+    )
+    p_run.add_argument(
+        "--reddit-limit",
+        default="8",
+        help="Max Reddit hits to store (default 8)",
+    )
     p_run.set_defaults(func=cmd_run)
+
+    p_agent = sub.add_parser("agent", help="Optional user AI agent hooks (stdio / OpenAI HTTP)")
+    agent_sub = p_agent.add_subparsers(dest="agent_command", required=True)
+
+    p_reg = agent_sub.add_parser("register", help="Register agent.manifest.json (HTTP requires allowlist)")
+    p_reg.add_argument("--manifest", required=True, help="Path to agent.manifest.json")
+    p_reg.set_defaults(func=cmd_agent_register)
+
+    p_list = agent_sub.add_parser("list", help="List registered agents")
+    p_list.set_defaults(func=cmd_agent_list)
+
+    p_inv = agent_sub.add_parser("invoke", help="Invoke an agent capability against a job/snapshot")
+    p_inv.add_argument("--agent", required=True, help="Agent id (or builtin-reddit-public)")
+    p_inv.add_argument(
+        "--capability",
+        required=True,
+        choices=["qualitative", "missing_inputs", "citation_check", "reddit_context"],
+    )
+    p_inv.add_argument("--out", required=True, help="Job/output directory for agent/runs artifacts")
+    p_inv.add_argument("--snapshot", default=None, help="Path to valuation snapshot JSON")
+    p_inv.add_argument("--job", default=None, help="Job/out dir containing *-snapshot.json")
+    p_inv.add_argument("--query", default=None, help="Optional query (reddit_context)")
+    p_inv.add_argument("--limit", default=None, type=int, help="Optional hit limit (reddit_context)")
+    p_inv.set_defaults(func=cmd_agent_invoke)
+
+    p_rev = agent_sub.add_parser("review", help="Show pending proposals for an invoke")
+    p_rev.add_argument("--run-dir", default=None, help="Path to agent/runs/<invoke_id>")
+    p_rev.add_argument("--run-id", default=None, help="Invoke id (use with --out)")
+    p_rev.add_argument("--out", default=None, help="Job out dir when using --run-id")
+    p_rev.set_defaults(func=cmd_agent_review)
+
+    p_acc = agent_sub.add_parser("accept", help="Accept qualitative proposals into sidecar only")
+    p_acc.add_argument("--run-dir", default=None)
+    p_acc.add_argument("--run-id", default=None)
+    p_acc.add_argument("--out", default=None)
+    p_acc.add_argument("--items", default="all", help="Comma ids or 'all'")
+    p_acc.set_defaults(func=cmd_agent_accept)
+
+    p_rej = agent_sub.add_parser("reject", help="Reject proposals")
+    p_rej.add_argument("--run-dir", default=None)
+    p_rej.add_argument("--run-id", default=None)
+    p_rej.add_argument("--out", default=None)
+    p_rej.add_argument("--items", default="all")
+    p_rej.add_argument("--reason", default="")
+    p_rej.set_defaults(func=cmd_agent_reject)
 
     return parser
 

@@ -133,8 +133,25 @@ The run snapshot now includes:
 8. `Relative`
 9. `Weights_Football`
 10. `Ratios`
+11. `Peer_Diff` — subject vs top peers; relative BUY/HOLD/SELL (does not override IV recommendation or decision-grade)
 
 Orange cells = locked inputs; green cells = formulas.
+
+## Peer decision-diff & optional Reddit context
+
+```bash
+# Peer relative positioning is always computed into the snapshot + Peer_Diff sheet
+python -m fin433_valuator run --uploads fixtures/square --out out
+
+# Optional: enrich peer PE/PB/ROA/ROE from Yahoo public quoteSummary
+python -m fin433_valuator run --uploads fixtures/us_aapl --out out --refresh-peers
+
+# Optional: qualitative Reddit context via builtin agent hook (never flips decision_grade)
+python -m fin433_valuator run --uploads fixtures/square --out out --reddit-context
+python -m fin433_valuator agent invoke --agent builtin-reddit-public --capability reddit_context --out out --job out --query "AAPL stock"
+```
+
+User AI agents (stdio / OpenAI-compatible HTTP) register via `agent register --manifest …` (HTTP requires a non-empty egress allowlist). See `examples/adapters/`.
 
 ## Tests
 

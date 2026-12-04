@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "id": "openai-compat-qual",
+  "display_name": "OpenAI-compatible HTTP qualitative agent",
+  "transport": "http",
+  "http": {
+    "base_url_env": "FIN433_AGENT_URL",
+    "path": "/v1/fin433/invoke",
+    "auth_env": "OPENAI_API_KEY"
+  },
+  "capabilities": ["qualitative", "citation_check", "reddit_context"],
+  "env_passthrough": ["OPENAI_API_KEY", "FIN433_AGENT_URL"],
+  "timeout_sec": 120,
+  "max_output_bytes": 1048576,
+  "egress": {
+    "mode": "allowlist",
+    "allowlist": ["api.openai.com", "api.openai.com:443", "127.0.0.1:8080", "localhost:8080"]
+  },
+  "model_default": "gpt-4o-mini",
+  "prompt_version": "qual-v1.0"
+}

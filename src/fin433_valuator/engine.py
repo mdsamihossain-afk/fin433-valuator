@@ -7,6 +7,7 @@ import json
 from typing import Any
 
 from fin433_valuator.ingest import UploadPack
+from fin433_valuator.peer_diff import compute_peer_decision_diff
 from fin433_valuator.standards import evaluate_standards
 
 
@@ -326,6 +327,12 @@ def run_valuation(pack: UploadPack, warnings: list[str] | None = None) -> dict[s
             "averages_excl_subject": peer_avgs,
             "industry_pe_used": industry_pe,
         },
+        "peer_decision_diff": compute_peer_decision_diff(
+            pack.peers,
+            str(subject),
+            top_n=5,
+            source_label="upload_peers",
+        ),
         "forecast": pack.forecast,
         "relative_inputs": {
             **pack.relative,

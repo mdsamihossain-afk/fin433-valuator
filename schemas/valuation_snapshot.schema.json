@@ -92,6 +92,15 @@
       }
     },
     "peers": { "type": "object" },
+    "peer_decision_diff": {
+      "type": "object",
+      "description": "Subject vs top peers relative BUY/HOLD/SELL positioning; does not override decision_grade",
+      "properties": {
+        "relative_positioning": { "type": "string", "enum": ["BUY", "HOLD", "SELL"] },
+        "composite_standing_0_to_1": { "type": "number" },
+        "source": { "type": "string" }
+      }
+    },
     "forecast": { "type": "object" },
     "statements": { "type": "object" },
     "ratios": { "type": "object" },
