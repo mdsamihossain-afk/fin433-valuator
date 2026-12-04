@@ -74,6 +74,7 @@ def search_reddit_public(
     if payload is None:
         if not allow_empty_on_block:
             raise ValueError(f"Reddit search failed: {'; '.join(errors)}")
+        # Soft-fail: empty qualitative artifact; never fabricate posts or touch gates.
         return {
             "schema_version": "1.0",
             "artifact_type": "reddit_search_context",
@@ -85,7 +86,7 @@ def search_reddit_public(
             "source": "reddit_public_search_json",
             "hit_count": 0,
             "hits": [],
-            "warnings": errors,
+            "warnings": [f"Reddit soft-fail: {e}" for e in errors] or ["Reddit soft-fail: blocked/empty"],
             "blocked": True,
             "disclaimer": disclaimer,
         }

@@ -48,7 +48,8 @@ def test_snapshot_and_excel_include_peer_diff(tmp_path: Path):
     assert snap["peer_decision_diff"]["relative_positioning"] in {"BUY", "HOLD", "SELL"}
     # Absolute IV recommendation unchanged by peer-diff presence
     assert snap["outputs"]["recommendation"] == "BUY"
-    assert snap["standards"]["decision_grade"] is False
+    assert snap["standards"]["decision_grade"] is True
+    assert snap["standards"]["confidence_label"] in {"high", "medium"}
 
     path = export_workbook(snap, tmp_path / "out.xlsx")
     wb = load_workbook(path)
@@ -78,7 +79,9 @@ def test_stdio_agent_invoke_and_forbidden_strip(tmp_path: Path, monkeypatch: pyt
     manifest = ROOT / "examples" / "adapters" / "stdio_echo" / "agent.manifest.json"
     # Point command at installed module; ensure cwd is repo root for imports
     data = json.loads(manifest.read_text(encoding="utf-8"))
-    data["command"] = ["python", "-m", "fin433_valuator.agents.stdio_echo"]
+    import sys
+
+    data["command"] = [sys.executable, "-m", "fin433_valuator.agents.stdio_echo"]
     local = tmp_path / "echo.manifest.json"
     local.write_text(json.dumps(data), encoding="utf-8")
     register_agent(local, project_root=tmp_path)

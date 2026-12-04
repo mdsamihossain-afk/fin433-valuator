@@ -1,0 +1,27 @@
+{
+  "source_notes": [
+    {
+      "source_type": "exchange",
+      "name": "DSE price lock",
+      "detail": "SQURPHARMA market price, shares, and 52-week range locked as-of 2025-09-06"
+    },
+    {
+      "source_type": "company_audited_report",
+      "name": "Square Pharmaceuticals audited/interim pack",
+      "detail": "Income statement, balance sheet, forecast bridge, and assumption anchors from course upload pack"
+    },
+    {
+      "source_type": "exchange",
+      "name": "DSE peer snapshot",
+      "detail": "Peer PE/PB/ROA/ROE with subject excluded from averages"
+    }
+  ],
+  "fetch_context": {
+    "used_live_data": false,
+    "pack": "fixtures/square",
+    "exchange": "DSE"
+  },
+  "notes": [
+    "Golden-path DSE pack with declared exchange + audited-report provenance for CFA gate evaluation."
+  ]
+}

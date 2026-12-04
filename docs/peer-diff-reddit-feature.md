@@ -6,15 +6,18 @@
 | --- | --- |
 | `python -m pytest -q` (pre-change on US standards branch) | **PASS** — 5 passed |
 | CLI `validate` + `run --check-targets` on `fixtures/square` | **PASS** — TARGETS OK (IV≈459.06, WACC≈12.4626%) |
-| CLI `validate` + `run` on `fixtures/us_aapl` | **PASS** — recommendation=HOLD, `decision_grade=False` |
+| CLI `validate` + `run` on `fixtures/us_aapl` | **PASS** — was HOLD / `decision_grade=False` (demo after Yahoo 401) |
 
 ## Post-change verification
 
 | Check | Result |
 | --- | --- |
-| `python -m pytest -q` | **PASS** — 10 passed |
-| CLI square run with peer-diff | **PASS** — `peer_relative=BUY`, absolute `recommendation=BUY`, `decision_grade=False` |
+| `python -m pytest -q` | **PASS** — 15 passed |
+| CLI square run with peer-diff | **PASS** — `peer_relative=BUY`, absolute `recommendation=BUY`, `decision_grade=True` (high) |
+| CLI `us_aapl` after chart+SEC soft-fail fix | **PASS** — live pack, `decision_grade=True` (medium) |
 | Builtin Reddit invoke (CI/cloud host) | Soft-fail OK when Reddit returns HTTP 403 — empty qualitative artifact; gates untouched |
+
+Decision-grade gate write-up: project store `docs/decision-grade-fix.md`.
 
 ## Commands
 

@@ -3,7 +3,7 @@
   "peers": [
     {
       "ticker": "AAPL",
-      "name": "AAPL",
+      "name": "Apple Inc.",
       "pe": 20.0,
       "pb": 5.0,
       "roa": 10.0,
@@ -26,6 +26,24 @@
       "pb": 6.0,
       "roa": 14.0,
       "roe": 26.0,
+      "is_subject": false
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "pe": 42.0,
+      "pb": 8.0,
+      "roa": 6.0,
+      "roe": 18.0,
+      "is_subject": false
+    },
+    {
+      "ticker": "META",
+      "name": "Meta",
+      "pe": 28.0,
+      "pb": 9.0,
+      "roa": 19.0,
+      "roe": 34.0,
       "is_subject": false
     }
   ]

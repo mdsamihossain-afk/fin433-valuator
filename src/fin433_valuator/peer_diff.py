@@ -96,8 +96,12 @@ def enrich_peers_from_yahoo(
                     sources[key] = "yahoo_public"
             enriched["metric_sources"] = sources
             enriched["yahoo_enriched"] = True
+        except urllib.error.HTTPError as exc:
+            # Soft-fail: keep upload peer metrics; never invent Yahoo multiples.
+            notes.append(f"Yahoo enrich soft-fail for {ticker}: HTTP {exc.code}")
+            enriched["yahoo_enriched"] = False
         except (urllib.error.URLError, TimeoutError, ValueError, OSError, json.JSONDecodeError) as exc:
-            notes.append(f"Yahoo enrich skipped for {ticker}: {exc}")
+            notes.append(f"Yahoo enrich soft-fail for {ticker}: {exc}")
             enriched["yahoo_enriched"] = False
         out.append(enriched)
     return out, notes

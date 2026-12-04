@@ -1,7 +1,7 @@
 {
   "exchange": "US",
   "ticker": "AAPL",
-  "as_of_date": "2026-12-03",
+  "as_of_date": "2026-12-04",
   "files": {
     "company": "company.json",
     "market": "market.json",
@@ -12,12 +12,14 @@
     "income_statement": "income_statement.csv",
     "balance_sheet": "balance_sheet.csv",
     "ratios": "ratios.json",
-    "football_ranges": "football_ranges.json"
+    "football_ranges": "football_ranges.json",
+    "provenance": "provenance.json"
   },
   "standards": {
     "source_hierarchy": [
       "exchange",
       "sec_filing",
+      "company_audited_report",
       "secondary_data_vendor",
       "manual_estimate"
     ],
@@ -44,9 +46,24 @@
     },
     "source_notes": [
       {
+        "source_type": "secondary_data_vendor",
+        "name": "Yahoo Finance",
+        "detail": "Yahoo Finance chart (public); price/52w lock"
+      },
+      {
+        "source_type": "sec_filing",
+        "name": "SEC CompanyFacts",
+        "detail": "Shares/revenue/net income/assets/liabilities/EPS where available"
+      },
+      {
+        "source_type": "secondary_data_vendor",
+        "name": "Beta",
+        "detail": "OLS beta vs SPY from Yahoo daily chart returns (1y)"
+      },
+      {
         "source_type": "manual_estimate",
-        "name": "demo_fixture",
-        "detail": "Used when network unavailable"
+        "name": "Model extrapolation",
+        "detail": "Forward forecast scaffolding + rf/rm anchors for CLI run"
       }
     ]
   }
