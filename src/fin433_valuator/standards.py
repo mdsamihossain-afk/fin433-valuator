@@ -18,6 +18,19 @@ SOURCE_RANK = {
     "manual_estimate": 4,
 }
 
+# Forward / IV-driver categories that must be provenance-covered for "high".
+_FORWARD_COVER_KEYS = (
+    "assumption",
+    "assumptions",
+    "forecast",
+    "relative",
+    "wacc",
+    "beta",
+    "terminal",
+    "eps",
+    "model",
+)
+
 
 @dataclass
 class StandardsResult:
@@ -32,18 +45,42 @@ def _check(name: str, passed: bool, severity: str = "error", detail: str = "") -
     return {"name": name, "passed": passed, "severity": severity, "detail": detail}
 
 
+def _note_key(item: dict[str, Any]) -> tuple[str, str, str]:
+    return (
+        str(item.get("source_type") or "").strip(),
+        str(item.get("name") or "").strip(),
+        str(item.get("detail") or "").strip(),
+    )
+
+
 def _iter_source_notes(pack: UploadPack, meta: dict[str, Any]) -> list[dict[str, Any]]:
-    """Collect declared source notes from manifest standards and provenance file."""
+    """Collect unique source notes from manifest standards and provenance file."""
     notes: list[dict[str, Any]] = []
-    for item in meta.get("source_notes") or []:
-        if isinstance(item, dict):
-            notes.append(item)
-    prov_file = pack.extra_metadata.get("provenance_file")
-    if isinstance(prov_file, dict):
-        for item in prov_file.get("source_notes") or []:
-            if isinstance(item, dict):
-                notes.append(item)
+    seen: set[tuple[str, str, str]] = set()
+    for item in list(meta.get("source_notes") or []) + list(
+        (pack.extra_metadata.get("provenance_file") or {}).get("source_notes") or []
+        if isinstance(pack.extra_metadata.get("provenance_file"), dict)
+        else []
+    ):
+        if not isinstance(item, dict):
+            continue
+        key = _note_key(item)
+        if key in seen:
+            continue
+        seen.add(key)
+        notes.append(item)
     return notes
+
+
+def _covers_forward_inputs(source_note_rows: list[dict[str, Any]]) -> bool:
+    """True when provenance explicitly addresses assumptions/forecast/relative IV drivers."""
+    for item in source_note_rows:
+        covers = item.get("covers") or []
+        cover_blob = " ".join(str(c).lower() for c in covers) if isinstance(covers, list) else str(covers).lower()
+        blob = f"{item.get('name', '')} {item.get('detail', '')} {cover_blob}".lower()
+        if any(k in blob for k in _FORWARD_COVER_KEYS):
+            return True
+    return False
 
 
 def evaluate_standards(pack: UploadPack, snapshot: dict[str, Any]) -> StandardsResult:
@@ -60,9 +97,6 @@ def evaluate_standards(pack: UploadPack, snapshot: dict[str, Any]) -> StandardsR
     warnings = snapshot.get("meta", {}).get("warnings", [])
 
     # 1) Source hierarchy / provenance presence
-    # File-hash ingest provenance alone is not enough for CFA-style confidence;
-    # require at least one declared source note OR non-empty ingest provenance for the hard gate.
-    has_declared_sources = bool(source_note_rows)
     checks.append(
         _check(
             "provenance_present",
@@ -160,11 +194,30 @@ def evaluate_standards(pack: UploadPack, snapshot: dict[str, Any]) -> StandardsR
         token in warning_blob
         for token in ("imput", "fabricat", "placeholder market", "demo market")
     )
-    # Medium allows a complete secondary-vendor pack (rank 3). Low is mostly manual (rank > 3).
-    if avg_rank <= 1.8 and not has_imputation_note:
+    has_manual = "manual_estimate" in source_types
+    forward_covered = _covers_forward_inputs(source_note_rows)
+
+    # High requires primary-leaning ranks, no imputation, no manual_estimate tags, and
+    # explicit provenance for forward/IV drivers — market+audit filings alone cannot earn high.
+    eligible_for_high = (
+        avg_rank <= 1.8
+        and not has_imputation_note
+        and not has_manual
+        and forward_covered
+    )
+    if eligible_for_high:
         confidence = "high"
     elif avg_rank <= 3.0:
         confidence = "medium"
+        if has_manual:
+            notes.append(
+                "manual_estimate present in source_notes; confidence capped at medium (not high)."
+            )
+        elif not forward_covered:
+            notes.append(
+                "Forward/IV-driver provenance (assumptions/forecast/relative) not declared; "
+                "confidence capped at medium — market/statements alone cannot earn high."
+            )
     else:
         confidence = "low"
 

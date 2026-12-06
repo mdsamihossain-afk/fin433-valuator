@@ -13,7 +13,7 @@
 | Check | Result |
 | --- | --- |
 | `python -m pytest -q` | **PASS** — 15 passed |
-| CLI square run with peer-diff | **PASS** — `peer_relative=BUY`, absolute `recommendation=BUY`, `decision_grade=True` (high) |
+| CLI square run with peer-diff | **PASS** — `peer_relative=BUY`, absolute `recommendation=BUY`, `decision_grade=True` (medium; not high) |
 | CLI `us_aapl` after chart+SEC soft-fail fix | **PASS** — live pack, `decision_grade=True` (medium) |
 | Builtin Reddit invoke (CI/cloud host) | Soft-fail OK when Reddit returns HTTP 403 — empty qualitative artifact; gates untouched |
 
