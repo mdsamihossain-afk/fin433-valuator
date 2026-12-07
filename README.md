@@ -219,25 +219,25 @@ python -m fin433_valuator fetch-dse --out data/dse --backfill-amarstock
 
 ### Coverage in this commit
 
-Collected at 06:20 Asia/Dhaka on 7 December 2026, before that day's open. Machine-readable copy: `data/dse/collection.json`. About 18 MB across 1,106 files (plain CSV and JSON; nothing needed compression).
+Official quotes were collected at 06:20 Asia/Dhaka on 7 December 2026. Older sessions were then filled from Amarstock. Machine-readable copy: `data/dse/collection.json`. About 86 MB. Plain CSV and JSON; the largest price file is under 400 KB.
 
 | | Count |
 | --- | --- |
 | Instruments in the master list | 685 |
 | On the live board that morning | 629 |
-| Archive-only codes (not on the live board) | 56 |
-| Price files with at least one session | 685 (309,986 rows) |
+| Price files with at least one session | 685 (1,632,823 rows) |
+| Sessions taken from Amarstock (before 2024-12-08) | 6,765 requested, 0 failed |
+| Symbols with any session before the official archive | 424 |
 | Company-page fundamentals | 419 |
-| Of those, with an annual EPS/NAV/profit table | 397 |
+| With an annual EPS/NAV/profit table | 397 |
 | With a dividend history | 397 |
-| With at least one EPS figure | 387 |
-| With at least one NAV figure | 389 |
+| With at least one EPS / NAV figure | 387 / 389 |
 
-Price history: every file has rows. The earliest session in the archive is **2024-12-08**. That is also the first date for 657 of the 685 symbols, and it is the median start. The other 28 start later. The latest session in this snapshot is **2026-12-06** for all 629 live-board names. The archive was asked for history back to 1990; it does not return anything older than 8 December 2024.
+**Prices.** The earliest session anywhere is **1999-01-03**. That is the first Amarstock file that contains rows; every sampled session from 1996 through 1998 is a header only, so a name listed in the 1970s or 1980s cannot be carried back to its listing day from a public file. Thirty-six names are in that first file. The latest session is **2026-12-06**. From **2024-12-08** forward the row is the official DSE archive (trades, value, previous close). Before that, the row is Amarstock unadjusted open/high/low/close/volume, and the other columns are blank.
 
-Fundamentals: equities (360), mutual funds (35), corporate bonds (16), and debentures (8). Government treasury bills (210 live, plus archive-only `TB…` codes) are prices only. The 22 fundamentals files without an annual table are debt issues. Annual years on the pages run from 2008 to 2026, but the early tail is four names (`MAGURAPLEX` and `TAMIJTEX` from 2008, `JUTESPINN` from 2009, `DELTASPINN` from 2010). A typical page has 8 years and is concentrated in 2018–2025. These are performance rows (EPS, NAV, profit, P/E), not revenue, assets, or equity line items.
+Among all 685 instruments the median start is 2019-01-17, because most treasury bills are recent. Among the 360 equities the median start is **2007-09-24**, and 358 of them have history before the official archive. The public file is thin in the early years (a few dozen names per day) and widens around 2007: 44 names with a pre-1999 listing year are present in 1999, and about 50 others with an earlier listing year first appear in 2007. Nineteen equities listed in 1999 or later first show up more than a year after the listing year on the company page; those codes are simply not in the earlier files. Two equities still start inside the official window: `BDSERVICE` (listing year 1984, first session 2024-12-08) and `BNIPLC` (listing year 2016, first session 2026-10-12). The EOD file does not contain those codes any earlier.
 
-Price fetches all succeeded. Six archive-only codes have prices but no company record on `dse.com.bd/company/<CODE>`: `ATCSLGF`, `BNICL`, `PAPERPROC`, `SALVOCHEM`, `SEMLLECMF`, `SLIPLC`. They are not on the live board, so the master list has no name or sector for them.
+**Fundamentals.** Still the company page, not a reconstructed statement from the listing year. No public source found had full financial statements back to listing. Equities (360), mutual funds (35), corporate bonds (16), and debentures (8) have a page. Annual years run from 2008 to 2026, with a typical page covering about eight years in 2018–2025. Government treasury bills are prices only. Six archive-only codes have prices but no company record: `ATCSLGF`, `BNICL`, `PAPERPROC`, `SALVOCHEM`, `SEMLLECMF`, `SLIPLC`.
 
 ## Limitations
 

@@ -43,13 +43,16 @@
   },
   "prices": {
     "symbols_with_rows": 685,
-    "symbols_empty": 0,
-    "rows": 309986,
-    "earliest": "2024-12-08",
+    "rows": 1632823,
+    "earliest": "1999-01-03",
     "latest": "2026-12-06",
-    "median_symbol_start": "2024-12-08",
-    "symbols_starting_on_earliest": 657,
-    "failed": 0
+    "median_symbol_start": "2019-01-17",
+    "equity_median_start": "2007-09-24",
+    "symbols_starting_on_1999_01_03": 36,
+    "symbols_before_dse_archive": 424,
+    "amarstock_sessions": 6765,
+    "amarstock_failed_days": 0,
+    "source_note": "Sessions before 2024-12-08 are unadjusted Amarstock EOD. From 2024-12-08 they are the official dse.com.bd day-end archive."
   },
   "fundamentals": {
     "symbols": 419,
@@ -98,6 +101,7 @@
     "Prices come from the dse.com.bd day-end archive. A wide lookback is requested; the archive itself currently starts on 2024-12-08.",
     "old.dsebd.org exposes the same archive window (date picker minimum 2024-12-07) and was not used as a second source.",
     "Fundamentals are the company-page figures (capital, EPS, NAV, P/E, dividends, annual profit). They are not full financial statements.",
-    "This dataset does not run a valuation."
+    "This dataset does not run a valuation.",
+    "Older sessions (1999-01-03 through 2024-12-05) come from Amarstock's public unadjusted EOD file. The file has no rows before 1999-01-03."
   ]
 }
