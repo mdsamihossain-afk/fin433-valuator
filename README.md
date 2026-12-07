@@ -212,7 +212,27 @@ python -m fin433_valuator fetch-dse --out data/dse --codes GP,SQURPHARMA --refre
 
 `.github/workflows/dse-daily-prices.yml` runs `--prices-only` at 15:30 Asia/Dhaka on Sunday–Thursday (09:30 UTC) and commits `data/dse` when something changed. GitHub schedules that workflow only on the default branch, so it starts after this file is merged there. Company pages are left to the 7-day freshness window; run a full `fetch-dse` (or `--refresh-fundamentals`) when those should be pulled again.
 
-The latest coverage counts, the earliest price date, and any per-code failures are in `data/dse/collection.json` after a run.
+### Coverage in this commit
+
+Collected at 06:20 Asia/Dhaka on 7 December 2026, before that day's open. Machine-readable copy: `data/dse/collection.json`. About 18 MB across 1,106 files (plain CSV and JSON; nothing needed compression).
+
+| | Count |
+| --- | --- |
+| Instruments in the master list | 685 |
+| On the live board that morning | 629 |
+| Archive-only codes (not on the live board) | 56 |
+| Price files with at least one session | 685 (309,986 rows) |
+| Company-page fundamentals | 419 |
+| Of those, with an annual EPS/NAV/profit table | 397 |
+| With a dividend history | 397 |
+| With at least one EPS figure | 387 |
+| With at least one NAV figure | 389 |
+
+Price history: every file has rows. The earliest session in the archive is **2024-12-08**. That is also the first date for 657 of the 685 symbols, and it is the median start. The other 28 start later. The latest session in this snapshot is **2026-12-06** for all 629 live-board names. The archive was asked for history back to 1990; it does not return anything older than 8 December 2024.
+
+Fundamentals: equities (360), mutual funds (35), corporate bonds (16), and debentures (8). Government treasury bills (210 live, plus archive-only `TB…` codes) are prices only. The 22 fundamentals files without an annual table are debt issues. Annual years on the pages run from 2008 to 2026, but the early tail is four names (`MAGURAPLEX` and `TAMIJTEX` from 2008, `JUTESPINN` from 2009, `DELTASPINN` from 2010). A typical page has 8 years and is concentrated in 2018–2025. These are performance rows (EPS, NAV, profit, P/E), not revenue, assets, or equity line items.
+
+Price fetches all succeeded. Six archive-only codes have prices but no company record on `dse.com.bd/company/<CODE>`: `ATCSLGF`, `BNICL`, `PAPERPROC`, `SALVOCHEM`, `SEMLLECMF`, `SLIPLC`. They are not on the live board, so the master list has no name or sector for them.
 
 ## Limitations
 

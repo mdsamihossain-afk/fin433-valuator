@@ -1,0 +1,103 @@
+{
+  "fetched_at": "2026-12-07T06:20:18+06:00",
+  "session_day": "2026-12-07",
+  "source": "https://dse.com.bd/",
+  "price_probe_start": "1990-01-01",
+  "companies_listed": 685,
+  "universe_codes": 685,
+  "live_board": 629,
+  "selected_this_run": 685,
+  "on_live_board": 629,
+  "asset_types": {
+    "CB": 16,
+    "DB": 8,
+    "EQ": 360,
+    "GOVDBT": 210,
+    "MF": 35,
+    "unknown": 56
+  },
+  "sectors": {
+    "Bank": 36,
+    "Cement": 7,
+    "Ceramic": 5,
+    "CorpBond": 16,
+    "Debenture": 8,
+    "Engineering": 42,
+    "Financial In": 23,
+    "FoodAllied": 21,
+    "FuelPower": 23,
+    "IT": 11,
+    "Insurance": 58,
+    "Jute": 3,
+    "Misc": 15,
+    "MutFund": 35,
+    "PaperPrint": 6,
+    "PharmaChem": 34,
+    "ServRealEst": 4,
+    "TBond": 210,
+    "Tannery": 6,
+    "Telecom": 3,
+    "Textile": 58,
+    "TravelLeisur": 5,
+    "unknown": 56
+  },
+  "prices": {
+    "symbols_with_rows": 685,
+    "symbols_empty": 0,
+    "rows": 309986,
+    "earliest": "2024-12-08",
+    "latest": "2026-12-06",
+    "median_symbol_start": "2024-12-08",
+    "symbols_starting_on_earliest": 657,
+    "failed": 0
+  },
+  "fundamentals": {
+    "symbols": 419,
+    "failed": 6,
+    "with_annual_financials": 397,
+    "with_dividends": 397,
+    "with_eps": 387,
+    "with_nav": 389,
+    "annual_year_min": 2008,
+    "annual_year_max": 2026,
+    "median_annual_rows": 8
+  },
+  "failures": [
+    {
+      "code": "ATCSLGF",
+      "stage": "fundamentals",
+      "error": "Company record not found in page for ATCSLGF"
+    },
+    {
+      "code": "BNICL",
+      "stage": "fundamentals",
+      "error": "Company record not found in page for BNICL"
+    },
+    {
+      "code": "PAPERPROC",
+      "stage": "fundamentals",
+      "error": "Company record not found in page for PAPERPROC"
+    },
+    {
+      "code": "SALVOCHEM",
+      "stage": "fundamentals",
+      "error": "Company record not found in page for SALVOCHEM"
+    },
+    {
+      "code": "SEMLLECMF",
+      "stage": "fundamentals",
+      "error": "Company record not found in page for SEMLLECMF"
+    },
+    {
+      "code": "SLIPLC",
+      "stage": "fundamentals",
+      "error": "Company record not found in page for SLIPLC"
+    }
+  ],
+  "notes": [
+    "Prices come from the dse.com.bd day-end archive. A wide lookback is requested; the archive itself currently starts on 2024-12-08.",
+    "old.dsebd.org exposes the same archive window (date picker minimum 2024-12-07) and was not used as a second source.",
+    "Fundamentals are the company-page figures (capital, EPS, NAV, P/E, dividends, annual profit). They are not full financial statements.",
+    "This dataset does not run a valuation."
+  ]
+}

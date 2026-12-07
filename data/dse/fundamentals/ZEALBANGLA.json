@@ -1,0 +1,369 @@
+{
+  "code": "ZEALBANGLA",
+  "name": "Zeal Bangla Sugar Mills Ltd.",
+  "sector": "FoodAllied",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1988,
+  "isin": "BD0266ZEALB6",
+  "scrip_code": 14266,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 60000000,
+  "authorized_capital": 500,
+  "shares_outstanding": 6000000,
+  "market_cap": 1059600000,
+  "free_float_pct": 37.36435,
+  "year_end": "June",
+  "agm_date": "15-12-2025",
+  "website": "http://zbsm.bsfic.gov.bd/",
+  "financial_statements_url": "http://www.bsfic.gov.bd/centerCont.php?pid=36",
+  "market_snapshot": {
+    "price": 175.9,
+    "prev_close": 176.6,
+    "open": 177,
+    "high": 184.9,
+    "low": 175.1,
+    "as_of_date": "2026-12-06",
+    "week52_low": 115,
+    "week52_high": 251.4,
+    "pe": 0,
+    "eps": -78.87,
+    "nav": -1139.19,
+    "dividend_yield": 0,
+    "volume": 10574,
+    "trades": 199
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": -80.82,
+      "nav": -489.12,
+      "profit": -484.9,
+      "comprehensive": -484.9,
+      "oci": 0,
+      "epsContBasicOriginal": -80.82,
+      "navOriginal": -489.12,
+      "pco": -484.9,
+      "profitForYear": -484.9
+    },
+    {
+      "year": 2019,
+      "epsBasic": -103.9,
+      "nav": -608,
+      "profit": -623.42,
+      "comprehensive": -623.42,
+      "oci": 0,
+      "epsContBasicOriginal": -103.9,
+      "navOriginal": -608,
+      "pco": -623.42,
+      "profitForYear": -623.42
+    },
+    {
+      "year": 2020,
+      "epsBasic": -93.69,
+      "nav": -701.46,
+      "profit": -562.13,
+      "comprehensive": -562.13,
+      "oci": 0,
+      "epsContBasicOriginal": -93.69,
+      "navOriginal": -701.46,
+      "pco": -562.13,
+      "profitForYear": -562.13
+    },
+    {
+      "year": 2021,
+      "epsBasic": -115.97,
+      "nav": -817.43,
+      "profit": -695.85,
+      "comprehensive": -695.85,
+      "oci": 0,
+      "epsContBasicOriginal": -115.97,
+      "navOriginal": -817.43,
+      "pco": -695.85,
+      "profitForYear": -695.85
+    },
+    {
+      "year": 2022,
+      "epsBasic": -88.27,
+      "nav": -905.7,
+      "profit": -529.63,
+      "comprehensive": -529.63,
+      "oci": 0,
+      "epsContBasicOriginal": -88.27,
+      "navOriginal": -905.7,
+      "pco": -529.63,
+      "profitForYear": -529.63
+    },
+    {
+      "year": 2023,
+      "epsBasic": -89.07,
+      "nav": -992.07,
+      "profit": -534.42,
+      "comprehensive": -534.42,
+      "oci": 0,
+      "epsContBasicOriginal": -89.07,
+      "navOriginal": -992.07,
+      "pco": -534.42,
+      "profitForYear": -534.42
+    },
+    {
+      "year": 2024,
+      "epsBasic": -74.39,
+      "nav": -1063.39,
+      "profit": -446.32,
+      "comprehensive": -446.32,
+      "oci": 0,
+      "epsContBasicOriginal": -74.39,
+      "navOriginal": -1063.39,
+      "pco": -446.32,
+      "profitForYear": -446.32
+    },
+    {
+      "year": 2025,
+      "epsBasic": -78.87,
+      "nav": -1139.19,
+      "profit": -473.19,
+      "comprehensive": -473.19,
+      "oci": 0,
+      "epsContBasicOriginal": -78.87,
+      "navOriginal": -1139.19,
+      "pco": -473.19,
+      "profitForYear": -473.19
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 0,
+        "government": 51,
+        "institution": 13.23,
+        "foreign": 0,
+        "public": 35.77
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 0,
+        "government": 51,
+        "institution": 11.64,
+        "foreign": 0,
+        "public": 37.36
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 0,
+        "government": 51,
+        "institution": 12.13,
+        "foreign": 0,
+        "public": 36.87
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 175.9,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 6000000,
+      "week52_low": 115,
+      "week52_high": 251.4
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": -80.82
+      },
+      {
+        "year": 2019,
+        "eps": -103.9
+      },
+      {
+        "year": 2020,
+        "eps": -93.69
+      },
+      {
+        "year": 2021,
+        "eps": -115.97
+      },
+      {
+        "year": 2022,
+        "eps": -88.27
+      },
+      {
+        "year": 2023,
+        "eps": -89.07
+      },
+      {
+        "year": 2024,
+        "eps": -74.39
+      },
+      {
+        "year": 2025,
+        "eps": -78.87
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": -489.12
+      },
+      {
+        "year": 2019,
+        "nav": -608
+      },
+      {
+        "year": 2020,
+        "nav": -701.46
+      },
+      {
+        "year": 2021,
+        "nav": -817.43
+      },
+      {
+        "year": 2022,
+        "nav": -905.7
+      },
+      {
+        "year": 2023,
+        "nav": -992.07
+      },
+      {
+        "year": 2024,
+        "nav": -1063.39
+      },
+      {
+        "year": 2025,
+        "nav": -1139.19
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": -484.9
+      },
+      {
+        "year": 2019,
+        "profit_mn": -623.42
+      },
+      {
+        "year": 2020,
+        "profit_mn": -562.13
+      },
+      {
+        "year": 2021,
+        "profit_mn": -695.85
+      },
+      {
+        "year": 2022,
+        "profit_mn": -529.63
+      },
+      {
+        "year": 2023,
+        "profit_mn": -534.42
+      },
+      {
+        "year": 2024,
+        "profit_mn": -446.32
+      },
+      {
+        "year": 2025,
+        "profit_mn": -473.19
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/ZEALBANGLA",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

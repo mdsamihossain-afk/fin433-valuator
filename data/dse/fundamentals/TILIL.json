@@ -1,0 +1,191 @@
+{
+  "code": "TILIL",
+  "name": "Trust Islami Life Insurance PLC.",
+  "sector": "Insurance",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2023,
+  "isin": "BD0756TILIL2",
+  "scrip_code": 25757,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 400000000,
+  "authorized_capital": 1000,
+  "shares_outstanding": 40000000,
+  "market_cap": 1624000000,
+  "free_float_pct": 40,
+  "year_end": "December",
+  "agm_date": "30-09-2025",
+  "website": "www.trustislamilife.com",
+  "financial_statements_url": "https://www.trustislamilife.com/accounts.php",
+  "market_snapshot": {
+    "price": 40.7,
+    "prev_close": 40.6,
+    "open": 40.7,
+    "high": 41.4,
+    "low": 40.5,
+    "as_of_date": "2026-12-06",
+    "week52_low": 38.2,
+    "week52_high": 59.4,
+    "pe": 203.5,
+    "eps": 0.2,
+    "nav": 12.13,
+    "dividend_yield": 1.47,
+    "volume": 166760,
+    "trades": 400
+  },
+  "annual_financials": [
+    {
+      "year": 2023,
+      "epsBasic": 0.21,
+      "nav": 11.37,
+      "profit": 8.4,
+      "pe": 262.38,
+      "comprehensive": 8.4,
+      "oci": 0,
+      "epsContBasicOriginal": 0.21,
+      "navOriginal": 11.37,
+      "pco": 8.4,
+      "profitForYear": 8.4,
+      "peContBasicOriginal": 262.38,
+      "dividendPct": "5.00",
+      "dividendYield": 0.91
+    },
+    {
+      "year": 2024,
+      "epsBasic": 0.2,
+      "nav": 12.13,
+      "profit": 8,
+      "pe": 170,
+      "comprehensive": 8,
+      "oci": 0,
+      "epsContBasicOriginal": 0.2,
+      "navOriginal": 12.13,
+      "pco": 8,
+      "profitForYear": 8,
+      "peContBasicOriginal": 170,
+      "dividendPct": "5.00",
+      "dividendYield": 1.47
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2023,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 0.91,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 1.47,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2024 (year ended)",
+      "pattern": {
+        "sponsor": 51.35,
+        "government": 0,
+        "institution": 8.15,
+        "foreign": 0,
+        "public": 40.5
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 53.38,
+        "government": 0,
+        "institution": 2.95,
+        "foreign": 0,
+        "public": 43.67
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 53.38,
+        "government": 0,
+        "institution": 3.35,
+        "foreign": 0,
+        "public": 43.27
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 40.7,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 40000000,
+      "week52_low": 38.2,
+      "week52_high": 59.4
+    },
+    "annual_eps": [
+      {
+        "year": 2023,
+        "eps": 0.21
+      },
+      {
+        "year": 2024,
+        "eps": 0.2
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2023,
+        "nav": 11.37
+      },
+      {
+        "year": 2024,
+        "nav": 12.13
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2023,
+        "profit_mn": 8.4
+      },
+      {
+        "year": 2024,
+        "profit_mn": 8
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2023,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 0.91,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 1.47,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/TILIL",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}
