@@ -1,0 +1,42 @@
+name: DSE daily prices
+
+# Updates committed day-end prices after the Dhaka close.
+# GitHub runs this schedule only from the repository's default branch,
+# and only after this file is on that branch.
+on:
+  schedule:
+    # 09:30 UTC = 15:30 Asia/Dhaka, after the 14:30 post-closing call.
+    # DSE sessions are Sunday-Thursday (Friday and Saturday are the weekend).
+    - cron: "30 9 * * 0-4"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dse-daily-prices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: python -m pip install -e .
+      - name: Update day-end prices
+        run: python -m fin433_valuator fetch-dse --out data/dse --prices-only --sleep 0.4
+      - name: Commit dataset
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/dse
+          if git diff --cached --quiet; then
+            echo "No DSE data changes"
+            exit 0
+          fi
+          git commit -m "Update DSE day-end prices"
+          git push

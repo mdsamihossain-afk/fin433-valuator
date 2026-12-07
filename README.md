@@ -52,6 +52,12 @@ python -m fin433_valuator run --uploads fixtures/square --out out --check-target
 python -m fin433_valuator fetch-us --ticker AAPL --dir fixtures/us_aapl
 python -m fin433_valuator validate --uploads fixtures/us_aapl
 python -m fin433_valuator run --uploads fixtures/us_aapl --out out
+
+# DSE listed-universe collector (prices + fundamentals; does not run a valuation)
+python -m fin433_valuator fetch-dse --out data/dse
+
+# daily-style price refresh; leaves company-page files as they are
+python -m fin433_valuator fetch-dse --out data/dse --prices-only
 ```
 
 Equivalent entrypoint after install: `fin433-valuator …`.
@@ -152,6 +158,61 @@ Template path:
 `docs/us-decision-grade-checklist-template.md`
 
 Use this to enforce source hierarchy, timestamp lock, contradiction checks, confidence labels, and publication gate.
+
+## DSE market dataset
+
+`fetch-dse` downloads the current Dhaka Stock Exchange universe into `data/dse/`. Valuation stays upload-only: this command does not build an upload pack and does not run the engine. The files are there so a later step can pick a company and turn the figures into an upload pack.
+
+### Sources
+
+| Data | Source | What it covers |
+| --- | --- | --- |
+| Instrument codes | `https://dse.com.bd/api/live/data-archive/instruments` | Archive dropdown, including codes that are not on today's live board |
+| Listed names, sector, category, board | `https://dse.com.bd/api/live/companies` | Current live board |
+| Asset type and latest quote | `https://dse.com.bd/api/live/prices` | Same live board (`EQ`, `MF`, `CB`, `DB`, `GOVDBT`) |
+| Day-end OHLCV | `https://dse.com.bd/api/live/data-archive/day-end` | One row per trading session |
+| Capital, EPS, NAV, P/E, dividends, annual profit | `https://dse.com.bd/company/<CODE>` | Company page flight data |
+
+The collector asks the day-end archive for history back to 1990. The exchange currently returns rows only from the session of **2024-12-08** onward (the new site's archive). `old.dsebd.org` was checked and is the same window: its date picker minimum is 2024-12-07, and older queries return "No Day End Data". Its TLS chain also fails verification. Yahoo Finance has no `.DH` series for these codes. StockNow's public instrument snapshot does not expose the EOD export, and Amarstock's public company page has a current EPS/dividend snapshot rather than a usable history API. Those sources were not used.
+
+Requests identify as `fin433-valuator`, wait at least 0.4s between calls, and retry with backoff. Re-runs are incremental: a price file is extended from its last stored session (that session is fetched again so a partial close is replaced), and a company page is skipped for 7 days unless `--refresh-fundamentals` is set. Government treasury codes (`TB…`, asset type `GOVDBT`) get prices only.
+
+### Layout
+
+| Path | Contents |
+| --- | --- |
+| `data/dse/companies.csv` | One row per instrument |
+| `data/dse/prices/<CODE>.csv` | Session history, oldest first |
+| `data/dse/fundamentals/<CODE>.json` | Company-page extract plus `valuator_hints` |
+| `data/dse/collection.json` | Coverage counts, failures, and the clock time of the last run |
+
+`companies.csv` columns: `code`, `name`, `sector`, `category`, `board`, `asset_type`, `instrument_type`, `listing_year`, `isin`, `scrip_code`, `face_value`, `market_lot`, `paid_up_capital`, `authorized_capital`, `shares_outstanding`, `market_cap`, `free_float_pct`, `price`, `prev_close`, `week52_low`, `week52_high`, `pe`, `eps`, `nav`, `dividend_yield`, `year_end`, `on_live_board`, `price_first`, `price_last`, `price_rows`, `fundamentals`.
+
+Price columns: `date`, `open`, `high`, `low`, `close`, `ltp`, `ycp`, `trades`, `value_mn`, `volume`. `value_mn` is traded value in millions of BDT. `close` is the day-end close (`closep`); `ltp` is the last trade.
+
+### Units
+
+Published DSE figures are stored as printed. They are not all in the same scale:
+
+- Price, EPS, NAV, and face value are BDT per share.
+- Paid-up capital is absolute BDT. `shares_outstanding` is `paid_up_capital / face_value` when paid-up is large enough to be taka rather than a millions shorthand.
+- Authorized capital, annual profit, reserves, OCI, and comprehensive income on the company page are in **millions of BDT**.
+- Cash and stock dividends are percents of face value (`215` means 215%).
+- The company page's annual table is a performance summary (EPS, NAV, profit, P/E), not a full income statement or balance sheet. Revenue, assets, and equity line items are not on that page.
+
+`fundamentals/<CODE>.json` repeats this under `units` and copies the fields a later upload pack needs into `valuator_hints.market` (`price`, `as_of_date`, `shares_outstanding`, 52-week range) plus annual EPS, NAV, profit, and dividends.
+
+### Refresh
+
+```bash
+python -m fin433_valuator fetch-dse --out data/dse
+python -m fin433_valuator fetch-dse --out data/dse --prices-only
+python -m fin433_valuator fetch-dse --out data/dse --codes GP,SQURPHARMA --refresh-fundamentals
+```
+
+`.github/workflows/dse-daily-prices.yml` runs `--prices-only` at 15:30 Asia/Dhaka on Sunday–Thursday (09:30 UTC) and commits `data/dse` when something changed. GitHub schedules that workflow only on the default branch, so it starts after this file is merged there. Company pages are left to the 7-day freshness window; run a full `fetch-dse` (or `--refresh-fundamentals`) when those should be pulled again.
+
+The latest coverage counts, the earliest price date, and any per-code failures are in `data/dse/collection.json` after a run.
 
 ## Limitations
 

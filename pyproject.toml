@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "fin433-valuator"
 version = "0.1.0"
-description = "DSE-first, upload-only FIN433 valuation CLI + Excel exporter"
+description = "DSE-first FIN433 valuation CLI, Excel exporter, and DSE market-data collector"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
