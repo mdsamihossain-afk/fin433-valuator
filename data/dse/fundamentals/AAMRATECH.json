@@ -1,0 +1,403 @@
+{
+  "code": "AAMRATECH",
+  "name": "aamra technologies limited",
+  "sector": "IT",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2012,
+  "isin": "BD0647AAMRA2",
+  "scrip_code": 22647,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 647074420,
+  "authorized_capital": 1000,
+  "shares_outstanding": 64707442,
+  "market_cap": 996494606.8000001,
+  "free_float_pct": 64.203486826137,
+  "year_end": "June",
+  "agm_date": "31-12-2024",
+  "website": "www.aamratechnologies.com",
+  "financial_statements_url": "www.aamratechnologies.com/annual-financial-statements/ ;   www.aamratechnologies.com/quarterly-report/",
+  "market_snapshot": {
+    "price": 15.5,
+    "prev_close": 15.4,
+    "open": 15.5,
+    "high": 15.8,
+    "low": 15.4,
+    "as_of_date": "2026-12-06",
+    "week52_low": 10.1,
+    "week52_high": 24.1,
+    "pe": 0,
+    "eps": -0.12,
+    "nav": 21.73,
+    "dividend_yield": 0.47,
+    "volume": 48334,
+    "trades": 89
+  },
+  "annual_financials": [
+    {
+      "year": 2017,
+      "epsBasic": 1.52,
+      "nav": 22.62,
+      "profit": 83.95,
+      "pe": 27.37,
+      "comprehensive": 83.95,
+      "oci": 0,
+      "epsContBasicOriginal": 1.52,
+      "navOriginal": 22.62,
+      "pco": 83.95,
+      "profitForYear": 83.95,
+      "peContBasicOriginal": 27.37,
+      "dividendPct": "10.00",
+      "dividendYield": 2.41
+    },
+    {
+      "year": 2018,
+      "epsBasic": 1.61,
+      "nav": 23.24,
+      "profit": 89.06,
+      "pe": 17.22,
+      "comprehensive": 89.06,
+      "oci": 0,
+      "epsContBasicOriginal": 1.61,
+      "navOriginal": 23.24,
+      "pco": 89.06,
+      "profitForYear": 89.06,
+      "peContBasicOriginal": 17.22,
+      "dividendPct": "10.00",
+      "dividendYield": 3.61
+    },
+    {
+      "year": 2019,
+      "epsBasic": 1.38,
+      "nav": 23.62,
+      "profit": 76.39,
+      "pe": 19.28,
+      "comprehensive": 76.39,
+      "oci": 0,
+      "epsContBasicOriginal": 1.38,
+      "navOriginal": 23.62,
+      "pco": 76.39,
+      "profitForYear": 76.39,
+      "peContBasicOriginal": 19.28,
+      "dividendPct": "5.00, 5%B",
+      "dividendYield": 1.88
+    },
+    {
+      "year": 2020,
+      "epsBasic": 1.46,
+      "nav": 23.48,
+      "profit": 85.11,
+      "pe": 15.71,
+      "comprehensive": 85.11,
+      "oci": 0,
+      "epsContBasicOriginal": 1.46,
+      "navOriginal": 23.48,
+      "pco": 85.11,
+      "profitForYear": 85.11,
+      "peContBasicOriginal": 15.71,
+      "dividendPct": "10.00",
+      "dividendYield": 4.35
+    },
+    {
+      "year": 2021,
+      "epsBasic": 1.45,
+      "nav": 23.93,
+      "profit": 84.09,
+      "pe": 18.11,
+      "comprehensive": 84.09,
+      "oci": 0,
+      "epsContBasicOriginal": 1.45,
+      "epsContBasicRestated": 1.38,
+      "navOriginal": 23.93,
+      "navRestated": 22.79,
+      "pco": 84.09,
+      "profitForYear": 84.09,
+      "peContBasicOriginal": 18.11,
+      "dividendPct": "5.00, 5% B",
+      "dividendYield": 1.91
+    },
+    {
+      "year": 2022,
+      "epsBasic": 1.78,
+      "nav": 24.09,
+      "profit": 108.48,
+      "pe": 18.51,
+      "comprehensive": 108.48,
+      "oci": 0,
+      "epsContBasicOriginal": 1.78,
+      "epsContBasicRestated": 1.68,
+      "navOriginal": 24.09,
+      "navRestated": 22.72,
+      "pco": 108.48,
+      "profitForYear": 108.48,
+      "peContBasicOriginal": 18.51,
+      "dividendPct": "6.00, 6% B",
+      "dividendYield": 1.82
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.7,
+      "nav": 22.85,
+      "profit": 45.23,
+      "pe": 52.36,
+      "comprehensive": 45.23,
+      "oci": 0,
+      "epsContBasicOriginal": 0.7,
+      "navOriginal": 22.85,
+      "pco": 45.23,
+      "profitForYear": 45.23,
+      "peContBasicOriginal": 52.36,
+      "dividendPct": "10.00",
+      "dividendYield": 2.73
+    },
+    {
+      "year": 2024,
+      "epsBasic": -0.12,
+      "nav": 21.73,
+      "profit": -7.91,
+      "comprehensive": -7.91,
+      "oci": 0,
+      "epsContBasicOriginal": -0.12,
+      "navOriginal": 21.73,
+      "pco": -7.91,
+      "profitForYear": -7.91,
+      "dividendPct": "1.00",
+      "dividendYield": 0.47
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2020,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 4.35,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 5,
+      "stock_pct": 5,
+      "yield_pct": 1.91,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 6,
+      "stock_pct": 6,
+      "yield_pct": 1.82,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 2.73,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 0.47,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2024 (year ended)",
+      "pattern": {
+        "sponsor": 30.01,
+        "government": 0,
+        "institution": 34.79,
+        "foreign": 0,
+        "public": 35.2
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 30.01,
+        "government": 0,
+        "institution": 28.56,
+        "foreign": 0,
+        "public": 41.43
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 30.01,
+        "government": 0,
+        "institution": 28.53,
+        "foreign": 0,
+        "public": 41.46
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 15.5,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 64707442,
+      "week52_low": 10.1,
+      "week52_high": 24.1
+    },
+    "annual_eps": [
+      {
+        "year": 2017,
+        "eps": 1.52
+      },
+      {
+        "year": 2018,
+        "eps": 1.61
+      },
+      {
+        "year": 2019,
+        "eps": 1.38
+      },
+      {
+        "year": 2020,
+        "eps": 1.46
+      },
+      {
+        "year": 2021,
+        "eps": 1.45
+      },
+      {
+        "year": 2022,
+        "eps": 1.78
+      },
+      {
+        "year": 2023,
+        "eps": 0.7
+      },
+      {
+        "year": 2024,
+        "eps": -0.12
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2017,
+        "nav": 22.62
+      },
+      {
+        "year": 2018,
+        "nav": 23.24
+      },
+      {
+        "year": 2019,
+        "nav": 23.62
+      },
+      {
+        "year": 2020,
+        "nav": 23.48
+      },
+      {
+        "year": 2021,
+        "nav": 23.93
+      },
+      {
+        "year": 2022,
+        "nav": 24.09
+      },
+      {
+        "year": 2023,
+        "nav": 22.85
+      },
+      {
+        "year": 2024,
+        "nav": 21.73
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2017,
+        "profit_mn": 83.95
+      },
+      {
+        "year": 2018,
+        "profit_mn": 89.06
+      },
+      {
+        "year": 2019,
+        "profit_mn": 76.39
+      },
+      {
+        "year": 2020,
+        "profit_mn": 85.11
+      },
+      {
+        "year": 2021,
+        "profit_mn": 84.09
+      },
+      {
+        "year": 2022,
+        "profit_mn": 108.48
+      },
+      {
+        "year": 2023,
+        "profit_mn": 45.23
+      },
+      {
+        "year": 2024,
+        "profit_mn": -7.91
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2020,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 4.35,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 5,
+        "stock_pct": 5,
+        "yield_pct": 1.91,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 6,
+        "stock_pct": 6,
+        "yield_pct": 1.82,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 2.73,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 0.47,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/AAMRATECH",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

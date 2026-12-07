@@ -1,0 +1,405 @@
+{
+  "code": "EASTRNLUB",
+  "name": "Eastern Lubricants Blenders PLC.",
+  "sector": "FuelPower",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1976,
+  "isin": "BD0303EASTL4",
+  "scrip_code": 15303,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 23814240,
+  "authorized_capital": 50,
+  "shares_outstanding": 2381424,
+  "market_cap": 3405912604.8,
+  "free_float_pct": 33.953424505674,
+  "year_end": "June",
+  "agm_date": "31-01-2026",
+  "website": "http://www.elbl.gov.bd",
+  "financial_statements_url": "https://elbl.portal.gov.bd/site/view/monthly_reports",
+  "market_snapshot": {
+    "price": 1422.6,
+    "prev_close": 1430.2,
+    "open": 1437,
+    "high": 1449,
+    "low": 1418.1,
+    "as_of_date": "2026-12-06",
+    "week52_low": 1417.9,
+    "week52_high": 2600,
+    "pe": 32.93818013429034,
+    "eps": 43.19,
+    "nav": 209.35,
+    "dividend_yield": 0.3,
+    "volume": 9991,
+    "trades": 1198
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 36.23,
+      "nav": 169.31,
+      "profit": 36.02,
+      "pe": 43.23,
+      "comprehensive": 36.02,
+      "oci": 0,
+      "epsContBasicOriginal": 36.23,
+      "navOriginal": 169.31,
+      "pco": 36.02,
+      "profitForYear": 36.02,
+      "peContBasicOriginal": 43.23,
+      "dividendPct": "100.00",
+      "dividendYield": 0.64
+    },
+    {
+      "year": 2019,
+      "epsBasic": 23.45,
+      "nav": 182.76,
+      "profit": 23.31,
+      "pe": 52.77,
+      "comprehensive": 23.31,
+      "oci": 0,
+      "epsContBasicOriginal": 23.45,
+      "navOriginal": 182.76,
+      "pco": 23.31,
+      "profitForYear": 23.31,
+      "peContBasicOriginal": 52.77,
+      "dividendPct": "100.00",
+      "dividendYield": 0.81
+    },
+    {
+      "year": 2020,
+      "epsBasic": 5.43,
+      "nav": 178.45,
+      "profit": 5.4,
+      "pe": 170.1,
+      "comprehensive": 5.4,
+      "oci": 0,
+      "epsContBasicOriginal": 5.43,
+      "navOriginal": 178.45,
+      "pco": 5.4,
+      "profitForYear": 5.4,
+      "peContBasicOriginal": 170.1,
+      "dividendPct": "30.00",
+      "dividendYield": 0.32
+    },
+    {
+      "year": 2021,
+      "epsBasic": 52.18,
+      "nav": 227.63,
+      "profit": 51.86,
+      "pe": 22.91,
+      "comprehensive": 51.04,
+      "oci": -0.82,
+      "epsContBasicOriginal": 52.18,
+      "navOriginal": 227.63,
+      "pco": 51.86,
+      "profitForYear": 51.86,
+      "peContBasicOriginal": 22.91,
+      "dividendPct": "140.00, 20%B",
+      "dividendYield": 1.17
+    },
+    {
+      "year": 2022,
+      "epsBasic": 9.5,
+      "nav": 187.52,
+      "profit": 11.33,
+      "pe": 202.85,
+      "comprehensive": 11.23,
+      "oci": -0.1,
+      "epsContBasicOriginal": 9.5,
+      "navOriginal": 187.52,
+      "pco": 11.33,
+      "profitForYear": 11.33,
+      "peContBasicOriginal": 202.85,
+      "dividendPct": "40.00, 10% B",
+      "dividendYield": 0.21
+    },
+    {
+      "year": 2023,
+      "epsBasic": 21.78,
+      "nav": 188.63,
+      "profit": 28.58,
+      "pe": 84.54,
+      "comprehensive": 28.55,
+      "oci": -0.03,
+      "epsContBasicOriginal": 21.78,
+      "epsContBasicRestated": 19.8,
+      "navOriginal": 188.63,
+      "navRestated": 171.47,
+      "pco": 28.58,
+      "profitForYear": 28.58,
+      "peContBasicOriginal": 84.54,
+      "dividendPct": "60.00, 10%B",
+      "dividendYield": 0.33
+    },
+    {
+      "year": 2024,
+      "epsBasic": 24.82,
+      "nav": 190.87,
+      "profit": 35.82,
+      "pe": 57.21,
+      "comprehensive": 35.48,
+      "oci": -0.34,
+      "epsContBasicOriginal": 24.82,
+      "epsContBasicRestated": 22.56,
+      "navOriginal": 190.87,
+      "navRestated": 173.48,
+      "pco": 35.82,
+      "profitForYear": 35.82,
+      "peContBasicOriginal": 57.21,
+      "dividendPct": "80.00, 10% B",
+      "dividendYield": 0.56
+    },
+    {
+      "year": 2025,
+      "epsBasic": 43.19,
+      "nav": 209.35,
+      "profit": 68.57,
+      "pe": 61.73,
+      "comprehensive": 67.89,
+      "oci": -0.68,
+      "epsContBasicOriginal": 43.19,
+      "navOriginal": 209.35,
+      "pco": 68.57,
+      "profitForYear": 68.57,
+      "peContBasicOriginal": 61.73,
+      "dividendPct": "80.00, 50% B",
+      "dividendYield": 0.3
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 140,
+      "stock_pct": 20,
+      "yield_pct": 1.17,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 40,
+      "stock_pct": 10,
+      "yield_pct": 0.21,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 60,
+      "stock_pct": 10,
+      "yield_pct": 0.33,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 80,
+      "stock_pct": 10,
+      "yield_pct": 0.56,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 80,
+      "stock_pct": 50,
+      "yield_pct": 0.3,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 15.04,
+        "government": 51,
+        "institution": 12.61,
+        "foreign": 0,
+        "public": 21.35
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 15.04,
+        "government": 51,
+        "institution": 6.29,
+        "foreign": 0,
+        "public": 27.67
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 15.04,
+        "government": 51,
+        "institution": 6.11,
+        "foreign": 0,
+        "public": 27.85
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 1422.6,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 2381424,
+      "week52_low": 1417.9,
+      "week52_high": 2600
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 36.23
+      },
+      {
+        "year": 2019,
+        "eps": 23.45
+      },
+      {
+        "year": 2020,
+        "eps": 5.43
+      },
+      {
+        "year": 2021,
+        "eps": 52.18
+      },
+      {
+        "year": 2022,
+        "eps": 9.5
+      },
+      {
+        "year": 2023,
+        "eps": 21.78
+      },
+      {
+        "year": 2024,
+        "eps": 24.82
+      },
+      {
+        "year": 2025,
+        "eps": 43.19
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 169.31
+      },
+      {
+        "year": 2019,
+        "nav": 182.76
+      },
+      {
+        "year": 2020,
+        "nav": 178.45
+      },
+      {
+        "year": 2021,
+        "nav": 227.63
+      },
+      {
+        "year": 2022,
+        "nav": 187.52
+      },
+      {
+        "year": 2023,
+        "nav": 188.63
+      },
+      {
+        "year": 2024,
+        "nav": 190.87
+      },
+      {
+        "year": 2025,
+        "nav": 209.35
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 36.02
+      },
+      {
+        "year": 2019,
+        "profit_mn": 23.31
+      },
+      {
+        "year": 2020,
+        "profit_mn": 5.4
+      },
+      {
+        "year": 2021,
+        "profit_mn": 51.86
+      },
+      {
+        "year": 2022,
+        "profit_mn": 11.33
+      },
+      {
+        "year": 2023,
+        "profit_mn": 28.58
+      },
+      {
+        "year": 2024,
+        "profit_mn": 35.82
+      },
+      {
+        "year": 2025,
+        "profit_mn": 68.57
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 140,
+        "stock_pct": 20,
+        "yield_pct": 1.17,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 40,
+        "stock_pct": 10,
+        "yield_pct": 0.21,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 60,
+        "stock_pct": 10,
+        "yield_pct": 0.33,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 80,
+        "stock_pct": 10,
+        "yield_pct": 0.56,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 80,
+        "stock_pct": 50,
+        "yield_pct": 0.3,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/EASTRNLUB",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

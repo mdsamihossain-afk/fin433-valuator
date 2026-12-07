@@ -1,0 +1,378 @@
+{
+  "code": "CENTRALPHL",
+  "name": "Central Pharmaceuticals Limited",
+  "sector": "PharmaChem",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2013,
+  "isin": "BD0487CPL007",
+  "scrip_code": 18488,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1198008440,
+  "authorized_capital": 3000,
+  "shares_outstanding": 119800844,
+  "market_cap": 1006327089.6,
+  "free_float_pct": 92.32924101937,
+  "year_end": "June",
+  "agm_date": "30-12-2025",
+  "website": "www.centralphl1980.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 8.5,
+    "prev_close": 8.4,
+    "open": 8.5,
+    "high": 8.7,
+    "low": 8.5,
+    "as_of_date": "2026-12-06",
+    "week52_low": 8,
+    "week52_high": 12.5,
+    "pe": 0,
+    "eps": -0.18,
+    "nav": 6.87,
+    "dividend_yield": 0,
+    "volume": 485348,
+    "trades": 246
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 0.53,
+      "nav": 15.79,
+      "profit": 60.91,
+      "pe": 28.47,
+      "comprehensive": 60.91,
+      "oci": 0,
+      "epsContBasicOriginal": 0.53,
+      "epsContBasicRestated": 0.51,
+      "navOriginal": 15.79,
+      "navRestated": 15.04,
+      "pco": 60.91,
+      "profitForYear": 60.91,
+      "peContBasicOriginal": 28.47,
+      "dividendPct": "5%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": 0.48,
+      "nav": 14.87,
+      "profit": 57.09,
+      "pe": 26.44,
+      "comprehensive": 57.09,
+      "oci": 0,
+      "epsContBasicOriginal": 0.48,
+      "navOriginal": 14.87,
+      "pco": 57.09,
+      "profitForYear": 57.09,
+      "peContBasicOriginal": 26.44,
+      "dividendPct": "1.00",
+      "dividendYield": 0.79
+    },
+    {
+      "year": 2020,
+      "epsBasic": -9.24,
+      "nav": 6.6,
+      "profit": -1107,
+      "comprehensive": -1107,
+      "oci": 0,
+      "epsContBasicOriginal": -9.24,
+      "navOriginal": 6.6,
+      "pco": -1107,
+      "profitForYear": -1107
+    },
+    {
+      "year": 2021,
+      "epsBasic": -0.07,
+      "nav": 6.53,
+      "profit": -8.6,
+      "comprehensive": -8.6,
+      "oci": 0,
+      "epsContBasicOriginal": -0.07,
+      "navOriginal": 6.53,
+      "pco": -8.6,
+      "profitForYear": -8.6
+    },
+    {
+      "year": 2022,
+      "epsBasic": -0.57,
+      "nav": 5.96,
+      "profit": -68.25,
+      "comprehensive": -68.25,
+      "oci": 0,
+      "epsContBasicOriginal": -0.57,
+      "navOriginal": 5.96,
+      "pco": -68.25,
+      "profitForYear": -68.25
+    },
+    {
+      "year": 2023,
+      "epsBasic": -0.37,
+      "nav": 5.59,
+      "profit": -43.96,
+      "comprehensive": -43.96,
+      "oci": 0,
+      "epsContBasicOriginal": -0.37,
+      "navOriginal": 5.59,
+      "pco": -43.96,
+      "profitForYear": -43.96
+    },
+    {
+      "year": 2024,
+      "epsBasic": -0.35,
+      "nav": 7.06,
+      "profit": -42.42,
+      "comprehensive": -42.42,
+      "oci": 0,
+      "epsContBasicOriginal": -0.35,
+      "navOriginal": 7.06,
+      "pco": -42.42,
+      "profitForYear": -42.42
+    },
+    {
+      "year": 2025,
+      "epsBasic": -0.18,
+      "nav": 6.87,
+      "profit": -21.98,
+      "comprehensive": -21.98,
+      "oci": 0,
+      "epsContBasicOriginal": -0.18,
+      "navOriginal": 6.87,
+      "pco": -21.98,
+      "profitForYear": -21.98
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 7.67,
+        "government": 0,
+        "institution": 7.29,
+        "foreign": 0,
+        "public": 85.04
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 7.67,
+        "government": 0,
+        "institution": 7.1,
+        "foreign": 0,
+        "public": 85.23
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 7.67,
+        "government": 0,
+        "institution": 7.16,
+        "foreign": 0,
+        "public": 85.17
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 8.5,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 119800844,
+      "week52_low": 8,
+      "week52_high": 12.5
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 0.53
+      },
+      {
+        "year": 2019,
+        "eps": 0.48
+      },
+      {
+        "year": 2020,
+        "eps": -9.24
+      },
+      {
+        "year": 2021,
+        "eps": -0.07
+      },
+      {
+        "year": 2022,
+        "eps": -0.57
+      },
+      {
+        "year": 2023,
+        "eps": -0.37
+      },
+      {
+        "year": 2024,
+        "eps": -0.35
+      },
+      {
+        "year": 2025,
+        "eps": -0.18
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 15.79
+      },
+      {
+        "year": 2019,
+        "nav": 14.87
+      },
+      {
+        "year": 2020,
+        "nav": 6.6
+      },
+      {
+        "year": 2021,
+        "nav": 6.53
+      },
+      {
+        "year": 2022,
+        "nav": 5.96
+      },
+      {
+        "year": 2023,
+        "nav": 5.59
+      },
+      {
+        "year": 2024,
+        "nav": 7.06
+      },
+      {
+        "year": 2025,
+        "nav": 6.87
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 60.91
+      },
+      {
+        "year": 2019,
+        "profit_mn": 57.09
+      },
+      {
+        "year": 2020,
+        "profit_mn": -1107
+      },
+      {
+        "year": 2021,
+        "profit_mn": -8.6
+      },
+      {
+        "year": 2022,
+        "profit_mn": -68.25
+      },
+      {
+        "year": 2023,
+        "profit_mn": -43.96
+      },
+      {
+        "year": 2024,
+        "profit_mn": -42.42
+      },
+      {
+        "year": 2025,
+        "profit_mn": -21.98
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/CENTRALPHL",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

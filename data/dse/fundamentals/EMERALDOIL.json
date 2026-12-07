@@ -1,0 +1,387 @@
+{
+  "code": "EMERALDOIL",
+  "name": "Emerald Oil Industries Ltd.",
+  "sector": "FoodAllied",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2014,
+  "isin": "BD0295EOIL07",
+  "scrip_code": 14295,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 912720040,
+  "authorized_capital": 1000,
+  "shares_outstanding": 91272004,
+  "market_cap": 2354817703.2000003,
+  "free_float_pct": 45.503410881611,
+  "year_end": "June",
+  "agm_date": "27-12-2023",
+  "website": "www.spondonoil.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 26.1,
+    "prev_close": 25.8,
+    "open": 26.5,
+    "high": 26.6,
+    "low": 25.7,
+    "as_of_date": "2026-12-06",
+    "week52_low": 11.5,
+    "week52_high": 31.8,
+    "pe": 35.75342465753425,
+    "eps": 0.73,
+    "nav": -10.37,
+    "dividend_yield": 0.72,
+    "volume": 142765,
+    "trades": 136
+  },
+  "annual_financials": [
+    {
+      "year": 2015,
+      "epsBasic": 3.1,
+      "nav": 16.29,
+      "profit": 152.82,
+      "pe": 11.58,
+      "comprehensive": 152.82,
+      "oci": 0,
+      "epsContBasicOriginal": 3.1,
+      "epsContBasicRestated": 2.82,
+      "navOriginal": 16.29,
+      "navRestated": 14.81,
+      "pco": 152.82,
+      "profitForYear": 152.82,
+      "peContBasicOriginal": 11.58,
+      "peContBasicRestated": 12.73,
+      "dividendPct": "10.00, 10%B",
+      "dividendYield": 2.79
+    },
+    {
+      "year": 2016,
+      "epsBasic": 3.33,
+      "nav": 17.23,
+      "profit": 180.72,
+      "pe": 13.96,
+      "comprehensive": 180.72,
+      "oci": 0,
+      "epsContBasicOriginal": 3.33,
+      "navOriginal": 17.23,
+      "pco": 180.72,
+      "profitForYear": 180.72,
+      "peContBasicOriginal": 13.96,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2018,
+      "epsBasic": -1.97,
+      "nav": -19.43,
+      "profit": -117.65,
+      "comprehensive": -117.65,
+      "oci": 0,
+      "epsContBasicOriginal": -1.97,
+      "navOriginal": -19.43,
+      "pco": -117.65,
+      "profitForYear": -117.65
+    },
+    {
+      "year": 2019,
+      "epsBasic": -1.14,
+      "nav": -20.57,
+      "profit": -68.26,
+      "comprehensive": -68.26,
+      "oci": 0,
+      "epsContBasicOriginal": -1.14,
+      "navOriginal": -20.57,
+      "pco": -68.26,
+      "profitForYear": -68.26
+    },
+    {
+      "year": 2020,
+      "epsBasic": -0.76,
+      "nav": -19.99,
+      "profit": -46.31,
+      "comprehensive": -46.31,
+      "oci": 0,
+      "epsContBasicOriginal": -0.76,
+      "navOriginal": -19.99,
+      "pco": -46.31,
+      "profitForYear": -46.31
+    },
+    {
+      "year": 2021,
+      "epsBasic": -0.58,
+      "nav": -20.29,
+      "profit": -36.23,
+      "comprehensive": -36.23,
+      "oci": 0,
+      "epsContBasicOriginal": -0.58,
+      "navOriginal": -20.29,
+      "pco": -36.23,
+      "profitForYear": -36.23
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.17,
+      "nav": -12.85,
+      "profit": 12.12,
+      "pe": 203.1,
+      "comprehensive": 12.12,
+      "oci": 0,
+      "epsContBasicOriginal": 0.17,
+      "navOriginal": -12.85,
+      "pco": 12.12,
+      "profitForYear": 12.12,
+      "peContBasicOriginal": 203.1,
+      "dividendPct": "2.00",
+      "dividendYield": 0.57
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.73,
+      "nav": -10.37,
+      "profit": 66.02,
+      "pe": 190.28,
+      "comprehensive": 66.02,
+      "oci": 0,
+      "epsContBasicOriginal": 0.73,
+      "navOriginal": -10.37,
+      "pco": 66.02,
+      "profitForYear": 66.02,
+      "peContBasicOriginal": 190.28,
+      "dividendPct": "10.00",
+      "dividendYield": 0.72
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2019,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2020,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 0.57,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 0.72,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2023 (year ended)",
+      "pattern": {
+        "sponsor": 38.26,
+        "government": 0,
+        "institution": 7.45,
+        "foreign": 0,
+        "public": 54.29
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 54.5,
+        "government": 0,
+        "institution": 4.5,
+        "foreign": 0,
+        "public": 41
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 54.5,
+        "government": 0,
+        "institution": 4.55,
+        "foreign": 0,
+        "public": 40.95
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 26.1,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 91272004,
+      "week52_low": 11.5,
+      "week52_high": 31.8
+    },
+    "annual_eps": [
+      {
+        "year": 2015,
+        "eps": 3.1
+      },
+      {
+        "year": 2016,
+        "eps": 3.33
+      },
+      {
+        "year": 2018,
+        "eps": -1.97
+      },
+      {
+        "year": 2019,
+        "eps": -1.14
+      },
+      {
+        "year": 2020,
+        "eps": -0.76
+      },
+      {
+        "year": 2021,
+        "eps": -0.58
+      },
+      {
+        "year": 2022,
+        "eps": 0.17
+      },
+      {
+        "year": 2023,
+        "eps": 0.73
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2015,
+        "nav": 16.29
+      },
+      {
+        "year": 2016,
+        "nav": 17.23
+      },
+      {
+        "year": 2018,
+        "nav": -19.43
+      },
+      {
+        "year": 2019,
+        "nav": -20.57
+      },
+      {
+        "year": 2020,
+        "nav": -19.99
+      },
+      {
+        "year": 2021,
+        "nav": -20.29
+      },
+      {
+        "year": 2022,
+        "nav": -12.85
+      },
+      {
+        "year": 2023,
+        "nav": -10.37
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2015,
+        "profit_mn": 152.82
+      },
+      {
+        "year": 2016,
+        "profit_mn": 180.72
+      },
+      {
+        "year": 2018,
+        "profit_mn": -117.65
+      },
+      {
+        "year": 2019,
+        "profit_mn": -68.26
+      },
+      {
+        "year": 2020,
+        "profit_mn": -46.31
+      },
+      {
+        "year": 2021,
+        "profit_mn": -36.23
+      },
+      {
+        "year": 2022,
+        "profit_mn": 12.12
+      },
+      {
+        "year": 2023,
+        "profit_mn": 66.02
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2019,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2020,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 0.57,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 0.72,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/EMERALDOIL",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

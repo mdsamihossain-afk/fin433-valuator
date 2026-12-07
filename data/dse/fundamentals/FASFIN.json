@@ -1,0 +1,375 @@
+{
+  "code": "FASFIN",
+  "name": "FAS Finance & Investment Limited",
+  "sector": "Financial In",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2008,
+  "isin": "BD0146FAS009",
+  "scrip_code": 11146,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1490773640,
+  "authorized_capital": 2100,
+  "shares_outstanding": 149077364,
+  "market_cap": 372693410,
+  "free_float_pct": 86.796875480036,
+  "year_end": "December",
+  "agm_date": "11-10-2025",
+  "website": "www.fasbd.com",
+  "financial_statements_url": "FAS Finance & Investment",
+  "market_snapshot": {
+    "price": 2.5,
+    "prev_close": 2.5,
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "as_of_date": "2026-12-06",
+    "week52_low": 0.41,
+    "week52_high": 4.2,
+    "pe": 0,
+    "eps": -21.37,
+    "nav": -125.55,
+    "dividend_yield": 0,
+    "volume": 0,
+    "trades": 0
+  },
+  "annual_financials": [
+    {
+      "year": 2017,
+      "epsBasic": 1.1,
+      "nav": 14.67,
+      "profit": 142.51,
+      "pe": 19.65,
+      "comprehensive": 142.51,
+      "oci": 0,
+      "epsContBasicOriginal": 1.1,
+      "navOriginal": 14.67,
+      "pco": 142.51,
+      "profitForYear": 142.51,
+      "peContBasicOriginal": 19.65,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2018,
+      "epsBasic": 0.85,
+      "nav": 14.19,
+      "profit": 120.11,
+      "pe": 15.96,
+      "comprehensive": 120.11,
+      "oci": 0,
+      "epsContBasicOriginal": 0.85,
+      "navOriginal": 14.19,
+      "pco": 120.11,
+      "profitForYear": 120.11,
+      "peContBasicOriginal": 15.96,
+      "dividendPct": "5%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": -10.12,
+      "nav": 1.93,
+      "profit": -1508.52,
+      "comprehensive": -1508.52,
+      "oci": 0,
+      "epsContBasicOriginal": -10.12,
+      "navOriginal": 1.93,
+      "pco": -1508.52,
+      "profitForYear": -1508.52
+    },
+    {
+      "year": 2020,
+      "epsBasic": -14.61,
+      "nav": -13.4,
+      "profit": -2178.03,
+      "comprehensive": -2178.03,
+      "oci": 0,
+      "epsContBasicOriginal": -14.61,
+      "navOriginal": -13.4,
+      "pco": -2178.03,
+      "profitForYear": -2178.03
+    },
+    {
+      "year": 2021,
+      "epsBasic": -19.94,
+      "nav": -33.32,
+      "profit": -2971.97,
+      "comprehensive": -2971.97,
+      "oci": 0,
+      "epsContBasicOriginal": -19.94,
+      "navOriginal": -33.32,
+      "pco": -2971.97,
+      "profitForYear": -2971.97
+    },
+    {
+      "year": 2022,
+      "epsBasic": -47.84,
+      "nav": -86.14,
+      "profit": -7132.36,
+      "comprehensive": -7132.36,
+      "oci": 0,
+      "epsContBasicOriginal": -47.84,
+      "navOriginal": -86.14,
+      "pco": -7132.36,
+      "profitForYear": -7132.36
+    },
+    {
+      "year": 2023,
+      "epsBasic": -19.37,
+      "nav": -105.42,
+      "profit": -2888.2,
+      "comprehensive": -2888.2,
+      "oci": 0,
+      "epsContBasicOriginal": -19.37,
+      "navOriginal": -105.42,
+      "pco": -2888.2,
+      "profitForYear": -2888.2
+    },
+    {
+      "year": 2024,
+      "epsBasic": -21.37,
+      "nav": -125.55,
+      "profit": -3185.06,
+      "comprehensive": -3185.06,
+      "oci": 0,
+      "epsContBasicOriginal": -21.37,
+      "navOriginal": -125.55,
+      "pco": -3185.06,
+      "profitForYear": -3185.06
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2020,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2024 (year ended)",
+      "pattern": {
+        "sponsor": 13.2,
+        "government": 0,
+        "institution": 7.95,
+        "foreign": 0,
+        "public": 78.85
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 13.2,
+        "government": 0,
+        "institution": 7.9,
+        "foreign": 0,
+        "public": 78.9
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 13.2,
+        "government": 0,
+        "institution": 7.9,
+        "foreign": 0,
+        "public": 78.9
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 2.5,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 149077364,
+      "week52_low": 0.41,
+      "week52_high": 4.2
+    },
+    "annual_eps": [
+      {
+        "year": 2017,
+        "eps": 1.1
+      },
+      {
+        "year": 2018,
+        "eps": 0.85
+      },
+      {
+        "year": 2019,
+        "eps": -10.12
+      },
+      {
+        "year": 2020,
+        "eps": -14.61
+      },
+      {
+        "year": 2021,
+        "eps": -19.94
+      },
+      {
+        "year": 2022,
+        "eps": -47.84
+      },
+      {
+        "year": 2023,
+        "eps": -19.37
+      },
+      {
+        "year": 2024,
+        "eps": -21.37
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2017,
+        "nav": 14.67
+      },
+      {
+        "year": 2018,
+        "nav": 14.19
+      },
+      {
+        "year": 2019,
+        "nav": 1.93
+      },
+      {
+        "year": 2020,
+        "nav": -13.4
+      },
+      {
+        "year": 2021,
+        "nav": -33.32
+      },
+      {
+        "year": 2022,
+        "nav": -86.14
+      },
+      {
+        "year": 2023,
+        "nav": -105.42
+      },
+      {
+        "year": 2024,
+        "nav": -125.55
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2017,
+        "profit_mn": 142.51
+      },
+      {
+        "year": 2018,
+        "profit_mn": 120.11
+      },
+      {
+        "year": 2019,
+        "profit_mn": -1508.52
+      },
+      {
+        "year": 2020,
+        "profit_mn": -2178.03
+      },
+      {
+        "year": 2021,
+        "profit_mn": -2971.97
+      },
+      {
+        "year": 2022,
+        "profit_mn": -7132.36
+      },
+      {
+        "year": 2023,
+        "profit_mn": -2888.2
+      },
+      {
+        "year": 2024,
+        "profit_mn": -3185.06
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2020,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/FASFIN",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

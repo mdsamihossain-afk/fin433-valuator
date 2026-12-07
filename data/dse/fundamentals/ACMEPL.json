@@ -1,0 +1,311 @@
+{
+  "code": "ACMEPL",
+  "name": "ACME Pesticides Limited",
+  "sector": "PharmaChem",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2021,
+  "isin": "BD0496APL002",
+  "scrip_code": 18496,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1350000000,
+  "authorized_capital": 1500,
+  "shares_outstanding": 135000000,
+  "market_cap": 3456000000,
+  "free_float_pct": 62.682599259259,
+  "year_end": "June",
+  "agm_date": "29-12-2025",
+  "website": "www.acmepesticides.com",
+  "financial_statements_url": "https://acmepesticides.com/apl-annual-report/",
+  "market_snapshot": {
+    "price": 24.6,
+    "prev_close": 25.6,
+    "open": 25.8,
+    "high": 26.2,
+    "low": 24.4,
+    "as_of_date": "2026-12-06",
+    "week52_low": 15.1,
+    "week52_high": 29.3,
+    "pe": 0,
+    "eps": -1.14,
+    "nav": 16.41,
+    "dividend_yield": 0.01,
+    "volume": 5459305,
+    "trades": 3269
+  },
+  "annual_financials": [
+    {
+      "year": 2021,
+      "epsBasic": 2.12,
+      "nav": 18.48,
+      "profit": 222.09,
+      "comprehensive": 222.09,
+      "oci": 0,
+      "epsContBasicOriginal": 2.12,
+      "epsContDiluted": 1.65,
+      "navOriginal": 18.48,
+      "navDiluted": 16.59,
+      "pco": 222.09,
+      "profitForYear": 222.09
+    },
+    {
+      "year": 2022,
+      "epsBasic": 1.51,
+      "nav": 17.99,
+      "profit": 188.8,
+      "pe": 22.48,
+      "comprehensive": 188.8,
+      "oci": 0,
+      "epsContBasicOriginal": 1.51,
+      "navOriginal": 17.99,
+      "pco": 188.8,
+      "profitForYear": 188.8,
+      "peContBasicOriginal": 22.48,
+      "dividendPct": "5.00",
+      "dividendYield": 1.47
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.96,
+      "nav": 18.35,
+      "profit": 129.99,
+      "pe": 36.77,
+      "comprehensive": 129.99,
+      "oci": 0,
+      "epsContBasicOriginal": 0.96,
+      "navOriginal": 18.35,
+      "pco": 129.99,
+      "profitForYear": 129.99,
+      "peContBasicOriginal": 36.77,
+      "dividendPct": "0.10",
+      "dividendYield": 0.03
+    },
+    {
+      "year": 2024,
+      "epsBasic": -0.76,
+      "nav": 17.58,
+      "profit": -102.75,
+      "comprehensive": -102.75,
+      "oci": 0,
+      "epsContBasicOriginal": -0.76,
+      "navOriginal": 17.58,
+      "pco": -102.75,
+      "profitForYear": -102.75,
+      "dividendPct": "0.25",
+      "dividendYield": 0.17
+    },
+    {
+      "year": 2025,
+      "epsBasic": -1.14,
+      "nav": 16.41,
+      "profit": -153.79,
+      "comprehensive": -153.79,
+      "oci": 0,
+      "epsContBasicOriginal": -1.14,
+      "navOriginal": 16.41,
+      "pco": -153.79,
+      "profitForYear": -153.79,
+      "dividendPct": "0.01",
+      "dividendYield": 0.01
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 1.47,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0.1,
+      "stock_pct": 0,
+      "yield_pct": 0.03,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0.25,
+      "stock_pct": 0,
+      "yield_pct": 0.17,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0.01,
+      "stock_pct": 0,
+      "yield_pct": 0.01,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 31.8,
+        "government": 0,
+        "institution": 14.83,
+        "foreign": 0,
+        "public": 53.37
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 31.8,
+        "government": 0,
+        "institution": 17.47,
+        "foreign": 0,
+        "public": 50.73
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 31.8,
+        "government": 0,
+        "institution": 16.6,
+        "foreign": 0,
+        "public": 51.6
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 24.6,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 135000000,
+      "week52_low": 15.1,
+      "week52_high": 29.3
+    },
+    "annual_eps": [
+      {
+        "year": 2021,
+        "eps": 2.12
+      },
+      {
+        "year": 2022,
+        "eps": 1.51
+      },
+      {
+        "year": 2023,
+        "eps": 0.96
+      },
+      {
+        "year": 2024,
+        "eps": -0.76
+      },
+      {
+        "year": 2025,
+        "eps": -1.14
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2021,
+        "nav": 18.48
+      },
+      {
+        "year": 2022,
+        "nav": 17.99
+      },
+      {
+        "year": 2023,
+        "nav": 18.35
+      },
+      {
+        "year": 2024,
+        "nav": 17.58
+      },
+      {
+        "year": 2025,
+        "nav": 16.41
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2021,
+        "profit_mn": 222.09
+      },
+      {
+        "year": 2022,
+        "profit_mn": 188.8
+      },
+      {
+        "year": 2023,
+        "profit_mn": 129.99
+      },
+      {
+        "year": 2024,
+        "profit_mn": -102.75
+      },
+      {
+        "year": 2025,
+        "profit_mn": -153.79
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 1.47,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0.1,
+        "stock_pct": 0,
+        "yield_pct": 0.03,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0.25,
+        "stock_pct": 0,
+        "yield_pct": 0.17,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0.01,
+        "stock_pct": 0,
+        "yield_pct": 0.01,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/ACMEPL",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

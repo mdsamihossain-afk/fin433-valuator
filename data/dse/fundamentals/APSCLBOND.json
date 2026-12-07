@@ -1,0 +1,70 @@
+{
+  "code": "APSCLBOND",
+  "name": "APSCL Non-Convertible and Fully Redeemable Coupon Bearing Bond",
+  "sector": "CorpBond",
+  "category": "A",
+  "board": "DEBT",
+  "instrument_type": "Debt",
+  "listing_year": 2020,
+  "isin": "BD6004APSCL4",
+  "scrip_code": 26004,
+  "face_value": 1250,
+  "market_lot": 1,
+  "paid_up_capital": 250000000,
+  "authorized_capital": 30000,
+  "shares_outstanding": 200000,
+  "market_cap": 279100000,
+  "free_float_pct": 0,
+  "year_end": "June",
+  "agm_date": "27-12-2025",
+  "website": "www.apscl.gov.bd",
+  "financial_statements_url": "https://apscl.gov.bd/site/view/reports/%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%B9%E0%A6%BF%E0%A6%B8%E0%A6%BE%E0%A6%AC/-",
+  "market_snapshot": {
+    "price": 1308.5,
+    "prev_close": 1395.5,
+    "open": 1308.5,
+    "high": 1308.5,
+    "low": 1308.5,
+    "as_of_date": "2026-12-06",
+    "week52_low": 1040,
+    "week52_high": 2500,
+    "pe": 0,
+    "eps": 0,
+    "nav": 0,
+    "dividend_yield": 0,
+    "volume": 3,
+    "trades": 2
+  },
+  "annual_financials": [],
+  "dividends": [],
+  "shareholding": [],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 1308.5,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 200000,
+      "week52_low": 1040,
+      "week52_high": 2500
+    },
+    "annual_eps": [],
+    "annual_nav": [],
+    "annual_profit_mn": [],
+    "dividends": []
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/APSCLBOND",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

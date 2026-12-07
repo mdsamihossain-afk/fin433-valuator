@@ -1,0 +1,396 @@
+{
+  "code": "AFCAGRO",
+  "name": "AFC Agro Biotech Ltd.",
+  "sector": "PharmaChem",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2014,
+  "isin": "BD0489AFCAB3",
+  "scrip_code": 18489,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1152162000,
+  "authorized_capital": 3000,
+  "shares_outstanding": 115216200,
+  "market_cap": 668253960,
+  "free_float_pct": 72.158778019063,
+  "year_end": "June",
+  "agm_date": "29-12-2022",
+  "website": "www.afcagrobiotech.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 6.1,
+    "prev_close": 5.8,
+    "open": 6,
+    "high": 6.1,
+    "low": 5.8,
+    "as_of_date": "2026-12-06",
+    "week52_low": 4.6,
+    "week52_high": 8.3,
+    "pe": 27.727272727272727,
+    "eps": 0.22,
+    "nav": 18.19,
+    "dividend_yield": 0.2,
+    "volume": 182446,
+    "trades": 111
+  },
+  "annual_financials": [
+    {
+      "year": 2015.2,
+      "epsBasic": 1.76,
+      "profit": 111.55,
+      "pe": 33.06,
+      "comprehensive": 111.84,
+      "oci": 0.29,
+      "epsContBasicOriginal": 1.76,
+      "pco": 111.55,
+      "profitForYear": 111.55,
+      "peContBasicOriginal": 33.06
+    },
+    {
+      "year": 2015.3,
+      "epsBasic": 5.12,
+      "nav": 16.78,
+      "profit": 323.86,
+      "pe": 11.39,
+      "comprehensive": 324,
+      "oci": 0.14,
+      "epsContBasicOriginal": 5.12,
+      "epsContBasicRestated": 4.27,
+      "navOriginal": 16.78,
+      "navRestated": 13.98,
+      "pco": 323.86,
+      "profitForYear": 323.86,
+      "peContBasicOriginal": 11.39,
+      "peContBasicRestated": 13.65,
+      "dividendPct": "20%B"
+    },
+    {
+      "year": 2017,
+      "epsBasic": 3.49,
+      "nav": 17.47,
+      "profit": 264.6,
+      "pe": 17.04,
+      "comprehensive": 264.41,
+      "oci": -0.19,
+      "epsContBasicOriginal": 3.49,
+      "epsContBasicRestated": 2.91,
+      "navOriginal": 17.47,
+      "navRestated": 14.56,
+      "pco": 264.6,
+      "profitForYear": 264.6,
+      "peContBasicOriginal": 17.04,
+      "peContBasicRestated": 20.45,
+      "dividendPct": "20%B"
+    },
+    {
+      "year": 2018,
+      "epsBasic": 3.92,
+      "nav": 18.47,
+      "profit": 356.78,
+      "pe": 9.37,
+      "comprehensive": 356.89,
+      "oci": 0.11,
+      "epsContBasicOriginal": 3.92,
+      "navOriginal": 18.47,
+      "pco": 356.78,
+      "profitForYear": 356.78,
+      "peContBasicOriginal": 9.37,
+      "dividendPct": "15%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": 3.22,
+      "nav": 19.29,
+      "profit": 337.4,
+      "pe": 9.62,
+      "comprehensive": 337.4,
+      "oci": 0,
+      "epsContBasicOriginal": 3.22,
+      "epsContBasicRestated": 2.93,
+      "navOriginal": 19.29,
+      "navRestated": 17.53,
+      "pco": 337.4,
+      "profitForYear": 337.4,
+      "peContBasicOriginal": 9.62,
+      "peContBasicRestated": 20.45,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2020,
+      "epsBasic": 0.32,
+      "nav": 17.85,
+      "profit": 36.51,
+      "pe": 53.64,
+      "comprehensive": 36.74,
+      "oci": 0.23,
+      "epsContBasicOriginal": 0.32,
+      "navOriginal": 17.85,
+      "pco": 36.51,
+      "profitForYear": 36.51,
+      "peContBasicOriginal": 53.64
+    },
+    {
+      "year": 2021,
+      "epsBasic": 0.15,
+      "nav": 18,
+      "profit": 17.64,
+      "pe": 130.6,
+      "comprehensive": 17.87,
+      "oci": 0.23,
+      "epsContBasicOriginal": 0.15,
+      "navOriginal": 18,
+      "pco": 17.64,
+      "profitForYear": 17.64,
+      "peContBasicOriginal": 130.6,
+      "dividendPct": "0.50",
+      "dividendYield": 0.25
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.22,
+      "nav": 18.19,
+      "profit": 25.63,
+      "pe": 114.17,
+      "comprehensive": 25.88,
+      "oci": 0.25,
+      "epsContBasicOriginal": 0.22,
+      "navOriginal": 18.19,
+      "pco": 25.63,
+      "profitForYear": 25.63,
+      "peContBasicOriginal": 114.17,
+      "dividendPct": "0.50",
+      "dividendYield": 0.2
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2018,
+      "cash_pct": 0,
+      "stock_pct": 15,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2019,
+      "cash_pct": 0,
+      "stock_pct": 10,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2020,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 0.5,
+      "stock_pct": 0,
+      "yield_pct": 0.25,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0.5,
+      "stock_pct": 0,
+      "yield_pct": 0.2,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2022 (year ended)",
+      "pattern": {
+        "sponsor": 30.29,
+        "government": 0,
+        "institution": 36.51,
+        "foreign": 0,
+        "public": 33.2
+      }
+    },
+    {
+      "date": "Jan 31, 2024",
+      "pattern": {
+        "sponsor": 27.84,
+        "government": 0,
+        "institution": 33.18,
+        "foreign": 0,
+        "public": 38.98
+      }
+    },
+    {
+      "date": "Feb 29, 2024",
+      "pattern": {
+        "sponsor": 27.84,
+        "government": 0,
+        "institution": 34.11,
+        "foreign": 0,
+        "public": 38.05
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 6.1,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 115216200,
+      "week52_low": 4.6,
+      "week52_high": 8.3
+    },
+    "annual_eps": [
+      {
+        "year": 2015.2,
+        "eps": 1.76
+      },
+      {
+        "year": 2015.3,
+        "eps": 5.12
+      },
+      {
+        "year": 2017,
+        "eps": 3.49
+      },
+      {
+        "year": 2018,
+        "eps": 3.92
+      },
+      {
+        "year": 2019,
+        "eps": 3.22
+      },
+      {
+        "year": 2020,
+        "eps": 0.32
+      },
+      {
+        "year": 2021,
+        "eps": 0.15
+      },
+      {
+        "year": 2022,
+        "eps": 0.22
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2015.3,
+        "nav": 16.78
+      },
+      {
+        "year": 2017,
+        "nav": 17.47
+      },
+      {
+        "year": 2018,
+        "nav": 18.47
+      },
+      {
+        "year": 2019,
+        "nav": 19.29
+      },
+      {
+        "year": 2020,
+        "nav": 17.85
+      },
+      {
+        "year": 2021,
+        "nav": 18
+      },
+      {
+        "year": 2022,
+        "nav": 18.19
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2015.2,
+        "profit_mn": 111.55
+      },
+      {
+        "year": 2015.3,
+        "profit_mn": 323.86
+      },
+      {
+        "year": 2017,
+        "profit_mn": 264.6
+      },
+      {
+        "year": 2018,
+        "profit_mn": 356.78
+      },
+      {
+        "year": 2019,
+        "profit_mn": 337.4
+      },
+      {
+        "year": 2020,
+        "profit_mn": 36.51
+      },
+      {
+        "year": 2021,
+        "profit_mn": 17.64
+      },
+      {
+        "year": 2022,
+        "profit_mn": 25.63
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2018,
+        "cash_pct": 0,
+        "stock_pct": 15,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2019,
+        "cash_pct": 0,
+        "stock_pct": 10,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2020,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 0.5,
+        "stock_pct": 0,
+        "yield_pct": 0.25,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0.5,
+        "stock_pct": 0,
+        "yield_pct": 0.2,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/AFCAGRO",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}
