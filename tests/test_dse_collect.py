@@ -7,11 +7,13 @@ from pathlib import Path
 
 from fin433_valuator.cli import build_parser
 from fin433_valuator.dse_collect import collect_dse
+from fin433_valuator.dse_backfill import backfill_amarstock
 from fin433_valuator.dse_parse import (
     code_filename,
     incremental_start,
     merge_price_rows,
     normalize_company,
+    parse_amarstock_eod,
     parse_company_html,
     parse_day_end_payload,
     read_price_csv,
@@ -84,8 +86,9 @@ def test_day_end_rows_merge_and_roundtrip():
     assert merged[-1]["close"] == 234
     assert merged[-1]["volume"] == 40000
     text = write_price_csv(merged)
-    assert text.splitlines()[0] == "date,open,high,low,close,ltp,ycp,trades,value_mn,volume"
+    assert text.splitlines()[0] == "date,open,high,low,close,ltp,ycp,trades,value_mn,volume,source"
     again = read_price_csv(text)
+    assert again[-1]["source"] == "dse"
     assert again[0]["value_mn"] == 1.5
     assert again[-1]["trades"] == 500
     assert incremental_start(again[-1]["date"]) == "2026-12-06"
@@ -147,6 +150,70 @@ def test_company_page_flight_data_and_normalizer():
     assert document["valuator_hints"]["annual_eps"][0] == {"year": 2018, "eps": 26.04}
     assert document["source"]["url"] == "https://dse.com.bd/company/GP"
     assert "million" in document["units"]["profit_reserve_oci_comprehensive"]
+
+
+def test_amarstock_backfill_keeps_dse_rows(tmp_path: Path):
+    official = parse_day_end_payload(
+        {
+            "rows": [
+                {
+                    "date": "2024-12-08",
+                    "openp": 319.6,
+                    "high": 319.6,
+                    "low": 316,
+                    "closep": 318.2,
+                    "ltp": 318.2,
+                    "ycp": 317.6,
+                    "trade": 843,
+                    "value": 32.418,
+                    "volume": 102040,
+                }
+            ]
+        }
+    )
+    (tmp_path / "prices").mkdir()
+    (tmp_path / "prices" / "GP.csv").write_text(write_price_csv(official), encoding="utf-8")
+    (tmp_path / "companies.csv").write_text(
+        "code,name\nGP,Grameenphone Ltd.\n",
+        encoding="utf-8",
+    )
+    calls: list[str] = []
+
+    def fetch(day: str) -> str:
+        calls.append(day)
+        if day == "1999-01-03":
+            return "Date,Scrip,Open,High,Low,Close,Volume\n19990103,GP,10,11,9,10.5,1000\n19990103,00DSEX,500,510,490,505,1\n"
+        return "Date,Scrip,Open,High,Low,Close,Volume\n20241208,GP,1,1,1,1,1\n"
+
+    stats = backfill_amarstock(
+        tmp_path,
+        start="1999-01-03",
+        end="1999-01-04",
+        fetch=fetch,
+        log=lambda _message: None,
+    )
+    rows = read_price_csv((tmp_path / "prices" / "GP.csv").read_text(encoding="utf-8"))
+    assert [row["date"] for row in rows] == ["1999-01-03", "2024-12-08"]
+    assert rows[0]["source"] == "amarstock"
+    assert rows[0]["close"] == 10.5
+    assert rows[0]["trades"] is None
+    assert rows[1]["close"] == 318.2
+    assert rows[1]["trades"] == 843
+    assert calls == ["1999-01-03", "1999-01-04"]
+    parsed = parse_amarstock_eod(
+        "Date,Scrip,Open,High,Low,Close,Volume\n19990103,00DSEX,1,1,1,1,1\n19990103,ACI,2,3,1,2.5,9\n"
+    )
+    assert [row["code"] for row in parsed] == ["ACI"]
+    assert stats["added_rows"] == 1
+
+    backfill_amarstock(
+        tmp_path,
+        start="1999-01-03",
+        end="1999-01-04",
+        fetch=fetch,
+        log=lambda _message: None,
+    )
+    assert calls == ["1999-01-03", "1999-01-04"]  # completed sessions are not downloaded again
 
 
 def test_filename_and_fundamental_eligibility():

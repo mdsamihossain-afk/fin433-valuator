@@ -34,7 +34,11 @@ PRICE_COLUMNS = (
     "trades",
     "value_mn",
     "volume",
+    "source",
 )
+
+# Fields the official day-end feed has and the Amarstock EOD file does not.
+_DSE_ONLY_FIELDS = ("ltp", "ycp", "trades", "value_mn")
 
 COMPANY_COLUMNS = (
     "code",
@@ -196,18 +200,70 @@ def parse_day_end_payload(payload: dict[str, Any]) -> list[dict[str, Any]]:
                 "trades": parse_number(raw.get("trade")),
                 "value_mn": parse_number(raw.get("value")),
                 "volume": parse_number(raw.get("volume")),
+                "source": "dse",
             }
         )
     return rows
 
 
+def _price_richness(row: dict[str, Any]) -> int:
+    return sum(row.get(key) is not None for key in _DSE_ONLY_FIELDS)
+
+
 def merge_price_rows(*groups: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """One row per date, oldest first. Later groups replace the same date."""
+    """One row per date, oldest first.
+
+    A later row replaces the same date when it is at least as detailed. An
+    Amarstock bar (open/high/low/close/volume only) does not overwrite an
+    official DSE bar that also has trades, value, and the previous close.
+    """
     by_date: dict[str, dict[str, Any]] = {}
     for group in groups:
         for row in group:
-            by_date[row["date"]] = row
+            previous = by_date.get(row["date"])
+            if previous is None or _price_richness(row) >= _price_richness(previous):
+                by_date[row["date"]] = row
     return [by_date[day] for day in sorted(by_date)]
+
+
+def parse_amarstock_eod(text: str) -> list[dict[str, Any]]:
+    """Parse one Amarstock unadjusted EOD file (every scrip for a single session).
+
+    Columns are ``Date,Scrip,Open,High,Low,Close,Volume`` with ``Date`` as
+    ``YYYYMMDD``. Index rows (``00DSEX`` and the other ``00`` codes) are dropped.
+    """
+    reader = csv.DictReader(io.StringIO(text.lstrip("\ufeff")))
+    rows: list[dict[str, Any]] = []
+    for raw in reader:
+        if not raw:
+            continue
+        code = str(raw.get("Scrip") or raw.get("scrip") or "").strip().upper()
+        if not code or code.startswith("00"):
+            continue
+        stamp = str(raw.get("Date") or raw.get("date") or "").strip()
+        if re.fullmatch(r"\d{8}", stamp):
+            day = f"{stamp[0:4]}-{stamp[4:6]}-{stamp[6:8]}"
+        elif re.fullmatch(r"\d{4}-\d{2}-\d{2}", stamp):
+            day = stamp
+        else:
+            continue
+        rows.append(
+            {
+                "code": code,
+                "date": day,
+                "open": parse_number(raw.get("Open") or raw.get("open")),
+                "high": parse_number(raw.get("High") or raw.get("high")),
+                "low": parse_number(raw.get("Low") or raw.get("low")),
+                "close": parse_number(raw.get("Close") or raw.get("close")),
+                "ltp": None,
+                "ycp": None,
+                "trades": None,
+                "value_mn": None,
+                "volume": parse_number(raw.get("Volume") or raw.get("volume")),
+                "source": "amarstock",
+            }
+        )
+    return rows
 
 
 def price_bounds(rows: list[dict[str, Any]]) -> tuple[str | None, str | None]:
@@ -248,6 +304,7 @@ def read_price_csv(text: str) -> list[dict[str, Any]]:
                 "trades": parse_number(raw.get("trades")),
                 "value_mn": parse_number(raw.get("value_mn")),
                 "volume": parse_number(raw.get("volume")),
+                "source": (raw.get("source") or "dse").strip() or "dse",
             }
         )
     return merge_price_rows(rows)

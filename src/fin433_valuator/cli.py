@@ -12,6 +12,7 @@ from fin433_valuator import __version__
 from fin433_valuator.engine import run_valuation
 from fin433_valuator.excel_export import export_workbook
 from fin433_valuator.ingest import load_upload_pack
+from fin433_valuator.dse_backfill import backfill_amarstock
 from fin433_valuator.dse_collect import DseClient, collect_dse, parse_code_list
 from fin433_valuator.us_workflow import build_us_fixture
 from fin433_valuator.validate import validate_pack
@@ -93,6 +94,23 @@ def cmd_fetch_dse(args: argparse.Namespace) -> int:
     if sleep_s < 0 or workers < 1 or max_age < 0:
         print("error: --sleep must be >= 0, --workers >= 1, and max age >= 0", file=sys.stderr)
         return 1
+
+    if args.backfill_amarstock:
+        try:
+            stats = backfill_amarstock(
+                Path(args.out),
+                start=args.backfill_from,
+                end=args.backfill_to,
+                sleep_s=sleep_s,
+                codes=parse_code_list(args.codes),
+            )
+        except Exception as exc:
+            print(f"error: Amarstock backfill failed: {exc}", file=sys.stderr)
+            return 1
+        print("AMARSTOCK BACKFILL")
+        print(f"  earliest={stats.get('earliest')} rows={stats.get('rows')} added={stats.get('added_rows')}")
+        print(f"  sessions={stats.get('sessions')} failed_days={len(stats.get('failed_days') or [])}")
+        return 0
 
     client = DseClient(sleep_s=sleep_s, timeout=float(args.timeout))
     try:
@@ -315,6 +333,21 @@ def build_parser() -> argparse.ArgumentParser:
         "--limit",
         default="0",
         help="Fetch at most N symbols after sorting (0 = all). For smoke tests.",
+    )
+    p_dse.add_argument(
+        "--backfill-amarstock",
+        action="store_true",
+        help="Merge unadjusted Amarstock EOD sessions from 1999-01-03 through 2024-12-07",
+    )
+    p_dse.add_argument(
+        "--backfill-from",
+        default="1999-01-03",
+        help="First Amarstock session to request (default: 1999-01-03, the archive start)",
+    )
+    p_dse.add_argument(
+        "--backfill-to",
+        default="2024-12-07",
+        help="Last Amarstock session to request (default: 2024-12-07, the day before the DSE archive)",
     )
     p_dse.set_defaults(func=cmd_fetch_dse)
 
