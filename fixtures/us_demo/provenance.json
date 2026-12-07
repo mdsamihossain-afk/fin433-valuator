@@ -1,0 +1,15 @@
+{
+  "source_notes": [
+    {
+      "source_type": "manual_estimate",
+      "name": "demo_fixture",
+      "detail": "Used when network unavailable"
+    }
+  ],
+  "fetch_context": {
+    "used_live_data": false
+  },
+  "notes": [
+    "Live fetch failed (HTTP Error 401: Unauthorized); generated demo US fixture."
+  ]
+}

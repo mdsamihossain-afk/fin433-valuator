@@ -12,7 +12,61 @@
     "income_statement": "income_statement.csv",
     "balance_sheet": "balance_sheet.csv",
     "ratios": "ratios.json",
-    "football_ranges": "football_ranges.json"
+    "football_ranges": "football_ranges.json",
+    "provenance": "provenance.json"
+  },
+  "standards": {
+    "source_hierarchy": [
+      "exchange",
+      "company_audited_report",
+      "company_interim_report",
+      "regulator",
+      "secondary_data_vendor",
+      "manual_estimate"
+    ],
+    "required_fields": {
+      "market": ["price", "as_of_date", "shares_outstanding"],
+      "assumptions": ["beta", "rf", "rm", "rd", "tax_wacc", "g"],
+      "relative": ["q1_eps", "q2_eps", "q3_eps", "fy_eps"]
+    },
+    "source_notes": [
+      {
+        "source_type": "exchange",
+        "name": "DSE price lock",
+        "detail": "SQURPHARMA market price, shares, and 52-week range locked as-of 2025-09-06",
+        "covers": ["market"]
+      },
+      {
+        "source_type": "company_audited_report",
+        "name": "Square Pharmaceuticals audited statements",
+        "detail": "Historical income statement and balance sheet anchors from the course upload pack",
+        "covers": ["income_statement", "balance_sheet"]
+      },
+      {
+        "source_type": "exchange",
+        "name": "DSE peer snapshot",
+        "detail": "Peer PE/PB/ROA/ROE with subject excluded from averages",
+        "covers": ["peers"]
+      },
+      {
+        "source_type": "manual_estimate",
+        "name": "WACC assumption anchors",
+        "detail": "beta, rf, rm, rd, tax rates, terminal g, and weights are course/model anchors not fully filing-tied",
+        "covers": ["assumptions"]
+      },
+      {
+        "source_type": "manual_estimate",
+        "name": "Forecast bridge scaffolding",
+        "detail": "DDM/FCFF forward arrays and football ranges are modeled course inputs",
+        "covers": ["forecast", "football_ranges"]
+      },
+      {
+        "source_type": "manual_estimate",
+        "name": "Relative EPS inputs",
+        "detail": "q1-q3/fy EPS for the relative method are pack/analyst inputs pending full filing tie-out",
+        "covers": ["relative"]
+      }
+    ]
   },
   "targets": {
     "wacc": 0.124626,

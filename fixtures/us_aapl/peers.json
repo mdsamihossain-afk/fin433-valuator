@@ -1,0 +1,50 @@
+{
+  "subject_ticker": "AAPL",
+  "peers": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "pe": 20.0,
+      "pb": 5.0,
+      "roa": 10.0,
+      "roe": 20.0,
+      "is_subject": true
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "pe": 32.0,
+      "pb": 11.0,
+      "roa": 15.0,
+      "roe": 31.0,
+      "is_subject": false
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "pe": 24.0,
+      "pb": 6.0,
+      "roa": 14.0,
+      "roe": 26.0,
+      "is_subject": false
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "pe": 42.0,
+      "pb": 8.0,
+      "roa": 6.0,
+      "roe": 18.0,
+      "is_subject": false
+    },
+    {
+      "ticker": "META",
+      "name": "Meta",
+      "pe": 28.0,
+      "pb": 9.0,
+      "roa": 19.0,
+      "roe": 34.0,
+      "is_subject": false
+    }
+  ]
+}

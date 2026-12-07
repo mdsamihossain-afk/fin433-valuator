@@ -170,11 +170,12 @@ def export_workbook(snapshot: dict[str, Any], path: Path | str) -> Path:
             "Relative — peer multiples excl subject; PE × TTM EPS (live)",
             "Weights_Football — method weights SoT + football ranges",
             "Ratios — liquidity, margins, returns, leverage",
+            "Peer_Diff — subject vs top peers; relative BUY/HOLD/SELL positioning",
         ],
         start=57,
     ):
         ws[f"A{i}"] = line
-    ws["A68"] = (
+    ws["A69"] = (
         "INSTRUCTION: Orange cells = locked inputs. Green cells = live outputs. "
         "Single locked price/date; one WACC; weights SoT on Weights_Football; peer P/E excl subject."
     )
@@ -685,6 +686,69 @@ def export_workbook(snapshot: dict[str, Any], path: Path | str) -> Path:
     ws[f"A{r + 5}"] = "ROA %"
     _input(ws[f"B{r + 5}"], ratios.get("subject_roa_pct", ""))
     _formula(ws[f"C{r + 5}"], "=Cover_Assumptions!B29")
+    _autosize(ws)
+
+    # --- Peer_Diff ---
+    ws = wb.create_sheet("Peer_Diff")
+    pdiff = snapshot.get("peer_decision_diff") or {}
+    ws["A1"] = f"Peer Decision Difference — {name}"
+    ws["A1"].font = HEADER
+    ws["A2"] = (
+        "Relative BUY/HOLD/SELL vs top peers on free/public metrics "
+        "(not absolute IV recommendation; does not affect decision_grade)."
+    )
+    ws["A4"] = "Subject ticker"
+    _input(ws["B4"], pdiff.get("subject_ticker") or peers.get("subject_ticker"))
+    ws["A5"] = "Source"
+    _input(ws["B5"], pdiff.get("source") or "upload_peers")
+    ws["A6"] = "Composite standing (0–1)"
+    _input(ws["B6"], pdiff.get("composite_standing_0_to_1"))
+    ws["A7"] = "Relative positioning"
+    _input(ws["B7"], pdiff.get("relative_positioning"))
+    ws["C7"] = pdiff.get("relative_positioning_note") or ""
+
+    ws["A9"] = "Metric"
+    ws["B9"] = "Subject"
+    ws["C9"] = "Peer mean"
+    ws["D9"] = "Delta"
+    ws["E9"] = "Delta %"
+    ws["F9"] = "Standing 0–1"
+    ws["G9"] = "vs peers"
+    for c in range(1, 8):
+        ws.cell(9, c).font = BOLD
+    metrics = pdiff.get("metrics") or {}
+    metric_order = ["pe", "pb", "roa", "roe"]
+    for i, key in enumerate(metric_order):
+        block = metrics.get(key) or {}
+        row = 10 + i
+        ws[f"A{row}"] = key.upper()
+        _input(ws[f"B{row}"], block.get("subject"))
+        _input(ws[f"C{row}"], block.get("peer_mean"))
+        _input(ws[f"D{row}"], block.get("delta"))
+        _input(ws[f"E{row}"], block.get("delta_pct"))
+        _input(ws[f"F{row}"], block.get("standing_0_to_1"))
+        _input(ws[f"G{row}"], block.get("direction_vs_peers"))
+
+    ws["A15"] = "Peers compared (top N)"
+    ws["A15"].font = BOLD
+    headers = ["Ticker", "Name", "P/E", "P/B", "ROA", "ROE", "Subject vs peer PE", "Yahoo enriched"]
+    for c, h in enumerate(headers, start=1):
+        ws.cell(16, c, h).font = BOLD
+    for i, prow in enumerate(pdiff.get("peers_compared") or []):
+        r = 17 + i
+        ws.cell(r, 1, prow.get("ticker"))
+        ws.cell(r, 2, prow.get("name"))
+        _input(ws.cell(r, 3), prow.get("pe"))
+        _input(ws.cell(r, 4), prow.get("pb"))
+        _input(ws.cell(r, 5), prow.get("roa"))
+        _input(ws.cell(r, 6), prow.get("roe"))
+        ws.cell(r, 7, prow.get("subject_vs_peer_pe"))
+        ws.cell(r, 8, "YES" if prow.get("yahoo_enriched") else "NO")
+
+    note_row = 17 + len(pdiff.get("peers_compared") or []) + 2
+    ws[f"A{note_row}"] = pdiff.get("disclaimer") or (
+        "Peer decision diff is contextual only; engine IV/WACC/gates remain authoritative."
+    )
     _autosize(ws)
 
     # Freeze panes / print niceties

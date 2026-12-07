@@ -1,0 +1,38 @@
+{
+  "source_notes": [
+    {
+      "source_type": "secondary_data_vendor",
+      "name": "Yahoo Finance",
+      "detail": "Yahoo Finance chart (public); price/52w lock"
+    },
+    {
+      "source_type": "sec_filing",
+      "name": "SEC CompanyFacts",
+      "detail": "Shares/revenue/net income/assets/liabilities/EPS where available"
+    },
+    {
+      "source_type": "secondary_data_vendor",
+      "name": "Beta",
+      "detail": "OLS beta vs SPY from Yahoo daily chart returns (1y)"
+    },
+    {
+      "source_type": "manual_estimate",
+      "name": "Model extrapolation",
+      "detail": "Forward forecast scaffolding + rf/rm anchors for CLI run"
+    }
+  ],
+  "fetch_context": {
+    "used_live_data": true,
+    "ticker": "AAPL",
+    "cik": "0000320193",
+    "yahoo_chart": true,
+    "yahoo_quote_summary": false,
+    "sec_companyfacts": true,
+    "soft_fails": [
+      "Yahoo quoteSummary soft-fail: HTTP 401 for query1.finance.yahoo.com"
+    ]
+  },
+  "notes": [
+    "Yahoo quoteSummary soft-fail: HTTP 401 for query1.finance.yahoo.com"
+  ]
+}

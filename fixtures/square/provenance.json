@@ -1,0 +1,48 @@
+{
+  "source_notes": [
+    {
+      "source_type": "exchange",
+      "name": "DSE price lock",
+      "detail": "SQURPHARMA market price, shares, and 52-week range locked as-of 2025-09-06",
+      "covers": ["market"]
+    },
+    {
+      "source_type": "company_audited_report",
+      "name": "Square Pharmaceuticals audited statements",
+      "detail": "Historical income statement and balance sheet anchors from the course upload pack",
+      "covers": ["income_statement", "balance_sheet"]
+    },
+    {
+      "source_type": "exchange",
+      "name": "DSE peer snapshot",
+      "detail": "Peer PE/PB/ROA/ROE with subject excluded from averages",
+      "covers": ["peers"]
+    },
+    {
+      "source_type": "manual_estimate",
+      "name": "WACC assumption anchors",
+      "detail": "beta, rf, rm, rd, tax rates, terminal g, and weights are course/model anchors not fully filing-tied",
+      "covers": ["assumptions"]
+    },
+    {
+      "source_type": "manual_estimate",
+      "name": "Forecast bridge scaffolding",
+      "detail": "DDM/FCFF forward arrays and football ranges are modeled course inputs",
+      "covers": ["forecast", "football_ranges"]
+    },
+    {
+      "source_type": "manual_estimate",
+      "name": "Relative EPS inputs",
+      "detail": "q1-q3/fy EPS for the relative method are pack/analyst inputs pending full filing tie-out",
+      "covers": ["relative"]
+    }
+  ],
+  "fetch_context": {
+    "used_live_data": false,
+    "pack": "fixtures/square",
+    "exchange": "DSE"
+  },
+  "notes": [
+    "Honest provenance: exchange/audit cover market and statements; assumptions, forecast, and relative EPS remain manual_estimate (confidence medium, not high)."
+  ]
+}

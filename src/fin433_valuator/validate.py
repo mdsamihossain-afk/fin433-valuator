@@ -38,9 +38,9 @@ def validate_pack(pack: UploadPack) -> ValidationResult:
     errors: list[str] = []
     warnings: list[str] = []
 
-    exchange = pack.manifest.get("exchange")
-    if exchange != "DSE":
-        errors.append(f"exchange must be 'DSE' (got {exchange!r}) — DSE-first MVP")
+    exchange = str(pack.manifest.get("exchange", "")).upper()
+    if exchange not in {"DSE", "US"}:
+        errors.append(f"exchange must be one of 'DSE' or 'US' (got {exchange!r})")
 
     _require_str(pack.manifest, "ticker", "manifest", errors)
     _require_str(pack.manifest, "as_of_date", "manifest", errors)
@@ -52,8 +52,9 @@ def validate_pack(pack: UploadPack) -> ValidationResult:
     # Company
     _require_str(pack.company, "name", "company", errors)
     _require_str(pack.company, "ticker", "company", errors)
-    if pack.company.get("exchange") and pack.company["exchange"] != "DSE":
-        warnings.append("company.exchange is not DSE")
+    company_ex = str(pack.company.get("exchange", "")).upper() if pack.company.get("exchange") else ""
+    if company_ex and company_ex != exchange:
+        warnings.append(f"company.exchange ({company_ex}) differs from manifest.exchange ({exchange})")
 
     # Market — single locked price/date
     _require_number(pack.market, "price", "market", errors)
@@ -172,5 +173,20 @@ def validate_pack(pack: UploadPack) -> ValidationResult:
     rf_v = pack.assumptions.get("rf")
     if isinstance(g, (int, float)) and isinstance(rf_v, (int, float)) and g >= rf_v:
         warnings.append("long-term g >= rf; Gordon models may be unstable vs CAPM rE")
+
+    # Standards-driven required field gate (if provided in manifest.standards)
+    standards = pack.manifest.get("standards")
+    if isinstance(standards, dict):
+        required = standards.get("required_fields")
+        if isinstance(required, dict):
+            for section, fields in required.items():
+                obj = getattr(pack, section, None)
+                if isinstance(fields, list) and isinstance(obj, dict):
+                    for field in fields:
+                        if obj.get(field) in (None, "", []):
+                            errors.append(f"required-field gate: missing {section}.{field}")
+        source_notes = standards.get("source_notes")
+        if not source_notes:
+            warnings.append("standards.source_notes missing; confidence likely reduced")
 
     return ValidationResult(ok=not errors, errors=errors, warnings=warnings)
