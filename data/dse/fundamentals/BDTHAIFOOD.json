@@ -1,0 +1,309 @@
+{
+  "code": "BDTHAIFOOD",
+  "name": "BD Thai Food & Beverage Limited",
+  "sector": "FoodAllied",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2022,
+  "isin": "BD0297BTFBL9",
+  "scrip_code": 14297,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 815000000,
+  "authorized_capital": 1000,
+  "shares_outstanding": 81500000,
+  "market_cap": 1678900000,
+  "free_float_pct": 53.518608588957,
+  "year_end": "June",
+  "agm_date": "28-12-2025",
+  "website": "www.btfbl.com",
+  "financial_statements_url": "btfbl.com/financial-statements.html",
+  "market_snapshot": {
+    "price": 20.6,
+    "prev_close": 20.6,
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "as_of_date": "2026-12-06",
+    "week52_low": 12.4,
+    "week52_high": 31.5,
+    "pe": 0,
+    "eps": -1.64,
+    "nav": 12.41,
+    "dividend_yield": 0,
+    "volume": 0,
+    "trades": 0
+  },
+  "annual_financials": [
+    {
+      "year": 2021,
+      "epsBasic": 0.58,
+      "nav": 14.81,
+      "profit": 38.78,
+      "comprehensive": 38.78,
+      "oci": 0,
+      "epsContBasicOriginal": 0.58,
+      "epsContDiluted": 0.48,
+      "navOriginal": 14.81,
+      "navDiluted": 13.93,
+      "pco": 38.78,
+      "profitForYear": 38.78
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.22,
+      "nav": 14.12,
+      "profit": 15.83,
+      "pe": 164.88,
+      "comprehensive": 15.83,
+      "oci": 0,
+      "epsContBasicOriginal": 0.22,
+      "navOriginal": 14.12,
+      "pco": 15.83,
+      "profitForYear": 15.83,
+      "peContBasicOriginal": 164.88,
+      "dividendPct": "3.00",
+      "dividendYield": 0.85
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.17,
+      "nav": 14.14,
+      "profit": 13.61,
+      "pe": 208.47,
+      "comprehensive": 13.61,
+      "oci": 0,
+      "epsContBasicOriginal": 0.17,
+      "navOriginal": 14.14,
+      "pco": 13.61,
+      "profitForYear": 13.61,
+      "peContBasicOriginal": 208.47
+    },
+    {
+      "year": 2024,
+      "epsBasic": 0.02,
+      "nav": 14.09,
+      "profit": 1.57,
+      "pe": 1367.58,
+      "comprehensive": 1.57,
+      "oci": 0,
+      "epsContBasicOriginal": 0.02,
+      "navOriginal": 14.09,
+      "pco": 1.57,
+      "profitForYear": 1.57,
+      "peContBasicOriginal": 1367.58,
+      "dividendPct": "1.00",
+      "dividendYield": 0.38
+    },
+    {
+      "year": 2025,
+      "epsBasic": -1.64,
+      "nav": 12.41,
+      "profit": -134.04,
+      "comprehensive": -134.04,
+      "oci": 0,
+      "epsContBasicOriginal": -1.64,
+      "navOriginal": 12.41,
+      "pco": -134.04,
+      "profitForYear": -134.04
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 3,
+      "stock_pct": 0,
+      "yield_pct": 0.85,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 0.38,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 35.61,
+        "government": 0,
+        "institution": 33.18,
+        "foreign": 0,
+        "public": 31.21
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 33.1,
+        "government": 0,
+        "institution": 23.59,
+        "foreign": 0,
+        "public": 43.31
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 33.1,
+        "government": 0,
+        "institution": 22.89,
+        "foreign": 0,
+        "public": 44.01
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 20.6,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 81500000,
+      "week52_low": 12.4,
+      "week52_high": 31.5
+    },
+    "annual_eps": [
+      {
+        "year": 2021,
+        "eps": 0.58
+      },
+      {
+        "year": 2022,
+        "eps": 0.22
+      },
+      {
+        "year": 2023,
+        "eps": 0.17
+      },
+      {
+        "year": 2024,
+        "eps": 0.02
+      },
+      {
+        "year": 2025,
+        "eps": -1.64
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2021,
+        "nav": 14.81
+      },
+      {
+        "year": 2022,
+        "nav": 14.12
+      },
+      {
+        "year": 2023,
+        "nav": 14.14
+      },
+      {
+        "year": 2024,
+        "nav": 14.09
+      },
+      {
+        "year": 2025,
+        "nav": 12.41
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2021,
+        "profit_mn": 38.78
+      },
+      {
+        "year": 2022,
+        "profit_mn": 15.83
+      },
+      {
+        "year": 2023,
+        "profit_mn": 13.61
+      },
+      {
+        "year": 2024,
+        "profit_mn": 1.57
+      },
+      {
+        "year": 2025,
+        "profit_mn": -134.04
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 3,
+        "stock_pct": 0,
+        "yield_pct": 0.85,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 0.38,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/BDTHAIFOOD",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "code": "NAVANACNG",
+  "name": "Navana CNG Limited",
+  "sector": "Engineering",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2009,
+  "isin": "BD0228NVCNG7",
+  "scrip_code": 13228,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 755527720,
+  "authorized_capital": 1500,
+  "shares_outstanding": 75552772,
+  "market_cap": 1624384598,
+  "free_float_pct": 55.025940014484,
+  "year_end": "June",
+  "agm_date": "29-12-2025",
+  "website": "http://www.navanacng.com",
+  "financial_statements_url": "https://www.navanacng.com/investor-relation",
+  "market_snapshot": {
+    "price": 21.2,
+    "prev_close": 21.5,
+    "open": 21.5,
+    "high": 21.9,
+    "low": 21.1,
+    "as_of_date": "2026-12-06",
+    "week52_low": 16.4,
+    "week52_high": 23.8,
+    "pe": 211.99999999999997,
+    "eps": 0.1,
+    "nav": 30.79,
+    "dividend_yield": 0.51,
+    "volume": 200573,
+    "trades": 294
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 2.62,
+      "nav": 35.35,
+      "profit": 179.49,
+      "pe": 26.27,
+      "comprehensive": 178.22,
+      "oci": -1.27,
+      "epsContBasicOriginal": 2.62,
+      "navOriginal": 35.35,
+      "pco": 179.49,
+      "profitForYear": 179.49,
+      "peContBasicOriginal": 26.27,
+      "dividendPct": "12.00",
+      "dividendYield": 1.74
+    },
+    {
+      "year": 2019,
+      "epsBasic": 1.29,
+      "nav": 35.37,
+      "profit": 88.48,
+      "pe": 34.62,
+      "comprehensive": 87.08,
+      "oci": -1.4,
+      "epsContBasicOriginal": 1.29,
+      "navOriginal": 35.37,
+      "pco": 88.48,
+      "profitForYear": 88.48,
+      "peContBasicOriginal": 34.62,
+      "dividendPct": "10.00",
+      "dividendYield": 2.24
+    },
+    {
+      "year": 2020,
+      "epsBasic": 0.9,
+      "nav": 35.63,
+      "profit": 61.87,
+      "pe": 36.55,
+      "comprehensive": 60.92,
+      "oci": -0.95,
+      "epsContBasicOriginal": 0.9,
+      "navOriginal": 35.63,
+      "pco": 61.87,
+      "profitForYear": 61.87,
+      "peContBasicOriginal": 36.55,
+      "dividendPct": "10.00",
+      "dividendYield": 3.03
+    },
+    {
+      "year": 2021,
+      "epsBasic": 0.22,
+      "nav": 35.28,
+      "profit": 14.92,
+      "pe": 163.11,
+      "comprehensive": 15.58,
+      "oci": 0.66,
+      "epsContBasicOriginal": 0.22,
+      "epsContBasicRestated": 0.21,
+      "navOriginal": 35.28,
+      "navRestated": 33.6,
+      "pco": 14.92,
+      "profitForYear": 14.92,
+      "peContBasicOriginal": 163.11,
+      "dividendPct": "5.00, 5%B",
+      "dividendYield": 0.5
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.16,
+      "nav": 33.49,
+      "profit": 11.19,
+      "pe": 198.67,
+      "comprehensive": 11.39,
+      "oci": 0.2,
+      "epsContBasicOriginal": 0.16,
+      "epsContBasicRestated": 0.15,
+      "navOriginal": 33.49,
+      "navRestated": 31.89,
+      "pco": 11.19,
+      "profitForYear": 11.19,
+      "peContBasicOriginal": 198.67,
+      "dividendPct": "5.00, 5%B",
+      "dividendYield": 1.62
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.13,
+      "nav": 31.75,
+      "profit": 10.09,
+      "pe": 201.47,
+      "comprehensive": 10.09,
+      "oci": 0,
+      "epsContBasicOriginal": 0.13,
+      "navOriginal": 31.75,
+      "pco": 10.09,
+      "profitForYear": 10.09,
+      "peContBasicOriginal": 201.47,
+      "dividendPct": "10.00",
+      "dividendYield": 3.72
+    },
+    {
+      "year": 2024,
+      "epsBasic": 0.09,
+      "nav": 31.27,
+      "profit": 6.97,
+      "pe": 233,
+      "comprehensive": 7.11,
+      "oci": 0.14,
+      "epsContBasicOriginal": 0.09,
+      "navOriginal": 31.27,
+      "pco": 6.97,
+      "profitForYear": 6.97,
+      "peContBasicOriginal": 233,
+      "dividendPct": "10.00",
+      "dividendYield": 4.65
+    },
+    {
+      "year": 2025,
+      "epsBasic": 0.1,
+      "nav": 30.79,
+      "profit": 7.27,
+      "pe": 204.82,
+      "comprehensive": 6.86,
+      "oci": -0.41,
+      "epsContBasicOriginal": 0.1,
+      "navOriginal": 30.79,
+      "pco": 7.27,
+      "profitForYear": 7.27,
+      "peContBasicOriginal": 204.82,
+      "dividendPct": "10.00",
+      "dividendYield": 0.51
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 5,
+      "stock_pct": 5,
+      "yield_pct": 0.5,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 5,
+      "stock_pct": 5,
+      "yield_pct": 1.62,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 3.72,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 4.65,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 0.51,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 42.49,
+        "government": 0,
+        "institution": 26.04,
+        "foreign": 0,
+        "public": 31.47
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 42.49,
+        "government": 0,
+        "institution": 25.78,
+        "foreign": 0,
+        "public": 31.73
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 39.74,
+        "government": 0,
+        "institution": 28.55,
+        "foreign": 0,
+        "public": 31.71
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 21.2,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 75552772,
+      "week52_low": 16.4,
+      "week52_high": 23.8
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 2.62
+      },
+      {
+        "year": 2019,
+        "eps": 1.29
+      },
+      {
+        "year": 2020,
+        "eps": 0.9
+      },
+      {
+        "year": 2021,
+        "eps": 0.22
+      },
+      {
+        "year": 2022,
+        "eps": 0.16
+      },
+      {
+        "year": 2023,
+        "eps": 0.13
+      },
+      {
+        "year": 2024,
+        "eps": 0.09
+      },
+      {
+        "year": 2025,
+        "eps": 0.1
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 35.35
+      },
+      {
+        "year": 2019,
+        "nav": 35.37
+      },
+      {
+        "year": 2020,
+        "nav": 35.63
+      },
+      {
+        "year": 2021,
+        "nav": 35.28
+      },
+      {
+        "year": 2022,
+        "nav": 33.49
+      },
+      {
+        "year": 2023,
+        "nav": 31.75
+      },
+      {
+        "year": 2024,
+        "nav": 31.27
+      },
+      {
+        "year": 2025,
+        "nav": 30.79
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 179.49
+      },
+      {
+        "year": 2019,
+        "profit_mn": 88.48
+      },
+      {
+        "year": 2020,
+        "profit_mn": 61.87
+      },
+      {
+        "year": 2021,
+        "profit_mn": 14.92
+      },
+      {
+        "year": 2022,
+        "profit_mn": 11.19
+      },
+      {
+        "year": 2023,
+        "profit_mn": 10.09
+      },
+      {
+        "year": 2024,
+        "profit_mn": 6.97
+      },
+      {
+        "year": 2025,
+        "profit_mn": 7.27
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 5,
+        "stock_pct": 5,
+        "yield_pct": 0.5,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 5,
+        "stock_pct": 5,
+        "yield_pct": 1.62,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 3.72,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 4.65,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 0.51,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/NAVANACNG",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

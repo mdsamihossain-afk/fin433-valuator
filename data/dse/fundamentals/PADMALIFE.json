@@ -1,0 +1,200 @@
+{
+  "code": "PADMALIFE",
+  "name": "Padma Islami Life Insurance Limited",
+  "sector": "Insurance",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2012,
+  "isin": "BD0745PILIF5",
+  "scrip_code": 25745,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 388800000,
+  "authorized_capital": 1000,
+  "shares_outstanding": 38880000,
+  "market_cap": 552096000,
+  "free_float_pct": 68.444393004115,
+  "year_end": "December",
+  "agm_date": "17-09-2026",
+  "website": "www.padmaislamilife.com",
+  "financial_statements_url": "https://www.padmaislamilife.com/report/annual_report.php",
+  "market_snapshot": {
+    "price": 14.1,
+    "prev_close": 14.2,
+    "open": 14.2,
+    "high": 14.4,
+    "low": 14.1,
+    "as_of_date": "2026-12-06",
+    "week52_low": 13.9,
+    "week52_high": 20.8,
+    "pe": 0,
+    "eps": 0,
+    "nav": 0,
+    "dividend_yield": 0,
+    "volume": 18989,
+    "trades": 37
+  },
+  "annual_financials": [
+    {
+      "year": 2018
+    },
+    {
+      "year": 2019
+    },
+    {
+      "year": 2020
+    },
+    {
+      "year": 2021,
+      "dividendPct": "2.00",
+      "dividendYield": 0.42
+    },
+    {
+      "year": 2022
+    },
+    {
+      "year": 2023
+    },
+    {
+      "year": 2024
+    },
+    {
+      "year": 2025
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 0.42,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 31.56,
+        "government": 0,
+        "institution": 17.81,
+        "foreign": 0,
+        "public": 50.63
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 31.56,
+        "government": 0,
+        "institution": 17.58,
+        "foreign": 0,
+        "public": 50.86
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 31.56,
+        "government": 0,
+        "institution": 17.67,
+        "foreign": 0,
+        "public": 50.77
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 14.1,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 38880000,
+      "week52_low": 13.9,
+      "week52_high": 20.8
+    },
+    "annual_eps": [],
+    "annual_nav": [],
+    "annual_profit_mn": [],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 0.42,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/PADMALIFE",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

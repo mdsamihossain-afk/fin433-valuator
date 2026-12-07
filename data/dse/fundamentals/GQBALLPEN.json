@@ -1,0 +1,389 @@
+{
+  "code": "GQBALLPEN",
+  "name": "GQ Ball Pen Industries Ltd.",
+  "sector": "Misc",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1986,
+  "isin": "BD0605GQBAL9",
+  "scrip_code": 99605,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 89280910,
+  "authorized_capital": 500,
+  "shares_outstanding": 8928091,
+  "market_cap": 5560415074.799999,
+  "free_float_pct": 62.227759551286,
+  "year_end": "June",
+  "agm_date": "30-11-2026",
+  "website": "www.gq-group.com",
+  "financial_statements_url": "www. gq-group.com",
+  "market_snapshot": {
+    "price": 625.3,
+    "prev_close": 622.8,
+    "open": 623.1,
+    "high": 629,
+    "low": 619.5,
+    "as_of_date": "2026-12-06",
+    "week52_low": 403,
+    "week52_high": 728,
+    "pe": 5210.833333333333,
+    "eps": 0.12,
+    "nav": 143.6,
+    "dividend_yield": 0.2,
+    "volume": 34817,
+    "trades": 640
+  },
+  "annual_financials": [
+    {
+      "year": 2019,
+      "epsBasic": -1.72,
+      "nav": 148.23,
+      "profit": -15.33,
+      "pe": -46.95,
+      "comprehensive": -15.33,
+      "oci": 0,
+      "epsContBasicOriginal": -1.72,
+      "navOriginal": 148.23,
+      "pco": -15.33,
+      "profitForYear": -15.33,
+      "peContBasicOriginal": -46.95,
+      "dividendPct": "10.00",
+      "dividendYield": 1.24
+    },
+    {
+      "year": 2020,
+      "epsBasic": -7.64,
+      "nav": 134.21,
+      "profit": -68.21,
+      "comprehensive": -68.21,
+      "oci": 0,
+      "epsContBasicOriginal": -7.64,
+      "navOriginal": 134.21,
+      "pco": -68.21,
+      "profitForYear": -68.21,
+      "dividendPct": "5.00",
+      "dividendYield": 0.76
+    },
+    {
+      "year": 2021,
+      "epsBasic": -7.56,
+      "nav": 140,
+      "profit": -67.49,
+      "comprehensive": -67.49,
+      "oci": 0,
+      "epsContBasicOriginal": -7.56,
+      "navOriginal": 140,
+      "pco": -67.49,
+      "profitForYear": -67.49,
+      "dividendPct": "5.00",
+      "dividendYield": 0.44
+    },
+    {
+      "year": 2022,
+      "epsBasic": -2.65,
+      "nav": 136.31,
+      "profit": -23.64,
+      "comprehensive": -23.64,
+      "oci": 0,
+      "epsContBasicOriginal": -2.65,
+      "navOriginal": 136.31,
+      "pco": -23.64,
+      "profitForYear": -23.64,
+      "dividendPct": "2.50",
+      "dividendYield": 0.23
+    },
+    {
+      "year": 2023,
+      "epsBasic": -0.12,
+      "nav": 120.06,
+      "profit": -1.09,
+      "comprehensive": -110.86,
+      "oci": -109.77,
+      "epsContBasicOriginal": -0.12,
+      "navOriginal": 120.06,
+      "pco": -1.09,
+      "profitForYear": -1.09,
+      "dividendPct": "2.50",
+      "dividendYield": 0.18
+    },
+    {
+      "year": 2024,
+      "epsBasic": -3.5,
+      "nav": 113.57,
+      "profit": -31.28,
+      "comprehensive": -45.65,
+      "oci": -14.37,
+      "epsContBasicOriginal": -3.5,
+      "navOriginal": 113.57,
+      "pco": -31.28,
+      "profitForYear": -31.28,
+      "dividendPct": "3.00",
+      "dividendYield": 0.24
+    },
+    {
+      "year": 2025,
+      "epsBasic": -1.83,
+      "nav": 135.81,
+      "profit": -16.35,
+      "comprehensive": 195.15,
+      "oci": 211.5,
+      "epsContBasicOriginal": -1.83,
+      "navOriginal": 135.81,
+      "pco": -16.35,
+      "profitForYear": -16.35,
+      "dividendPct": "10.00",
+      "dividendYield": 0.59
+    },
+    {
+      "year": 2026,
+      "epsBasic": 0.12,
+      "nav": 143.6,
+      "profit": 1.11,
+      "pe": 5007.43,
+      "comprehensive": 74.31,
+      "oci": 73.2,
+      "epsContBasicOriginal": 0.12,
+      "navOriginal": 143.6,
+      "pco": 1.11,
+      "profitForYear": 1.11,
+      "peContBasicOriginal": 5007.43,
+      "dividendPct": "12.50",
+      "dividendYield": 0.2
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2022,
+      "cash_pct": 2.5,
+      "stock_pct": 0,
+      "yield_pct": 0.23,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 2.5,
+      "stock_pct": 0,
+      "yield_pct": 0.18,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 3,
+      "stock_pct": 0,
+      "yield_pct": 0.24,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 0.59,
+      "rights": ""
+    },
+    {
+      "year": 2026,
+      "cash_pct": 12.5,
+      "stock_pct": 0,
+      "yield_pct": 0.2,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2026 (year ended)",
+      "pattern": {
+        "sponsor": 37.77,
+        "government": 0,
+        "institution": 1.47,
+        "foreign": 0.05,
+        "public": 60.71
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 37.77,
+        "government": 0,
+        "institution": 1.47,
+        "foreign": 0.05,
+        "public": 60.71
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 37.77,
+        "government": 0,
+        "institution": 1.47,
+        "foreign": 0.05,
+        "public": 60.71
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 625.3,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 8928091,
+      "week52_low": 403,
+      "week52_high": 728
+    },
+    "annual_eps": [
+      {
+        "year": 2019,
+        "eps": -1.72
+      },
+      {
+        "year": 2020,
+        "eps": -7.64
+      },
+      {
+        "year": 2021,
+        "eps": -7.56
+      },
+      {
+        "year": 2022,
+        "eps": -2.65
+      },
+      {
+        "year": 2023,
+        "eps": -0.12
+      },
+      {
+        "year": 2024,
+        "eps": -3.5
+      },
+      {
+        "year": 2025,
+        "eps": -1.83
+      },
+      {
+        "year": 2026,
+        "eps": 0.12
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2019,
+        "nav": 148.23
+      },
+      {
+        "year": 2020,
+        "nav": 134.21
+      },
+      {
+        "year": 2021,
+        "nav": 140
+      },
+      {
+        "year": 2022,
+        "nav": 136.31
+      },
+      {
+        "year": 2023,
+        "nav": 120.06
+      },
+      {
+        "year": 2024,
+        "nav": 113.57
+      },
+      {
+        "year": 2025,
+        "nav": 135.81
+      },
+      {
+        "year": 2026,
+        "nav": 143.6
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2019,
+        "profit_mn": -15.33
+      },
+      {
+        "year": 2020,
+        "profit_mn": -68.21
+      },
+      {
+        "year": 2021,
+        "profit_mn": -67.49
+      },
+      {
+        "year": 2022,
+        "profit_mn": -23.64
+      },
+      {
+        "year": 2023,
+        "profit_mn": -1.09
+      },
+      {
+        "year": 2024,
+        "profit_mn": -31.28
+      },
+      {
+        "year": 2025,
+        "profit_mn": -16.35
+      },
+      {
+        "year": 2026,
+        "profit_mn": 1.11
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2022,
+        "cash_pct": 2.5,
+        "stock_pct": 0,
+        "yield_pct": 0.23,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 2.5,
+        "stock_pct": 0,
+        "yield_pct": 0.18,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 3,
+        "stock_pct": 0,
+        "yield_pct": 0.24,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 0.59,
+        "rights": ""
+      },
+      {
+        "year": 2026,
+        "cash_pct": 12.5,
+        "stock_pct": 0,
+        "yield_pct": 0.2,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/GQBALLPEN",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

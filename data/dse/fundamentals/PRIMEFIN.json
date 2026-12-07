@@ -1,0 +1,375 @@
+{
+  "code": "PRIMEFIN",
+  "name": "Prime Finance & Investment Ltd.",
+  "sector": "Financial In",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2005,
+  "isin": "BD0131PFIL03",
+  "scrip_code": 11131,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 2729164830,
+  "authorized_capital": 3000,
+  "shares_outstanding": 272916483,
+  "market_cap": 682291207.5,
+  "free_float_pct": 40.841199027176,
+  "year_end": "December",
+  "agm_date": "03-03-2026",
+  "website": "www.primefinancebd.com",
+  "financial_statements_url": "https://primefinancebd.com/index.php/investor-relations/financial-results/financial-highlights",
+  "market_snapshot": {
+    "price": 2.4,
+    "prev_close": 2.5,
+    "open": 2.5,
+    "high": 2.5,
+    "low": 2.4,
+    "as_of_date": "2026-12-06",
+    "week52_low": 0.73,
+    "week52_high": 6.4,
+    "pe": 0,
+    "eps": -5.53,
+    "nav": 1.46,
+    "dividend_yield": 0,
+    "volume": 274132,
+    "trades": 62
+  },
+  "annual_financials": [
+    {
+      "year": 2016,
+      "epsBasic": -3.48,
+      "nav": 10.21,
+      "profit": -949.67,
+      "comprehensive": -949.67,
+      "oci": 0,
+      "epsContBasicOriginal": -3.48,
+      "navOriginal": 10.21,
+      "pco": -949.67,
+      "profitForYear": -949.67
+    },
+    {
+      "year": 2017,
+      "epsBasic": -1.68,
+      "nav": 8.52,
+      "profit": -459.08,
+      "comprehensive": -459.08,
+      "oci": 0,
+      "epsContBasicOriginal": -1.68,
+      "navOriginal": 8.52,
+      "pco": -459.08,
+      "profitForYear": -459.08
+    },
+    {
+      "year": 2018,
+      "epsBasic": 0.22,
+      "nav": 8.75,
+      "profit": 60.55,
+      "comprehensive": 60.55,
+      "oci": 0,
+      "epsContBasicOriginal": 0.22,
+      "navOriginal": 8.75,
+      "pco": 60.55,
+      "profitForYear": 60.55
+    },
+    {
+      "year": 2019,
+      "epsBasic": 0.19,
+      "nav": 8.94,
+      "profit": 53.21,
+      "pe": 38.47,
+      "comprehensive": 53.21,
+      "oci": 0,
+      "epsContBasicOriginal": 0.19,
+      "navOriginal": 8.94,
+      "pco": 53.21,
+      "profitForYear": 53.21,
+      "peContBasicOriginal": 38.47,
+      "dividendPct": "2.00",
+      "dividendYield": 2.67
+    },
+    {
+      "year": 2020,
+      "epsBasic": 0.14,
+      "nav": 11.76,
+      "profit": 37.86,
+      "pe": 90.83,
+      "comprehensive": 37.86,
+      "oci": 0,
+      "epsContBasicOriginal": 0.14,
+      "navOriginal": 11.76,
+      "pco": 37.86,
+      "profitForYear": 37.86,
+      "peContBasicOriginal": 90.83
+    },
+    {
+      "year": 2021,
+      "epsBasic": -0.69,
+      "nav": 10.14,
+      "profit": -187.86,
+      "comprehensive": -187.86,
+      "oci": 0,
+      "epsContBasicOriginal": -0.69,
+      "navOriginal": 10.14,
+      "pco": -187.86,
+      "profitForYear": -187.86
+    },
+    {
+      "year": 2022,
+      "epsBasic": -3.02,
+      "nav": 6.99,
+      "profit": -824.4,
+      "comprehensive": -824.4,
+      "oci": 0,
+      "epsContBasicOriginal": -3.02,
+      "navOriginal": 6.99,
+      "pco": -824.4,
+      "profitForYear": -824.4
+    },
+    {
+      "year": 2023,
+      "epsBasic": -5.53,
+      "nav": 1.46,
+      "profit": -1509.43,
+      "comprehensive": -1509.43,
+      "oci": 0,
+      "epsContBasicOriginal": -5.53,
+      "navOriginal": 1.46,
+      "pco": -1509.43,
+      "profitForYear": -1509.43
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2019,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 2.67,
+      "rights": ""
+    },
+    {
+      "year": 2020,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2023 (year ended)",
+      "pattern": {
+        "sponsor": 59.14,
+        "government": 0,
+        "institution": 7.95,
+        "foreign": 0,
+        "public": 32.91
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 59.14,
+        "government": 0,
+        "institution": 4.84,
+        "foreign": 0.02,
+        "public": 36
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 59.14,
+        "government": 0,
+        "institution": 4.84,
+        "foreign": 0.02,
+        "public": 36
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 2.4,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 272916483,
+      "week52_low": 0.73,
+      "week52_high": 6.4
+    },
+    "annual_eps": [
+      {
+        "year": 2016,
+        "eps": -3.48
+      },
+      {
+        "year": 2017,
+        "eps": -1.68
+      },
+      {
+        "year": 2018,
+        "eps": 0.22
+      },
+      {
+        "year": 2019,
+        "eps": 0.19
+      },
+      {
+        "year": 2020,
+        "eps": 0.14
+      },
+      {
+        "year": 2021,
+        "eps": -0.69
+      },
+      {
+        "year": 2022,
+        "eps": -3.02
+      },
+      {
+        "year": 2023,
+        "eps": -5.53
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2016,
+        "nav": 10.21
+      },
+      {
+        "year": 2017,
+        "nav": 8.52
+      },
+      {
+        "year": 2018,
+        "nav": 8.75
+      },
+      {
+        "year": 2019,
+        "nav": 8.94
+      },
+      {
+        "year": 2020,
+        "nav": 11.76
+      },
+      {
+        "year": 2021,
+        "nav": 10.14
+      },
+      {
+        "year": 2022,
+        "nav": 6.99
+      },
+      {
+        "year": 2023,
+        "nav": 1.46
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2016,
+        "profit_mn": -949.67
+      },
+      {
+        "year": 2017,
+        "profit_mn": -459.08
+      },
+      {
+        "year": 2018,
+        "profit_mn": 60.55
+      },
+      {
+        "year": 2019,
+        "profit_mn": 53.21
+      },
+      {
+        "year": 2020,
+        "profit_mn": 37.86
+      },
+      {
+        "year": 2021,
+        "profit_mn": -187.86
+      },
+      {
+        "year": 2022,
+        "profit_mn": -824.4
+      },
+      {
+        "year": 2023,
+        "profit_mn": -1509.43
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2019,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 2.67,
+        "rights": ""
+      },
+      {
+        "year": 2020,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/PRIMEFIN",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

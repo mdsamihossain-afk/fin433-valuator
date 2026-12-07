@@ -1,0 +1,369 @@
+{
+  "code": "EGEN",
+  "name": "eGeneration PLC.",
+  "sector": "IT",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2021,
+  "isin": "BD0652EGENL4",
+  "scrip_code": 22652,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 750000000,
+  "authorized_capital": 1000,
+  "shares_outstanding": 75000000,
+  "market_cap": 1785000000,
+  "free_float_pct": 69.895368,
+  "year_end": "June",
+  "agm_date": "29-12-2025",
+  "website": "www.egeneration.co",
+  "financial_statements_url": "https://egeneration.co/audited-financial-statement.html",
+  "market_snapshot": {
+    "price": 23.3,
+    "prev_close": 23.8,
+    "open": 23.9,
+    "high": 24.2,
+    "low": 23.2,
+    "as_of_date": "2026-12-06",
+    "week52_low": 18.8,
+    "week52_high": 28.7,
+    "pe": 31.066666666666666,
+    "eps": 0.75,
+    "nav": 23.38,
+    "dividend_yield": 1.2,
+    "volume": 1090359,
+    "trades": 834
+  },
+  "annual_financials": [
+    {
+      "year": 2019,
+      "epsBasic": 1.82,
+      "nav": 20.56,
+      "profit": 109.04,
+      "comprehensive": 109.04,
+      "oci": 0,
+      "epsContBasicOriginal": 1.82,
+      "navOriginal": 20.56,
+      "pco": 109.04,
+      "profitForYear": 109.04
+    },
+    {
+      "year": 2020,
+      "epsBasic": 1.55,
+      "nav": 22.1,
+      "profit": 93.16,
+      "comprehensive": 93.16,
+      "oci": 0,
+      "epsContBasicOriginal": 1.55,
+      "epsContDiluted": 1.24,
+      "navOriginal": 22.1,
+      "navDiluted": 19.69,
+      "pco": 93.16,
+      "profitForYear": 93.16
+    },
+    {
+      "year": 2021,
+      "epsBasic": 1.61,
+      "nav": 23.96,
+      "profit": 105.3,
+      "pe": 30.45,
+      "comprehensive": 105.3,
+      "oci": 0,
+      "epsContBasicOriginal": 1.61,
+      "epsContBasicRestated": 1.4,
+      "navOriginal": 23.96,
+      "navRestated": 20.86,
+      "pco": 105.3,
+      "profitForYear": 105.3,
+      "peContBasicOriginal": 30.45,
+      "dividendPct": "10.00",
+      "dividendYield": 2.04
+    },
+    {
+      "year": 2022,
+      "epsBasic": 1.43,
+      "nav": 21.67,
+      "profit": 107.41,
+      "pe": 31.56,
+      "comprehensive": 107.41,
+      "oci": 0,
+      "epsContBasicOriginal": 1.43,
+      "navOriginal": 21.67,
+      "pco": 107.41,
+      "profitForYear": 107.41,
+      "peContBasicOriginal": 31.56,
+      "dividendPct": "10.00",
+      "dividendYield": 2.21
+    },
+    {
+      "year": 2023,
+      "epsBasic": 1.45,
+      "nav": 22.5,
+      "profit": 108.95,
+      "pe": 31.12,
+      "comprehensive": 108.95,
+      "oci": 0,
+      "epsContBasicOriginal": 1.45,
+      "navOriginal": 22.5,
+      "pco": 108.95,
+      "profitForYear": 108.95,
+      "peContBasicOriginal": 31.12,
+      "dividendPct": "10.00",
+      "dividendYield": 2.21
+    },
+    {
+      "year": 2024,
+      "epsBasic": 1.44,
+      "nav": 23.31,
+      "profit": 107.73,
+      "pe": 23.18,
+      "comprehensive": 107.73,
+      "oci": 0,
+      "epsContBasicOriginal": 1.44,
+      "navOriginal": 23.31,
+      "pco": 107.73,
+      "profitForYear": 107.73,
+      "peContBasicOriginal": 23.18,
+      "dividendPct": "10.00",
+      "dividendYield": 3
+    },
+    {
+      "year": 2025,
+      "epsBasic": 0.75,
+      "nav": 23.38,
+      "profit": 56.2,
+      "pe": 25.09,
+      "comprehensive": 56.2,
+      "oci": 0,
+      "epsContBasicOriginal": 0.75,
+      "navOriginal": 23.38,
+      "pco": 56.2,
+      "profitForYear": 56.2,
+      "peContBasicOriginal": 25.09,
+      "dividendPct": "2.25",
+      "dividendYield": 1.2
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 2.04,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 2.21,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 2.21,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 3,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 2.25,
+      "stock_pct": 0,
+      "yield_pct": 1.2,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 30.07,
+        "government": 0,
+        "institution": 20.14,
+        "foreign": 0.53,
+        "public": 49.26
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 30.07,
+        "government": 0,
+        "institution": 13.66,
+        "foreign": 0.53,
+        "public": 55.74
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 30.07,
+        "government": 0,
+        "institution": 13.73,
+        "foreign": 0.53,
+        "public": 55.67
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 23.3,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 75000000,
+      "week52_low": 18.8,
+      "week52_high": 28.7
+    },
+    "annual_eps": [
+      {
+        "year": 2019,
+        "eps": 1.82
+      },
+      {
+        "year": 2020,
+        "eps": 1.55
+      },
+      {
+        "year": 2021,
+        "eps": 1.61
+      },
+      {
+        "year": 2022,
+        "eps": 1.43
+      },
+      {
+        "year": 2023,
+        "eps": 1.45
+      },
+      {
+        "year": 2024,
+        "eps": 1.44
+      },
+      {
+        "year": 2025,
+        "eps": 0.75
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2019,
+        "nav": 20.56
+      },
+      {
+        "year": 2020,
+        "nav": 22.1
+      },
+      {
+        "year": 2021,
+        "nav": 23.96
+      },
+      {
+        "year": 2022,
+        "nav": 21.67
+      },
+      {
+        "year": 2023,
+        "nav": 22.5
+      },
+      {
+        "year": 2024,
+        "nav": 23.31
+      },
+      {
+        "year": 2025,
+        "nav": 23.38
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2019,
+        "profit_mn": 109.04
+      },
+      {
+        "year": 2020,
+        "profit_mn": 93.16
+      },
+      {
+        "year": 2021,
+        "profit_mn": 105.3
+      },
+      {
+        "year": 2022,
+        "profit_mn": 107.41
+      },
+      {
+        "year": 2023,
+        "profit_mn": 108.95
+      },
+      {
+        "year": 2024,
+        "profit_mn": 107.73
+      },
+      {
+        "year": 2025,
+        "profit_mn": 56.2
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 2.04,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 2.21,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 2.21,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 3,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 2.25,
+        "stock_pct": 0,
+        "yield_pct": 1.2,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/EGEN",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

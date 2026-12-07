@@ -1,0 +1,408 @@
+{
+  "code": "QUEENSOUTH",
+  "name": "Queen South Textile Mills Limited",
+  "sector": "Textile",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2018,
+  "isin": "BD0476QSTML7",
+  "scrip_code": 17476,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1526014390,
+  "authorized_capital": 2000,
+  "shares_outstanding": 152601439,
+  "market_cap": 2075379570.3999999,
+  "free_float_pct": 45.630523837983,
+  "year_end": "June",
+  "agm_date": "22-12-2025",
+  "website": "http://www.qstmills.com",
+  "financial_statements_url": "http://www.qstmills.com/financial.html",
+  "market_snapshot": {
+    "price": 13.2,
+    "prev_close": 13.6,
+    "open": 13.6,
+    "high": 13.8,
+    "low": 13.1,
+    "as_of_date": "2026-12-06",
+    "week52_low": 10.7,
+    "week52_high": 21.1,
+    "pe": 65.99999999999999,
+    "eps": 0.2,
+    "nav": 15.82,
+    "dividend_yield": 0.42,
+    "volume": 892310,
+    "trades": 641
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 1.96,
+      "nav": 17.73,
+      "profit": 177.18,
+      "comprehensive": 177.18,
+      "oci": 0,
+      "epsContBasicOriginal": 1.96,
+      "epsContBasicRestated": 1.61,
+      "navOriginal": 17.73,
+      "navRestated": 16.11,
+      "pco": 177.18,
+      "profitForYear": 177.18,
+      "dividendPct": "7.00, 10%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": 1.81,
+      "nav": 17.62,
+      "profit": 198.88,
+      "pe": 19.83,
+      "comprehensive": 198.88,
+      "oci": 0,
+      "epsContBasicOriginal": 1.81,
+      "epsContBasicRestated": 1.64,
+      "navOriginal": 17.62,
+      "navRestated": 16.02,
+      "pco": 198.88,
+      "profitForYear": 198.88,
+      "peContBasicOriginal": 19.83,
+      "dividendPct": "8.00, 10%B",
+      "dividendYield": 2.23
+    },
+    {
+      "year": 2020,
+      "epsBasic": 0.96,
+      "nav": 16.64,
+      "profit": 116.23,
+      "pe": 25.02,
+      "comprehensive": 116.23,
+      "oci": 0,
+      "epsContBasicOriginal": 0.96,
+      "epsContBasicRestated": 0.89,
+      "navOriginal": 16.64,
+      "navRestated": 15.41,
+      "pco": 116.23,
+      "profitForYear": 116.23,
+      "peContBasicOriginal": 25.02,
+      "dividendPct": "8.00, 8% B",
+      "dividendYield": 3.33
+    },
+    {
+      "year": 2021,
+      "epsBasic": 1.25,
+      "nav": 16.31,
+      "profit": 164.16,
+      "pe": 24.55,
+      "comprehensive": 164.16,
+      "oci": 0,
+      "epsContBasicOriginal": 1.25,
+      "epsContBasicRestated": 1.14,
+      "navOriginal": 16.31,
+      "navRestated": 14.83,
+      "pco": 164.16,
+      "profitForYear": 164.16,
+      "peContBasicOriginal": 24.55,
+      "dividendPct": "10.00, 10% B",
+      "dividendYield": 3.25
+    },
+    {
+      "year": 2022,
+      "epsBasic": 1.64,
+      "nav": 16.04,
+      "profit": 235.78,
+      "pe": 15.51,
+      "comprehensive": 235.78,
+      "oci": 0,
+      "epsContBasicOriginal": 1.64,
+      "epsContBasicRestated": 1.55,
+      "navOriginal": 16.04,
+      "navRestated": 15.14,
+      "pco": 235.78,
+      "profitForYear": 235.78,
+      "peContBasicOriginal": 15.51,
+      "dividendPct": "6.00, 6% B",
+      "dividendYield": 2.36
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.81,
+      "nav": 15.68,
+      "profit": 123.86,
+      "pe": 28.71,
+      "comprehensive": 123.86,
+      "oci": 0,
+      "epsContBasicOriginal": 0.81,
+      "navOriginal": 15.68,
+      "pco": 123.86,
+      "profitForYear": 123.86,
+      "peContBasicOriginal": 28.71,
+      "dividendPct": "6.00",
+      "dividendYield": 2.58
+    },
+    {
+      "year": 2024,
+      "epsBasic": 0.3,
+      "nav": 15.71,
+      "profit": 46.36,
+      "pe": 44.44,
+      "comprehensive": 46.36,
+      "oci": 0,
+      "epsContBasicOriginal": 0.3,
+      "navOriginal": 15.71,
+      "pco": 46.36,
+      "profitForYear": 46.36,
+      "peContBasicOriginal": 44.44,
+      "dividendPct": "2.00",
+      "dividendYield": 1.48
+    },
+    {
+      "year": 2025,
+      "epsBasic": 0.2,
+      "nav": 15.82,
+      "profit": 29.78,
+      "pe": 61.49,
+      "comprehensive": 29.78,
+      "oci": 0,
+      "epsContBasicOriginal": 0.2,
+      "navOriginal": 15.82,
+      "pco": 29.78,
+      "profitForYear": 29.78,
+      "peContBasicOriginal": 61.49,
+      "dividendPct": "0.50",
+      "dividendYield": 0.42
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 10,
+      "stock_pct": 10,
+      "yield_pct": 3.25,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 6,
+      "stock_pct": 6,
+      "yield_pct": 2.36,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 6,
+      "stock_pct": 0,
+      "yield_pct": 2.58,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 1.48,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0.5,
+      "stock_pct": 0,
+      "yield_pct": 0.42,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 51.57,
+        "government": 0,
+        "institution": 7.41,
+        "foreign": 2.75,
+        "public": 38.27
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 51.57,
+        "government": 0,
+        "institution": 6.28,
+        "foreign": 1.06,
+        "public": 41.09
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 51.57,
+        "government": 0,
+        "institution": 7.43,
+        "foreign": 1.06,
+        "public": 39.94
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 13.2,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 152601439,
+      "week52_low": 10.7,
+      "week52_high": 21.1
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 1.96
+      },
+      {
+        "year": 2019,
+        "eps": 1.81
+      },
+      {
+        "year": 2020,
+        "eps": 0.96
+      },
+      {
+        "year": 2021,
+        "eps": 1.25
+      },
+      {
+        "year": 2022,
+        "eps": 1.64
+      },
+      {
+        "year": 2023,
+        "eps": 0.81
+      },
+      {
+        "year": 2024,
+        "eps": 0.3
+      },
+      {
+        "year": 2025,
+        "eps": 0.2
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 17.73
+      },
+      {
+        "year": 2019,
+        "nav": 17.62
+      },
+      {
+        "year": 2020,
+        "nav": 16.64
+      },
+      {
+        "year": 2021,
+        "nav": 16.31
+      },
+      {
+        "year": 2022,
+        "nav": 16.04
+      },
+      {
+        "year": 2023,
+        "nav": 15.68
+      },
+      {
+        "year": 2024,
+        "nav": 15.71
+      },
+      {
+        "year": 2025,
+        "nav": 15.82
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 177.18
+      },
+      {
+        "year": 2019,
+        "profit_mn": 198.88
+      },
+      {
+        "year": 2020,
+        "profit_mn": 116.23
+      },
+      {
+        "year": 2021,
+        "profit_mn": 164.16
+      },
+      {
+        "year": 2022,
+        "profit_mn": 235.78
+      },
+      {
+        "year": 2023,
+        "profit_mn": 123.86
+      },
+      {
+        "year": 2024,
+        "profit_mn": 46.36
+      },
+      {
+        "year": 2025,
+        "profit_mn": 29.78
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 10,
+        "stock_pct": 10,
+        "yield_pct": 3.25,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 6,
+        "stock_pct": 6,
+        "yield_pct": 2.36,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 6,
+        "stock_pct": 0,
+        "yield_pct": 2.58,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 1.48,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0.5,
+        "stock_pct": 0,
+        "yield_pct": 0.42,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/QUEENSOUTH",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

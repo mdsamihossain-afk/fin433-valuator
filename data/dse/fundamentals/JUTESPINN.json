@@ -1,0 +1,377 @@
+{
+  "code": "JUTESPINN",
+  "name": "Jute Spinners Ltd.",
+  "sector": "Jute",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1984,
+  "isin": "BD0355JUTES6",
+  "scrip_code": 16355,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 17000000,
+  "authorized_capital": 35,
+  "shares_outstanding": 1700000,
+  "market_cap": 319940000,
+  "free_float_pct": 60.179411764706,
+  "year_end": "June",
+  "agm_date": "17/12/2016",
+  "website": "",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 187.9,
+    "prev_close": 188.2,
+    "open": 170,
+    "high": 198,
+    "low": 170,
+    "as_of_date": "2026-12-06",
+    "week52_low": 170,
+    "week52_high": 260,
+    "pe": 0,
+    "eps": -42.1,
+    "nav": -147.44,
+    "dividend_yield": 0,
+    "volume": 819,
+    "trades": 86
+  },
+  "annual_financials": [
+    {
+      "year": 2009,
+      "epsBasic": 21.88,
+      "nav": 68.23,
+      "profit": 3.72,
+      "pe": 33.5,
+      "epsContBasicOriginal": 21.88,
+      "navOriginal": 68.23,
+      "pco": 3.72,
+      "profitForYear": 3.72,
+      "peContBasicOriginal": 33.5,
+      "peContBasicRestated": 33.5,
+      "dividendPct": "20.00",
+      "dividendYield": 2.72
+    },
+    {
+      "year": 2010,
+      "epsBasic": 3.73,
+      "nav": 8.22,
+      "profit": 6.35,
+      "pe": 32.62,
+      "epsContBasicOriginal": 3.73,
+      "navOriginal": 8.22,
+      "pco": 6.35,
+      "profitForYear": 6.35,
+      "peContBasicOriginal": 32.62,
+      "peContBasicRestated": 32.62,
+      "dividendPct": "20.00",
+      "dividendYield": 1.64
+    },
+    {
+      "year": 2011,
+      "epsBasic": 4.87,
+      "nav": 10.19,
+      "profit": 8.28,
+      "pe": 30.66,
+      "epsContBasicOriginal": 4.87,
+      "navOriginal": 10.19,
+      "pco": 8.28,
+      "profitForYear": 8.28,
+      "peContBasicOriginal": 30.66,
+      "peContBasicRestated": 30.66,
+      "dividendPct": "20.00",
+      "dividendYield": 1.34
+    },
+    {
+      "year": 2012,
+      "epsBasic": 2.06,
+      "nav": 10.25,
+      "profit": 3.5,
+      "pe": 38.88,
+      "epsContBasicOriginal": 2.06,
+      "navOriginal": 10.25,
+      "pco": 3.5,
+      "profitForYear": 3.5,
+      "peContBasicOriginal": 38.88,
+      "peContBasicRestated": 38.88,
+      "dividendPct": "20.00",
+      "dividendYield": 2.5
+    },
+    {
+      "year": 2013,
+      "epsBasic": -48.14,
+      "nav": -39.9,
+      "profit": -81.84,
+      "epsContBasicOriginal": -48.14,
+      "navOriginal": -39.9,
+      "pco": -81.84,
+      "profitForYear": -81.84
+    },
+    {
+      "year": 2014,
+      "epsBasic": -43.64,
+      "nav": -83.92,
+      "profit": -74.18,
+      "epsContBasicOriginal": -43.64,
+      "navOriginal": -83.92,
+      "pco": -74.18,
+      "profitForYear": -74.18
+    },
+    {
+      "year": 2015,
+      "epsBasic": -19.69,
+      "nav": -105.18,
+      "profit": -33.47,
+      "comprehensive": -33.47,
+      "oci": 0,
+      "epsContBasicOriginal": -19.69,
+      "navOriginal": -105.18,
+      "pco": -33.47,
+      "profitForYear": -33.47
+    },
+    {
+      "year": 2016,
+      "epsBasic": -42.1,
+      "nav": -147.44,
+      "profit": -71.56,
+      "comprehensive": -71.56,
+      "oci": 0,
+      "epsContBasicOriginal": -42.1,
+      "navOriginal": -147.44,
+      "pco": -71.56,
+      "profitForYear": -71.56
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2012,
+      "cash_pct": 20,
+      "stock_pct": 0,
+      "yield_pct": 2.5,
+      "rights": ""
+    },
+    {
+      "year": 2013,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2014,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2015,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2016,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2016 (year ended)",
+      "pattern": {
+        "sponsor": 39.82,
+        "government": 0,
+        "institution": 24.19,
+        "foreign": 0,
+        "public": 35.99
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 39.82,
+        "government": 0,
+        "institution": 23.2,
+        "foreign": 0,
+        "public": 36.98
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 39.82,
+        "government": 0,
+        "institution": 23.2,
+        "foreign": 0,
+        "public": 36.98
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 187.9,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 1700000,
+      "week52_low": 170,
+      "week52_high": 260
+    },
+    "annual_eps": [
+      {
+        "year": 2009,
+        "eps": 21.88
+      },
+      {
+        "year": 2010,
+        "eps": 3.73
+      },
+      {
+        "year": 2011,
+        "eps": 4.87
+      },
+      {
+        "year": 2012,
+        "eps": 2.06
+      },
+      {
+        "year": 2013,
+        "eps": -48.14
+      },
+      {
+        "year": 2014,
+        "eps": -43.64
+      },
+      {
+        "year": 2015,
+        "eps": -19.69
+      },
+      {
+        "year": 2016,
+        "eps": -42.1
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2009,
+        "nav": 68.23
+      },
+      {
+        "year": 2010,
+        "nav": 8.22
+      },
+      {
+        "year": 2011,
+        "nav": 10.19
+      },
+      {
+        "year": 2012,
+        "nav": 10.25
+      },
+      {
+        "year": 2013,
+        "nav": -39.9
+      },
+      {
+        "year": 2014,
+        "nav": -83.92
+      },
+      {
+        "year": 2015,
+        "nav": -105.18
+      },
+      {
+        "year": 2016,
+        "nav": -147.44
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2009,
+        "profit_mn": 3.72
+      },
+      {
+        "year": 2010,
+        "profit_mn": 6.35
+      },
+      {
+        "year": 2011,
+        "profit_mn": 8.28
+      },
+      {
+        "year": 2012,
+        "profit_mn": 3.5
+      },
+      {
+        "year": 2013,
+        "profit_mn": -81.84
+      },
+      {
+        "year": 2014,
+        "profit_mn": -74.18
+      },
+      {
+        "year": 2015,
+        "profit_mn": -33.47
+      },
+      {
+        "year": 2016,
+        "profit_mn": -71.56
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2012,
+        "cash_pct": 20,
+        "stock_pct": 0,
+        "yield_pct": 2.5,
+        "rights": ""
+      },
+      {
+        "year": 2013,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2014,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2015,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2016,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/JUTESPINN",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

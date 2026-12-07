@@ -1,0 +1,355 @@
+{
+  "code": "POPULARLIF",
+  "name": "Popular Life Insurance Co. Ltd.",
+  "sector": "Insurance",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2005,
+  "isin": "BD0724PLICL1",
+  "scrip_code": 25724,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 604283580,
+  "authorized_capital": 5000,
+  "shares_outstanding": 60428358,
+  "market_cap": 2930775363,
+  "free_float_pct": 70.571129865882,
+  "year_end": "December",
+  "agm_date": "22-09-2026",
+  "website": "www.popularlifeins.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 48.6,
+    "prev_close": 48.5,
+    "open": 49.2,
+    "high": 49.2,
+    "low": 48.5,
+    "as_of_date": "2026-12-06",
+    "week52_low": 39.8,
+    "week52_high": 67.1,
+    "pe": 33.06122448979592,
+    "eps": 1.47,
+    "nav": 78.1,
+    "dividend_yield": 4.82,
+    "volume": 82920,
+    "trades": 259
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "dividendPct": "40.00",
+      "dividendYield": 3.51
+    },
+    {
+      "year": 2019,
+      "dividendPct": "20.00",
+      "dividendYield": 2.26
+    },
+    {
+      "year": 2020,
+      "epsBasic": 3.77,
+      "nav": 108.9,
+      "profit": 227.85,
+      "pe": 20.34,
+      "comprehensive": 227.85,
+      "oci": 0,
+      "epsContBasicOriginal": 3.77,
+      "navOriginal": 108.9,
+      "pco": 227.85,
+      "profitForYear": 227.85,
+      "peContBasicOriginal": 20.34,
+      "dividendPct": "40.00",
+      "dividendYield": 5.22
+    },
+    {
+      "year": 2021,
+      "epsBasic": 3.8,
+      "nav": 109.15,
+      "profit": 229.65,
+      "pe": 20.68,
+      "comprehensive": 229.65,
+      "oci": 0,
+      "epsContBasicOriginal": 3.8,
+      "navOriginal": 109.15,
+      "pco": 229.65,
+      "profitForYear": 229.65,
+      "peContBasicOriginal": 20.68,
+      "dividendPct": "40.00",
+      "dividendYield": 5.09
+    },
+    {
+      "year": 2022,
+      "epsBasic": 3.8,
+      "nav": 92.68,
+      "profit": 229.63,
+      "pe": 20.82,
+      "comprehensive": 229.63,
+      "oci": 0,
+      "epsContBasicOriginal": 3.8,
+      "navOriginal": 92.68,
+      "pco": 229.63,
+      "profitForYear": 229.63,
+      "peContBasicOriginal": 20.82,
+      "dividendPct": "38.00",
+      "dividendYield": 4.8
+    },
+    {
+      "year": 2023,
+      "epsBasic": 3.7,
+      "nav": 91.2,
+      "profit": 223.56,
+      "pe": 17.97,
+      "comprehensive": 223.56,
+      "oci": 0,
+      "epsContBasicOriginal": 3.7,
+      "navOriginal": 91.2,
+      "pco": 223.56,
+      "profitForYear": 223.56,
+      "peContBasicOriginal": 17.97,
+      "dividendPct": "37.00",
+      "dividendYield": 5.56
+    },
+    {
+      "year": 2024,
+      "epsBasic": 2.53,
+      "nav": 89.6,
+      "profit": 153.18,
+      "pe": 20.16,
+      "comprehensive": 153.18,
+      "oci": 0,
+      "epsContBasicOriginal": 2.53,
+      "navOriginal": 89.6,
+      "pco": 153.18,
+      "profitForYear": 153.18,
+      "peContBasicOriginal": 20.16,
+      "dividendPct": "20.00",
+      "dividendYield": 3.92
+    },
+    {
+      "year": 2025,
+      "epsBasic": 1.47,
+      "nav": 78.1,
+      "profit": 88.83,
+      "pe": 28.23,
+      "comprehensive": 88.83,
+      "oci": 0,
+      "epsContBasicOriginal": 1.47,
+      "navOriginal": 78.1,
+      "pco": 88.83,
+      "profitForYear": 88.83,
+      "peContBasicOriginal": 28.23,
+      "dividendPct": "20.00",
+      "dividendYield": 4.82
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 40,
+      "stock_pct": 0,
+      "yield_pct": 5.09,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 38,
+      "stock_pct": 0,
+      "yield_pct": 4.8,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 37,
+      "stock_pct": 0,
+      "yield_pct": 5.56,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 20,
+      "stock_pct": 0,
+      "yield_pct": 3.92,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 20,
+      "stock_pct": 0,
+      "yield_pct": 4.82,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 23.7,
+        "government": 0,
+        "institution": 20.65,
+        "foreign": 0,
+        "public": 55.65
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 23.7,
+        "government": 0,
+        "institution": 27.58,
+        "foreign": 0,
+        "public": 48.72
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 23.7,
+        "government": 0,
+        "institution": 27.41,
+        "foreign": 0,
+        "public": 48.89
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 48.6,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 60428358,
+      "week52_low": 39.8,
+      "week52_high": 67.1
+    },
+    "annual_eps": [
+      {
+        "year": 2020,
+        "eps": 3.77
+      },
+      {
+        "year": 2021,
+        "eps": 3.8
+      },
+      {
+        "year": 2022,
+        "eps": 3.8
+      },
+      {
+        "year": 2023,
+        "eps": 3.7
+      },
+      {
+        "year": 2024,
+        "eps": 2.53
+      },
+      {
+        "year": 2025,
+        "eps": 1.47
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2020,
+        "nav": 108.9
+      },
+      {
+        "year": 2021,
+        "nav": 109.15
+      },
+      {
+        "year": 2022,
+        "nav": 92.68
+      },
+      {
+        "year": 2023,
+        "nav": 91.2
+      },
+      {
+        "year": 2024,
+        "nav": 89.6
+      },
+      {
+        "year": 2025,
+        "nav": 78.1
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2020,
+        "profit_mn": 227.85
+      },
+      {
+        "year": 2021,
+        "profit_mn": 229.65
+      },
+      {
+        "year": 2022,
+        "profit_mn": 229.63
+      },
+      {
+        "year": 2023,
+        "profit_mn": 223.56
+      },
+      {
+        "year": 2024,
+        "profit_mn": 153.18
+      },
+      {
+        "year": 2025,
+        "profit_mn": 88.83
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 40,
+        "stock_pct": 0,
+        "yield_pct": 5.09,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 38,
+        "stock_pct": 0,
+        "yield_pct": 4.8,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 37,
+        "stock_pct": 0,
+        "yield_pct": 5.56,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 20,
+        "stock_pct": 0,
+        "yield_pct": 3.92,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 20,
+        "stock_pct": 0,
+        "yield_pct": 4.82,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/POPULARLIF",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

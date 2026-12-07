@@ -1,0 +1,229 @@
+{
+  "code": "CAPITECGBF",
+  "name": "Capitec Grameen Bank Growth Fund",
+  "sector": "MutFund",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2023,
+  "isin": "BD0205CGBGF7",
+  "scrip_code": 12205,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1556800000,
+  "authorized_capital": null,
+  "shares_outstanding": 155680000,
+  "market_cap": 1338848000,
+  "free_float_pct": 0,
+  "year_end": "June",
+  "agm_date": "",
+  "website": "www.capitecbd.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 8.9,
+    "prev_close": 8.6,
+    "open": 8.7,
+    "high": 9.3,
+    "low": 8.7,
+    "as_of_date": "2026-12-06",
+    "week52_low": 6.1,
+    "week52_high": 11.5,
+    "pe": 8.39622641509434,
+    "eps": 1.06,
+    "nav": 10.35,
+    "dividend_yield": 11.84,
+    "volume": 3420177,
+    "trades": 1139
+  },
+  "annual_financials": [
+    {
+      "year": 2024,
+      "epsBasic": -0.73,
+      "nav": 9.27,
+      "profit": -113.6,
+      "comprehensive": -113.6,
+      "oci": 0,
+      "epsContBasicOriginal": -0.73,
+      "navOriginal": 9.27,
+      "pco": -113.6,
+      "profitForYear": -113.6
+    },
+    {
+      "year": 2025,
+      "epsBasic": 0.34,
+      "nav": 9.61,
+      "profit": 52.92,
+      "pe": 20.3,
+      "comprehensive": 52.92,
+      "oci": 0,
+      "epsContBasicOriginal": 0.34,
+      "navOriginal": 9.61,
+      "pco": 52.92,
+      "profitForYear": 52.92,
+      "peContBasicOriginal": 20.3,
+      "dividendPct": "3.30",
+      "dividendYield": 4.78
+    },
+    {
+      "year": 2026,
+      "epsBasic": 1.06,
+      "nav": 10.35,
+      "profit": 165.42,
+      "pe": 7.15,
+      "comprehensive": 165.42,
+      "oci": 0,
+      "epsContBasicOriginal": 1.06,
+      "navOriginal": 10.35,
+      "pco": 165.42,
+      "profitForYear": 165.42,
+      "peContBasicOriginal": 7.15,
+      "dividendPct": "9.00",
+      "dividendYield": 11.84
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 3.3,
+      "stock_pct": 0,
+      "yield_pct": 4.78,
+      "rights": ""
+    },
+    {
+      "year": 2026,
+      "cash_pct": 9,
+      "stock_pct": 0,
+      "yield_pct": 11.84,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2026 (year ended)",
+      "pattern": {
+        "sponsor": 64.23,
+        "government": 0,
+        "institution": 2.23,
+        "foreign": 0,
+        "public": 33.54
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 64.23,
+        "government": 0,
+        "institution": 1.87,
+        "foreign": 0,
+        "public": 33.9
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 64.23,
+        "government": 0,
+        "institution": 1.71,
+        "foreign": 0,
+        "public": 34.06
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 8.9,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 155680000,
+      "week52_low": 6.1,
+      "week52_high": 11.5
+    },
+    "annual_eps": [
+      {
+        "year": 2024,
+        "eps": -0.73
+      },
+      {
+        "year": 2025,
+        "eps": 0.34
+      },
+      {
+        "year": 2026,
+        "eps": 1.06
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2024,
+        "nav": 9.27
+      },
+      {
+        "year": 2025,
+        "nav": 9.61
+      },
+      {
+        "year": 2026,
+        "nav": 10.35
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2024,
+        "profit_mn": -113.6
+      },
+      {
+        "year": 2025,
+        "profit_mn": 52.92
+      },
+      {
+        "year": 2026,
+        "profit_mn": 165.42
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 3.3,
+        "stock_pct": 0,
+        "yield_pct": 4.78,
+        "rights": ""
+      },
+      {
+        "year": 2026,
+        "cash_pct": 9,
+        "stock_pct": 0,
+        "yield_pct": 11.84,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/CAPITECGBF",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

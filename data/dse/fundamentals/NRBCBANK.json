@@ -1,0 +1,371 @@
+{
+  "code": "NRBCBANK",
+  "name": "NRBC Bank PLC.",
+  "sector": "Bank",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2021,
+  "isin": "BD0148NRBCB1",
+  "scrip_code": 11150,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 8286495340,
+  "authorized_capital": 10000,
+  "shares_outstanding": 828649534,
+  "market_cap": 7540710759.4,
+  "free_float_pct": 41.293943432771,
+  "year_end": "December",
+  "agm_date": "25-06-2026",
+  "website": "http://www.nrbcommercialbank.com",
+  "financial_statements_url": "https://www.nrbcommercialbank.com/about/irs",
+  "market_snapshot": {
+    "price": 8.8,
+    "prev_close": 9.1,
+    "open": 9,
+    "high": 9.2,
+    "low": 8.7,
+    "as_of_date": "2026-12-06",
+    "week52_low": 5,
+    "week52_high": 11,
+    "pe": 55,
+    "eps": 0.16,
+    "nav": 16.74,
+    "dividend_yield": 0,
+    "volume": 23660,
+    "trades": 41
+  },
+  "annual_financials": [
+    {
+      "year": 2019,
+      "epsBasic": 2.02,
+      "nav": 14.36,
+      "profit": 1153.04,
+      "comprehensive": 1153.04,
+      "oci": 0,
+      "epsContBasicOriginal": 2.02,
+      "epsContDiluted": 1.64,
+      "navOriginal": 14.36,
+      "navDiluted": 13.38,
+      "pco": 1153.04,
+      "profitForYear": 1153.04,
+      "dividendPct": "9.00, 2% B"
+    },
+    {
+      "year": 2020,
+      "epsBasic": 1.96,
+      "nav": 14,
+      "profit": 1380.36,
+      "comprehensive": 1380.36,
+      "oci": 0,
+      "epsContBasicOriginal": 1.96,
+      "epsContBasicRestated": 1.87,
+      "navOriginal": 14,
+      "navRestated": 13.33,
+      "pco": 1380.36,
+      "profitForYear": 1380.36,
+      "dividendPct": "7.50, 5% B"
+    },
+    {
+      "year": 2021,
+      "epsBasic": 3.07,
+      "nav": 16.25,
+      "profit": 2263.54,
+      "pe": 8.57,
+      "comprehensive": 2263.54,
+      "oci": 0,
+      "epsContBasicOriginal": 3.07,
+      "epsContBasicRestated": 2.85,
+      "navOriginal": 16.25,
+      "navRestated": 15.12,
+      "pco": 2263.54,
+      "profitForYear": 2263.54,
+      "peContBasicOriginal": 8.57,
+      "dividendPct": "7.50, 7.50%B",
+      "dividendYield": 2.85
+    },
+    {
+      "year": 2022,
+      "epsBasic": 2.44,
+      "nav": 16.73,
+      "profit": 1933.29,
+      "pe": 7.22,
+      "comprehensive": 1933.29,
+      "oci": 0,
+      "epsContBasicOriginal": 2.44,
+      "epsContBasicRestated": 2.33,
+      "navOriginal": 16.73,
+      "navRestated": 16.01,
+      "pco": 1933.29,
+      "profitForYear": 1933.29,
+      "peContBasicOriginal": 7.22,
+      "dividendPct": "7.50%, 4.50%B",
+      "dividendYield": 4.26
+    },
+    {
+      "year": 2023,
+      "epsBasic": 2.4,
+      "nav": 17.58,
+      "profit": 1989.8,
+      "pe": 7,
+      "comprehensive": 1989.8,
+      "oci": 0,
+      "epsContBasicOriginal": 2.4,
+      "navOriginal": 17.58,
+      "pco": 1989.8,
+      "profitForYear": 1989.8,
+      "peContBasicOriginal": 7,
+      "dividendPct": "11.00",
+      "dividendYield": 6.55
+    },
+    {
+      "year": 2024,
+      "epsBasic": 0.09,
+      "nav": 16.55,
+      "profit": 71.35,
+      "pe": 96.39,
+      "comprehensive": 71.35,
+      "oci": 0,
+      "epsContBasicOriginal": 0.09,
+      "navOriginal": 16.55,
+      "pco": 71.35,
+      "profitForYear": 71.35,
+      "peContBasicOriginal": 96.39
+    },
+    {
+      "year": 2025,
+      "epsBasic": 0.16,
+      "nav": 16.74,
+      "profit": 132.71,
+      "pe": 31.22,
+      "comprehensive": 132.71,
+      "oci": 0,
+      "epsContBasicOriginal": 0.16,
+      "navOriginal": 16.74,
+      "pco": 132.71,
+      "profitForYear": 132.71,
+      "peContBasicOriginal": 31.22
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 7.5,
+      "stock_pct": 7.5,
+      "yield_pct": 2.85,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 7.5,
+      "stock_pct": 4.5,
+      "yield_pct": 4.26,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 11,
+      "stock_pct": 0,
+      "yield_pct": 6.55,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 59.07,
+        "government": 0,
+        "institution": 4.5,
+        "foreign": 0,
+        "public": 36.43
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 58.71,
+        "government": 0,
+        "institution": 4.27,
+        "foreign": 0,
+        "public": 37.02
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 58.71,
+        "government": 0,
+        "institution": 4.26,
+        "foreign": 0,
+        "public": 37.03
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 8.8,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 828649534,
+      "week52_low": 5,
+      "week52_high": 11
+    },
+    "annual_eps": [
+      {
+        "year": 2019,
+        "eps": 2.02
+      },
+      {
+        "year": 2020,
+        "eps": 1.96
+      },
+      {
+        "year": 2021,
+        "eps": 3.07
+      },
+      {
+        "year": 2022,
+        "eps": 2.44
+      },
+      {
+        "year": 2023,
+        "eps": 2.4
+      },
+      {
+        "year": 2024,
+        "eps": 0.09
+      },
+      {
+        "year": 2025,
+        "eps": 0.16
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2019,
+        "nav": 14.36
+      },
+      {
+        "year": 2020,
+        "nav": 14
+      },
+      {
+        "year": 2021,
+        "nav": 16.25
+      },
+      {
+        "year": 2022,
+        "nav": 16.73
+      },
+      {
+        "year": 2023,
+        "nav": 17.58
+      },
+      {
+        "year": 2024,
+        "nav": 16.55
+      },
+      {
+        "year": 2025,
+        "nav": 16.74
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2019,
+        "profit_mn": 1153.04
+      },
+      {
+        "year": 2020,
+        "profit_mn": 1380.36
+      },
+      {
+        "year": 2021,
+        "profit_mn": 2263.54
+      },
+      {
+        "year": 2022,
+        "profit_mn": 1933.29
+      },
+      {
+        "year": 2023,
+        "profit_mn": 1989.8
+      },
+      {
+        "year": 2024,
+        "profit_mn": 71.35
+      },
+      {
+        "year": 2025,
+        "profit_mn": 132.71
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 7.5,
+        "stock_pct": 7.5,
+        "yield_pct": 2.85,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 7.5,
+        "stock_pct": 4.5,
+        "yield_pct": 4.26,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 11,
+        "stock_pct": 0,
+        "yield_pct": 6.55,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/NRBCBANK",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

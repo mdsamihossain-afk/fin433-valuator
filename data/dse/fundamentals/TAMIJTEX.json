@@ -1,0 +1,397 @@
+{
+  "code": "TAMIJTEX",
+  "name": "Tamijuddin Textile Mills PLC",
+  "sector": "Textile",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1992,
+  "isin": "BD0419TJTEX2",
+  "scrip_code": 17419,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 330712430,
+  "authorized_capital": 1000,
+  "shares_outstanding": 33071243,
+  "market_cap": 3422873650.5,
+  "free_float_pct": 38.763559627922,
+  "year_end": "June",
+  "agm_date": "30-12-2025",
+  "website": "http://www.tamijuddintextile.com",
+  "financial_statements_url": "https://tamijuddintextile.com/financial-statement/",
+  "market_snapshot": {
+    "price": 101.8,
+    "prev_close": 103.5,
+    "open": 103.9,
+    "high": 106.2,
+    "low": 101.2,
+    "as_of_date": "2026-12-06",
+    "week52_low": 96.1,
+    "week52_high": 144,
+    "pe": 15.171385991058122,
+    "eps": 6.71,
+    "nav": 102.79,
+    "dividend_yield": 1.14,
+    "volume": 77059,
+    "trades": 540
+  },
+  "annual_financials": [
+    {
+      "year": 2008,
+      "epsBasic": 0.59,
+      "nav": 63.92,
+      "profit": 0.84,
+      "pe": 75.85,
+      "epsContBasicOriginal": 0.59,
+      "navOriginal": 63.92,
+      "pco": 0.84,
+      "profitForYear": 0.84,
+      "peContBasicOriginal": 75.85,
+      "peContBasicRestated": 75.85
+    },
+    {
+      "year": 2019,
+      "epsBasic": 1.21,
+      "nav": 100.56,
+      "profit": 28.59,
+      "pe": 13.66,
+      "comprehensive": 28.59,
+      "oci": 0,
+      "epsContBasicOriginal": 1.21,
+      "navOriginal": 100.56,
+      "pco": 28.59,
+      "profitForYear": 28.59,
+      "peContBasicOriginal": 13.66,
+      "dividendPct": "27%B"
+    },
+    {
+      "year": 2020,
+      "epsBasic": 1.18,
+      "nav": 80.5,
+      "profit": 35.53,
+      "pe": 9.9,
+      "comprehensive": 35.53,
+      "oci": 0,
+      "epsContBasicOriginal": 1.18,
+      "navOriginal": 80.5,
+      "pco": 35.53,
+      "profitForYear": 35.53,
+      "peContBasicOriginal": 9.9,
+      "dividendPct": "10.00",
+      "dividendYield": 8.55
+    },
+    {
+      "year": 2021,
+      "epsBasic": 2.05,
+      "nav": 82.3,
+      "profit": 61.78,
+      "pe": 21.66,
+      "comprehensive": 61.78,
+      "oci": 0,
+      "epsContBasicOriginal": 2.05,
+      "navOriginal": 82.3,
+      "pco": 61.78,
+      "profitForYear": 61.78,
+      "peContBasicOriginal": 21.66,
+      "dividendPct": "20.00",
+      "dividendYield": 4.49
+    },
+    {
+      "year": 2022,
+      "epsBasic": 6.61,
+      "nav": 87.02,
+      "profit": 198.74,
+      "pe": 6.73,
+      "comprehensive": 198.74,
+      "oci": 0,
+      "epsContBasicOriginal": 6.61,
+      "navOriginal": 87.02,
+      "pco": 198.74,
+      "profitForYear": 198.74,
+      "peContBasicOriginal": 6.73,
+      "dividendPct": "30.00",
+      "dividendYield": 6.74
+    },
+    {
+      "year": 2023,
+      "epsBasic": 6.64,
+      "nav": 90.77,
+      "profit": 199.76,
+      "pe": 27.51,
+      "comprehensive": 199.76,
+      "oci": 0,
+      "epsContBasicOriginal": 6.64,
+      "navOriginal": 90.77,
+      "pco": 199.76,
+      "profitForYear": 199.76,
+      "peContBasicOriginal": 27.51,
+      "dividendPct": "20.00",
+      "dividendYield": 1.09
+    },
+    {
+      "year": 2024,
+      "epsBasic": 6.7,
+      "nav": 96.79,
+      "profit": 201.41,
+      "pe": 18.6,
+      "comprehensive": 201.41,
+      "oci": 0,
+      "epsContBasicOriginal": 6.7,
+      "navOriginal": 96.79,
+      "pco": 201.41,
+      "profitForYear": 201.41,
+      "peContBasicOriginal": 18.6,
+      "dividendPct": "21.00",
+      "dividendYield": 1.69
+    },
+    {
+      "year": 2025,
+      "epsBasic": 6.71,
+      "nav": 102.79,
+      "profit": 201.79,
+      "pe": 15.63,
+      "comprehensive": 201.79,
+      "oci": 0,
+      "epsContBasicOriginal": 6.71,
+      "navOriginal": 102.79,
+      "pco": 201.79,
+      "profitForYear": 201.79,
+      "peContBasicOriginal": 15.63,
+      "dividendPct": "12.00, 10% B",
+      "dividendYield": 1.14
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 20,
+      "stock_pct": 0,
+      "yield_pct": 4.49,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 30,
+      "stock_pct": 0,
+      "yield_pct": 6.74,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 20,
+      "stock_pct": 0,
+      "yield_pct": 1.09,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 21,
+      "stock_pct": 0,
+      "yield_pct": 1.69,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 12,
+      "stock_pct": 10,
+      "yield_pct": 1.14,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 61.23,
+        "government": 0,
+        "institution": 1.04,
+        "foreign": 0,
+        "public": 37.73
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 61.23,
+        "government": 0,
+        "institution": 1.58,
+        "foreign": 0,
+        "public": 37.19
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 61.23,
+        "government": 0,
+        "institution": 1.6,
+        "foreign": 0,
+        "public": 37.17
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 101.8,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 33071243,
+      "week52_low": 96.1,
+      "week52_high": 144
+    },
+    "annual_eps": [
+      {
+        "year": 2008,
+        "eps": 0.59
+      },
+      {
+        "year": 2019,
+        "eps": 1.21
+      },
+      {
+        "year": 2020,
+        "eps": 1.18
+      },
+      {
+        "year": 2021,
+        "eps": 2.05
+      },
+      {
+        "year": 2022,
+        "eps": 6.61
+      },
+      {
+        "year": 2023,
+        "eps": 6.64
+      },
+      {
+        "year": 2024,
+        "eps": 6.7
+      },
+      {
+        "year": 2025,
+        "eps": 6.71
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2008,
+        "nav": 63.92
+      },
+      {
+        "year": 2019,
+        "nav": 100.56
+      },
+      {
+        "year": 2020,
+        "nav": 80.5
+      },
+      {
+        "year": 2021,
+        "nav": 82.3
+      },
+      {
+        "year": 2022,
+        "nav": 87.02
+      },
+      {
+        "year": 2023,
+        "nav": 90.77
+      },
+      {
+        "year": 2024,
+        "nav": 96.79
+      },
+      {
+        "year": 2025,
+        "nav": 102.79
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2008,
+        "profit_mn": 0.84
+      },
+      {
+        "year": 2019,
+        "profit_mn": 28.59
+      },
+      {
+        "year": 2020,
+        "profit_mn": 35.53
+      },
+      {
+        "year": 2021,
+        "profit_mn": 61.78
+      },
+      {
+        "year": 2022,
+        "profit_mn": 198.74
+      },
+      {
+        "year": 2023,
+        "profit_mn": 199.76
+      },
+      {
+        "year": 2024,
+        "profit_mn": 201.41
+      },
+      {
+        "year": 2025,
+        "profit_mn": 201.79
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 20,
+        "stock_pct": 0,
+        "yield_pct": 4.49,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 30,
+        "stock_pct": 0,
+        "yield_pct": 6.74,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 20,
+        "stock_pct": 0,
+        "yield_pct": 1.09,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 21,
+        "stock_pct": 0,
+        "yield_pct": 1.69,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 12,
+        "stock_pct": 10,
+        "yield_pct": 1.14,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/TAMIJTEX",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

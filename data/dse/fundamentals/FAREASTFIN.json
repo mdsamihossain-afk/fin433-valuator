@@ -1,0 +1,377 @@
+{
+  "code": "FAREASTFIN",
+  "name": "Fareast Finance & Investment Limited",
+  "sector": "Financial In",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2013,
+  "isin": "BD0023FFIL06",
+  "scrip_code": 28023,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1640633300,
+  "authorized_capital": 2000,
+  "shares_outstanding": 164063330,
+  "market_cap": 344532993,
+  "free_float_pct": 54.88312165796,
+  "year_end": "December",
+  "agm_date": "26-06-2025",
+  "website": "www.ffilbd.com",
+  "financial_statements_url": "https://www.ffilbd.com/financial_statements.php",
+  "market_snapshot": {
+    "price": 2.1,
+    "prev_close": 2.1,
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "as_of_date": "2026-12-06",
+    "week52_low": 0.37,
+    "week52_high": 4.2,
+    "pe": 0,
+    "eps": -5.13,
+    "nav": -50.48,
+    "dividend_yield": 0,
+    "volume": 0,
+    "trades": 0
+  },
+  "annual_financials": [
+    {
+      "year": 2016,
+      "epsBasic": 0.63,
+      "nav": 12.58,
+      "profit": 102.98,
+      "pe": 19.52,
+      "comprehensive": 102.98,
+      "oci": 0,
+      "epsContBasicOriginal": 0.63,
+      "navOriginal": 12.58,
+      "pco": 102.98,
+      "profitForYear": 102.98,
+      "peContBasicOriginal": 19.52,
+      "dividendPct": "5.00",
+      "dividendYield": 4.07
+    },
+    {
+      "year": 2017,
+      "epsBasic": -5.72,
+      "nav": 6.37,
+      "profit": -937.72,
+      "comprehensive": -937.72,
+      "oci": 0,
+      "epsContBasicOriginal": -5.72,
+      "navOriginal": 6.37,
+      "pco": -937.72,
+      "profitForYear": -937.72
+    },
+    {
+      "year": 2018,
+      "epsBasic": 0.81,
+      "nav": 7.22,
+      "profit": 132.53,
+      "pe": 6.56,
+      "comprehensive": 132.53,
+      "oci": 0,
+      "epsContBasicOriginal": 0.81,
+      "navOriginal": 7.22,
+      "pco": 132.53,
+      "profitForYear": 132.53,
+      "peContBasicOriginal": 6.56
+    },
+    {
+      "year": 2019,
+      "epsBasic": -4.38,
+      "nav": 2.85,
+      "profit": -718,
+      "pe": -0.71,
+      "comprehensive": -718,
+      "oci": 0,
+      "epsContBasicOriginal": -4.38,
+      "navOriginal": 2.85,
+      "pco": -718,
+      "profitForYear": -718,
+      "peContBasicOriginal": -0.71
+    },
+    {
+      "year": 2020,
+      "epsBasic": -1.74,
+      "nav": 1.11,
+      "profit": -285.46,
+      "comprehensive": -285.46,
+      "oci": 0,
+      "epsContBasicOriginal": -1.74,
+      "navOriginal": 1.11,
+      "pco": -285.46,
+      "profitForYear": -285.46
+    },
+    {
+      "year": 2022,
+      "epsBasic": -14.06,
+      "nav": -38.5,
+      "profit": -2306.51,
+      "comprehensive": -2306.51,
+      "oci": 0,
+      "epsContBasicOriginal": -14.06,
+      "navOriginal": -38.5,
+      "pco": -2306.51,
+      "profitForYear": -2306.51
+    },
+    {
+      "year": 2023,
+      "epsBasic": -6.85,
+      "nav": -45.35,
+      "profit": -1123.22,
+      "comprehensive": -1123.22,
+      "oci": 0,
+      "epsContBasicOriginal": -6.85,
+      "navOriginal": -45.35,
+      "pco": -1123.22,
+      "profitForYear": -1123.22
+    },
+    {
+      "year": 2024,
+      "epsBasic": -5.13,
+      "nav": -50.48,
+      "profit": -841.73,
+      "comprehensive": -841.73,
+      "oci": 0,
+      "epsContBasicOriginal": -5.13,
+      "navOriginal": -50.48,
+      "pco": -841.73,
+      "profitForYear": -841.73
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2019,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2020,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2024 (year ended)",
+      "pattern": {
+        "sponsor": 39.74,
+        "government": 0,
+        "institution": 14.72,
+        "foreign": 0,
+        "public": 45.54
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 39.74,
+        "government": 0,
+        "institution": 10.69,
+        "foreign": 0,
+        "public": 49.57
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 39.74,
+        "government": 0,
+        "institution": 10.69,
+        "foreign": 0,
+        "public": 49.57
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 2.1,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 164063330,
+      "week52_low": 0.37,
+      "week52_high": 4.2
+    },
+    "annual_eps": [
+      {
+        "year": 2016,
+        "eps": 0.63
+      },
+      {
+        "year": 2017,
+        "eps": -5.72
+      },
+      {
+        "year": 2018,
+        "eps": 0.81
+      },
+      {
+        "year": 2019,
+        "eps": -4.38
+      },
+      {
+        "year": 2020,
+        "eps": -1.74
+      },
+      {
+        "year": 2022,
+        "eps": -14.06
+      },
+      {
+        "year": 2023,
+        "eps": -6.85
+      },
+      {
+        "year": 2024,
+        "eps": -5.13
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2016,
+        "nav": 12.58
+      },
+      {
+        "year": 2017,
+        "nav": 6.37
+      },
+      {
+        "year": 2018,
+        "nav": 7.22
+      },
+      {
+        "year": 2019,
+        "nav": 2.85
+      },
+      {
+        "year": 2020,
+        "nav": 1.11
+      },
+      {
+        "year": 2022,
+        "nav": -38.5
+      },
+      {
+        "year": 2023,
+        "nav": -45.35
+      },
+      {
+        "year": 2024,
+        "nav": -50.48
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2016,
+        "profit_mn": 102.98
+      },
+      {
+        "year": 2017,
+        "profit_mn": -937.72
+      },
+      {
+        "year": 2018,
+        "profit_mn": 132.53
+      },
+      {
+        "year": 2019,
+        "profit_mn": -718
+      },
+      {
+        "year": 2020,
+        "profit_mn": -285.46
+      },
+      {
+        "year": 2022,
+        "profit_mn": -2306.51
+      },
+      {
+        "year": 2023,
+        "profit_mn": -1123.22
+      },
+      {
+        "year": 2024,
+        "profit_mn": -841.73
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2019,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2020,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/FAREASTFIN",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

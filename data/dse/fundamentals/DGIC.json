@@ -1,0 +1,367 @@
+{
+  "code": "DGIC",
+  "name": "Desh General Insurance Company Limited",
+  "sector": "Insurance",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2021,
+  "isin": "BD0750DGICL2",
+  "scrip_code": 25750,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 400000000,
+  "authorized_capital": 1000,
+  "shares_outstanding": 40000000,
+  "market_cap": 1772000000,
+  "free_float_pct": 44.7505925,
+  "year_end": "December",
+  "agm_date": "09-09-2026",
+  "website": "www.deshinsurance.com",
+  "financial_statements_url": "https://deshinsurancebd.site/quarterly_report/#",
+  "market_snapshot": {
+    "price": 45.5,
+    "prev_close": 44.3,
+    "open": 44.5,
+    "high": 46.1,
+    "low": 44.4,
+    "as_of_date": "2026-12-06",
+    "week52_low": 17.9,
+    "week52_high": 49.7,
+    "pe": 284.375,
+    "eps": 0.16,
+    "nav": 11.35,
+    "dividend_yield": 1,
+    "volume": 559743,
+    "trades": 932
+  },
+  "annual_financials": [
+    {
+      "year": 2019,
+      "epsBasic": 1.36,
+      "nav": 11.62,
+      "profit": 32.58,
+      "comprehensive": 32.58,
+      "oci": 0,
+      "epsContBasicOriginal": 1.36,
+      "epsContDiluted": 0.81,
+      "navOriginal": 11.62,
+      "navDiluted": 10.97,
+      "pco": 32.58,
+      "profitForYear": 32.58,
+      "dividendPct": "12.00"
+    },
+    {
+      "year": 2020,
+      "epsBasic": 0.91,
+      "nav": 7.16,
+      "profit": 36.23,
+      "comprehensive": 36.23,
+      "oci": 0,
+      "epsContBasicOriginal": 0.91,
+      "navOriginal": 7.16,
+      "pco": 36.23,
+      "profitForYear": 36.23,
+      "dividendPct": "10.00"
+    },
+    {
+      "year": 2021,
+      "epsBasic": 1.24,
+      "nav": 11.32,
+      "profit": 46.57,
+      "pe": 32.86,
+      "comprehensive": 46.57,
+      "oci": 0,
+      "epsContBasicOriginal": 1.24,
+      "navOriginal": 11.32,
+      "pco": 46.57,
+      "profitForYear": 46.57,
+      "peContBasicOriginal": 32.86,
+      "dividendPct": "10.00",
+      "dividendYield": 2.44
+    },
+    {
+      "year": 2022,
+      "epsBasic": 1.04,
+      "nav": 11.36,
+      "profit": 41.47,
+      "pe": 31.34,
+      "comprehensive": 41.47,
+      "oci": 0,
+      "epsContBasicOriginal": 1.04,
+      "navOriginal": 11.36,
+      "pco": 41.47,
+      "profitForYear": 41.47,
+      "peContBasicOriginal": 31.34,
+      "dividendPct": "5.00",
+      "dividendYield": 1.54
+    },
+    {
+      "year": 2023,
+      "epsBasic": 1.04,
+      "nav": 11.9,
+      "profit": 41.53,
+      "pe": 32.26,
+      "comprehensive": 41.53,
+      "oci": 0,
+      "epsContBasicOriginal": 1.04,
+      "navOriginal": 11.9,
+      "pco": 41.53,
+      "profitForYear": 41.53,
+      "peContBasicOriginal": 32.26,
+      "dividendPct": "5.00",
+      "dividendYield": 1.49
+    },
+    {
+      "year": 2024,
+      "epsBasic": -0.4,
+      "nav": 11.3,
+      "profit": -15.97,
+      "comprehensive": -15.97,
+      "oci": 0,
+      "epsContBasicOriginal": -0.4,
+      "navOriginal": 11.3,
+      "pco": -15.97,
+      "profitForYear": -15.97,
+      "dividendPct": "1.00",
+      "dividendYield": 0.43
+    },
+    {
+      "year": 2025,
+      "epsBasic": 0.16,
+      "nav": 11.35,
+      "profit": 6.22,
+      "pe": 128.64,
+      "comprehensive": 6.22,
+      "oci": 0,
+      "epsContBasicOriginal": 0.16,
+      "navOriginal": 11.35,
+      "pco": 6.22,
+      "profitForYear": 6.22,
+      "peContBasicOriginal": 128.64,
+      "dividendPct": "2.00",
+      "dividendYield": 1
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 2.44,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 1.54,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 1.49,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 0.43,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 1,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 52.11,
+        "government": 0,
+        "institution": 3.74,
+        "foreign": 0,
+        "public": 44.15
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 48.98,
+        "government": 0,
+        "institution": 12.08,
+        "foreign": 0,
+        "public": 38.94
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 48.98,
+        "government": 0,
+        "institution": 6.5,
+        "foreign": 0,
+        "public": 44.52
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 45.5,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 40000000,
+      "week52_low": 17.9,
+      "week52_high": 49.7
+    },
+    "annual_eps": [
+      {
+        "year": 2019,
+        "eps": 1.36
+      },
+      {
+        "year": 2020,
+        "eps": 0.91
+      },
+      {
+        "year": 2021,
+        "eps": 1.24
+      },
+      {
+        "year": 2022,
+        "eps": 1.04
+      },
+      {
+        "year": 2023,
+        "eps": 1.04
+      },
+      {
+        "year": 2024,
+        "eps": -0.4
+      },
+      {
+        "year": 2025,
+        "eps": 0.16
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2019,
+        "nav": 11.62
+      },
+      {
+        "year": 2020,
+        "nav": 7.16
+      },
+      {
+        "year": 2021,
+        "nav": 11.32
+      },
+      {
+        "year": 2022,
+        "nav": 11.36
+      },
+      {
+        "year": 2023,
+        "nav": 11.9
+      },
+      {
+        "year": 2024,
+        "nav": 11.3
+      },
+      {
+        "year": 2025,
+        "nav": 11.35
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2019,
+        "profit_mn": 32.58
+      },
+      {
+        "year": 2020,
+        "profit_mn": 36.23
+      },
+      {
+        "year": 2021,
+        "profit_mn": 46.57
+      },
+      {
+        "year": 2022,
+        "profit_mn": 41.47
+      },
+      {
+        "year": 2023,
+        "profit_mn": 41.53
+      },
+      {
+        "year": 2024,
+        "profit_mn": -15.97
+      },
+      {
+        "year": 2025,
+        "profit_mn": 6.22
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 2.44,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 1.54,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 1.49,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 0.43,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 1,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/DGIC",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

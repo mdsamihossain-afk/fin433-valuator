@@ -1,0 +1,380 @@
+{
+  "code": "OAL",
+  "name": "Olympic Accessories Limited",
+  "sector": "Engineering",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2015,
+  "isin": "BD0239OAL009",
+  "scrip_code": 13239,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1695269820,
+  "authorized_capital": 2500,
+  "shares_outstanding": 169526982,
+  "market_cap": 1000209193.8000001,
+  "free_float_pct": 74.190489629551,
+  "year_end": "June",
+  "agm_date": "24-12-2025",
+  "website": "www.olympicaccessoriesbd.com",
+  "financial_statements_url": "https://olympicaccessoriesbd.com/Details/page/Investor-Relations/Financial-Statements",
+  "market_snapshot": {
+    "price": 5.9,
+    "prev_close": 5.9,
+    "open": 6,
+    "high": 6.1,
+    "low": 5.9,
+    "as_of_date": "2026-12-06",
+    "week52_low": 4.7,
+    "week52_high": 7.4,
+    "pe": 0,
+    "eps": -0.75,
+    "nav": 9.5,
+    "dividend_yield": 0,
+    "volume": 149667,
+    "trades": 105
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 0.78,
+      "nav": 15.49,
+      "profit": 120.1,
+      "pe": 21.17,
+      "comprehensive": 120.1,
+      "oci": 0,
+      "epsContBasicOriginal": 0.78,
+      "epsContBasicRestated": 0.71,
+      "navOriginal": 15.49,
+      "navRestated": 14.08,
+      "pco": 120.1,
+      "profitForYear": 120.1,
+      "peContBasicOriginal": 21.17,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": 0.57,
+      "nav": 14.65,
+      "profit": 96.65,
+      "pe": 19.12,
+      "comprehensive": 96.65,
+      "oci": 0,
+      "epsContBasicOriginal": 0.57,
+      "navOriginal": 14.65,
+      "pco": 96.65,
+      "profitForYear": 96.65,
+      "peContBasicOriginal": 19.12,
+      "dividendPct": "2.00",
+      "dividendYield": 1.83
+    },
+    {
+      "year": 2020,
+      "epsBasic": -0.52,
+      "nav": 13.98,
+      "profit": -87.52,
+      "comprehensive": -87.52,
+      "oci": 0,
+      "epsContBasicOriginal": -0.52,
+      "navOriginal": 13.98,
+      "pco": -87.52,
+      "profitForYear": -87.52
+    },
+    {
+      "year": 2021,
+      "epsBasic": -0.33,
+      "nav": 13.64,
+      "profit": -56.17,
+      "comprehensive": -56.17,
+      "oci": 0,
+      "epsContBasicOriginal": -0.33,
+      "navOriginal": 13.64,
+      "pco": -56.17,
+      "profitForYear": -56.17,
+      "dividendPct": "1.00",
+      "dividendYield": 0.67
+    },
+    {
+      "year": 2022,
+      "epsBasic": -0.19,
+      "nav": 13.38,
+      "profit": -31.72,
+      "comprehensive": -31.72,
+      "oci": 0,
+      "epsContBasicOriginal": -0.19,
+      "navOriginal": 13.38,
+      "pco": -31.72,
+      "profitForYear": -31.72
+    },
+    {
+      "year": 2023,
+      "epsBasic": -2.33,
+      "nav": 11.05,
+      "profit": -394.49,
+      "comprehensive": -394.49,
+      "oci": 0,
+      "epsContBasicOriginal": -2.33,
+      "navOriginal": 11.05,
+      "pco": -394.49,
+      "profitForYear": -394.49
+    },
+    {
+      "year": 2024,
+      "epsBasic": -0.81,
+      "nav": 10.25,
+      "profit": -136.92,
+      "comprehensive": -136.92,
+      "oci": 0,
+      "epsContBasicOriginal": -0.81,
+      "navOriginal": 10.25,
+      "pco": -136.92,
+      "profitForYear": -136.92
+    },
+    {
+      "year": 2025,
+      "epsBasic": -0.75,
+      "nav": 9.5,
+      "profit": -126.58,
+      "comprehensive": -126.58,
+      "oci": 0,
+      "epsContBasicOriginal": -0.75,
+      "navOriginal": 9.5,
+      "pco": -126.58,
+      "profitForYear": -126.58
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 0.67,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 25.81,
+        "government": 0,
+        "institution": 15.39,
+        "foreign": 0,
+        "public": 58.8
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 25.81,
+        "government": 0,
+        "institution": 15.72,
+        "foreign": 0,
+        "public": 58.47
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 25.81,
+        "government": 0,
+        "institution": 15.45,
+        "foreign": 0,
+        "public": 58.74
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 5.9,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 169526982,
+      "week52_low": 4.7,
+      "week52_high": 7.4
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 0.78
+      },
+      {
+        "year": 2019,
+        "eps": 0.57
+      },
+      {
+        "year": 2020,
+        "eps": -0.52
+      },
+      {
+        "year": 2021,
+        "eps": -0.33
+      },
+      {
+        "year": 2022,
+        "eps": -0.19
+      },
+      {
+        "year": 2023,
+        "eps": -2.33
+      },
+      {
+        "year": 2024,
+        "eps": -0.81
+      },
+      {
+        "year": 2025,
+        "eps": -0.75
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 15.49
+      },
+      {
+        "year": 2019,
+        "nav": 14.65
+      },
+      {
+        "year": 2020,
+        "nav": 13.98
+      },
+      {
+        "year": 2021,
+        "nav": 13.64
+      },
+      {
+        "year": 2022,
+        "nav": 13.38
+      },
+      {
+        "year": 2023,
+        "nav": 11.05
+      },
+      {
+        "year": 2024,
+        "nav": 10.25
+      },
+      {
+        "year": 2025,
+        "nav": 9.5
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 120.1
+      },
+      {
+        "year": 2019,
+        "profit_mn": 96.65
+      },
+      {
+        "year": 2020,
+        "profit_mn": -87.52
+      },
+      {
+        "year": 2021,
+        "profit_mn": -56.17
+      },
+      {
+        "year": 2022,
+        "profit_mn": -31.72
+      },
+      {
+        "year": 2023,
+        "profit_mn": -394.49
+      },
+      {
+        "year": 2024,
+        "profit_mn": -136.92
+      },
+      {
+        "year": 2025,
+        "profit_mn": -126.58
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 0.67,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/OAL",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

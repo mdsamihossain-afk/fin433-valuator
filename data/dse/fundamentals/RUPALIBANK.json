@@ -1,0 +1,395 @@
+{
+  "code": "RUPALIBANK",
+  "name": "Rupali Bank PLC.",
+  "sector": "Bank",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1986,
+  "isin": "BD0107RUBNK0",
+  "scrip_code": 11107,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 9412623180,
+  "authorized_capital": 25000,
+  "shares_outstanding": 941262318,
+  "market_cap": 14966070856.2,
+  "free_float_pct": 5.0867573347391,
+  "year_end": "December",
+  "agm_date": "19-07-2026",
+  "website": "www.rupalibank.com.bd",
+  "financial_statements_url": "https://rupalibank.com.bd/notice_jquery.php?type=6",
+  "market_snapshot": {
+    "price": 16,
+    "prev_close": 15.9,
+    "open": 16.3,
+    "high": 16.3,
+    "low": 15.9,
+    "as_of_date": "2026-12-06",
+    "week52_low": 15,
+    "week52_high": 21.4,
+    "pe": 114.28571428571428,
+    "eps": 0.14,
+    "nav": 35.02,
+    "dividend_yield": 0,
+    "volume": 46817,
+    "trades": 29
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 1.09,
+      "nav": 45.73,
+      "profit": 409.34,
+      "pe": 32.93,
+      "comprehensive": 409.34,
+      "oci": 0,
+      "epsContBasicOriginal": 1.09,
+      "navOriginal": 45.73,
+      "pco": 409.34,
+      "profitForYear": 409.34,
+      "peContBasicOriginal": 32.93,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": 1.38,
+      "nav": 41.14,
+      "profit": 569.58,
+      "pe": 22.18,
+      "comprehensive": 569.58,
+      "oci": 0,
+      "epsContBasicOriginal": 1.38,
+      "navOriginal": 41.14,
+      "pco": 569.58,
+      "profitForYear": 569.58,
+      "peContBasicOriginal": 22.18
+    },
+    {
+      "year": 2020,
+      "epsBasic": 0.49,
+      "nav": 44.1,
+      "profit": 202.94,
+      "pe": 58.57,
+      "comprehensive": 202.94,
+      "oci": 0,
+      "epsContBasicOriginal": 0.49,
+      "epsContBasicRestated": 0.45,
+      "navOriginal": 44.1,
+      "navRestated": 40.09,
+      "pco": 202.94,
+      "profitForYear": 202.94,
+      "peContBasicOriginal": 58.57,
+      "dividendPct": "10% B"
+    },
+    {
+      "year": 2021,
+      "epsBasic": 1.1,
+      "nav": 37.88,
+      "profit": 500.12,
+      "pe": 29.06,
+      "comprehensive": 500.12,
+      "oci": 0,
+      "epsContBasicOriginal": 1.1,
+      "epsContBasicRestated": 1.08,
+      "navOriginal": 37.88,
+      "navRestated": 37.13,
+      "pco": 500.12,
+      "profitForYear": 500.12,
+      "peContBasicOriginal": 29.06,
+      "dividendPct": "2%B"
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.61,
+      "nav": 36.1,
+      "profit": 284.67,
+      "pe": 41.14,
+      "comprehensive": 284.67,
+      "oci": 0,
+      "epsContBasicOriginal": 0.61,
+      "navOriginal": 36.1,
+      "pco": 284.67,
+      "profitForYear": 284.67,
+      "peContBasicOriginal": 41.14
+    },
+    {
+      "year": 2023,
+      "epsBasic": 1.35,
+      "nav": 36.9,
+      "profit": 626.68,
+      "pe": 23.36,
+      "comprehensive": 626.68,
+      "oci": 0,
+      "epsContBasicOriginal": 1.35,
+      "epsContBasicRestated": 1.28,
+      "navOriginal": 36.9,
+      "navRestated": 35.14,
+      "pco": 626.68,
+      "profitForYear": 626.68,
+      "peContBasicOriginal": 23.36,
+      "dividendPct": "5%B"
+    },
+    {
+      "year": 2024,
+      "epsBasic": 0.23,
+      "nav": 34.97,
+      "profit": 113.92,
+      "pe": 93.37,
+      "comprehensive": 113.92,
+      "oci": 0,
+      "epsContBasicOriginal": 0.23,
+      "navOriginal": 34.97,
+      "pco": 113.92,
+      "profitForYear": 113.92,
+      "peContBasicOriginal": 93.37
+    },
+    {
+      "year": 2025,
+      "epsBasic": 0.14,
+      "nav": 35.02,
+      "profit": 68.19,
+      "pe": 123.8,
+      "comprehensive": 68.19,
+      "oci": 0,
+      "epsContBasicOriginal": 0.14,
+      "navOriginal": 35.02,
+      "pco": 68.19,
+      "profitForYear": 68.19,
+      "peContBasicOriginal": 123.8
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 2,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 5,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 0,
+        "government": 90.19,
+        "institution": 3.06,
+        "foreign": 0,
+        "public": 6.75
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 0,
+        "government": 94.91,
+        "institution": 1.64,
+        "foreign": 0,
+        "public": 3.45
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 0,
+        "government": 94.91,
+        "institution": 1.65,
+        "foreign": 0,
+        "public": 3.44
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 16,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 941262318,
+      "week52_low": 15,
+      "week52_high": 21.4
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 1.09
+      },
+      {
+        "year": 2019,
+        "eps": 1.38
+      },
+      {
+        "year": 2020,
+        "eps": 0.49
+      },
+      {
+        "year": 2021,
+        "eps": 1.1
+      },
+      {
+        "year": 2022,
+        "eps": 0.61
+      },
+      {
+        "year": 2023,
+        "eps": 1.35
+      },
+      {
+        "year": 2024,
+        "eps": 0.23
+      },
+      {
+        "year": 2025,
+        "eps": 0.14
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 45.73
+      },
+      {
+        "year": 2019,
+        "nav": 41.14
+      },
+      {
+        "year": 2020,
+        "nav": 44.1
+      },
+      {
+        "year": 2021,
+        "nav": 37.88
+      },
+      {
+        "year": 2022,
+        "nav": 36.1
+      },
+      {
+        "year": 2023,
+        "nav": 36.9
+      },
+      {
+        "year": 2024,
+        "nav": 34.97
+      },
+      {
+        "year": 2025,
+        "nav": 35.02
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 409.34
+      },
+      {
+        "year": 2019,
+        "profit_mn": 569.58
+      },
+      {
+        "year": 2020,
+        "profit_mn": 202.94
+      },
+      {
+        "year": 2021,
+        "profit_mn": 500.12
+      },
+      {
+        "year": 2022,
+        "profit_mn": 284.67
+      },
+      {
+        "year": 2023,
+        "profit_mn": 626.68
+      },
+      {
+        "year": 2024,
+        "profit_mn": 113.92
+      },
+      {
+        "year": 2025,
+        "profit_mn": 68.19
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 2,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 5,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/RUPALIBANK",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

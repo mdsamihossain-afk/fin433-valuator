@@ -1,0 +1,404 @@
+{
+  "code": "MEGHNACEM",
+  "name": "Meghna Cement Mills PLC.",
+  "sector": "Cement",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1995,
+  "isin": "BD0622MGHCM4",
+  "scrip_code": 21622,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 315885290,
+  "authorized_capital": 5000,
+  "shares_outstanding": 31588529,
+  "market_cap": 849731430.0999999,
+  "free_float_pct": 58.103462177678,
+  "year_end": "June",
+  "agm_date": "22-12-2025",
+  "website": "http://www.meghnacement.com/",
+  "financial_statements_url": "https://www.meghnacement.com/f/quarterly-financial-statement",
+  "market_snapshot": {
+    "price": 27.3,
+    "prev_close": 26.9,
+    "open": 27.4,
+    "high": 27.8,
+    "low": 27.1,
+    "as_of_date": "2026-12-06",
+    "week52_low": 25.6,
+    "week52_high": 40,
+    "pe": 0,
+    "eps": -36.58,
+    "nav": -1.7,
+    "dividend_yield": 0,
+    "volume": 249,
+    "trades": 8
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 3.62,
+      "nav": 38.33,
+      "profit": 81.45,
+      "pe": 27.4,
+      "comprehensive": 81.45,
+      "oci": 0,
+      "epsContBasicOriginal": 3.62,
+      "epsContBasicRestated": 3.29,
+      "navOriginal": 38.33,
+      "navRestated": 34.85,
+      "pco": 81.45,
+      "profitForYear": 81.45,
+      "peContBasicOriginal": 27.4,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": 2.92,
+      "nav": 33.19,
+      "profit": 72.2,
+      "pe": 30.71,
+      "comprehensive": 72.2,
+      "oci": 0,
+      "epsContBasicOriginal": 2.92,
+      "epsContBasicRestated": 2.78,
+      "navOriginal": 33.19,
+      "navRestated": 31.61,
+      "pco": 72.2,
+      "profitForYear": 72.2,
+      "peContBasicOriginal": 30.71,
+      "dividendPct": "10.00, 5%B",
+      "dividendYield": 1.12
+    },
+    {
+      "year": 2020,
+      "epsBasic": 2.08,
+      "nav": 32.73,
+      "profit": 54.08,
+      "pe": 34.89,
+      "comprehensive": 54.08,
+      "oci": 0,
+      "epsContBasicOriginal": 2.08,
+      "epsContBasicRestated": 1.98,
+      "navOriginal": 32.73,
+      "navRestated": 31.18,
+      "pco": 54.08,
+      "profitForYear": 54.08,
+      "peContBasicOriginal": 34.89,
+      "dividendPct": "5.00, 5% B",
+      "dividendYield": 0.69
+    },
+    {
+      "year": 2021,
+      "epsBasic": 2.73,
+      "nav": 70.14,
+      "profit": 74.38,
+      "pe": 26.86,
+      "comprehensive": 74.38,
+      "oci": 0,
+      "epsContBasicOriginal": 2.73,
+      "epsContBasicRestated": 2.6,
+      "navOriginal": 70.14,
+      "navRestated": 66.8,
+      "pco": 74.38,
+      "profitForYear": 74.38,
+      "peContBasicOriginal": 26.86,
+      "dividendPct": "5.00, 5% B",
+      "dividendYield": 0.68
+    },
+    {
+      "year": 2022,
+      "epsBasic": 1.95,
+      "nav": 57.9,
+      "profit": 55.82,
+      "pe": 35.78,
+      "comprehensive": 55.82,
+      "oci": 0,
+      "epsContBasicOriginal": 1.95,
+      "epsContBasicRestated": 1.86,
+      "navOriginal": 57.9,
+      "navRestated": 55.14,
+      "pco": 55.82,
+      "profitForYear": 55.82,
+      "peContBasicOriginal": 35.78,
+      "dividendPct": "5.00, 5% B",
+      "dividendYield": 0.72
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.57,
+      "nav": 50.58,
+      "profit": 17.23,
+      "pe": 125.05,
+      "comprehensive": 15.82,
+      "oci": -1.41,
+      "epsContBasicOriginal": 0.57,
+      "epsContBasicRestated": 0.55,
+      "navOriginal": 50.58,
+      "navRestated": 48.17,
+      "pco": 17.23,
+      "profitForYear": 17.23,
+      "peContBasicOriginal": 125.05,
+      "dividendPct": "5.00, 5%B",
+      "dividendYield": 0.7
+    },
+    {
+      "year": 2024,
+      "epsBasic": -7.16,
+      "nav": 37.64,
+      "profit": -226.14,
+      "comprehensive": -226.14,
+      "oci": 0,
+      "epsContBasicOriginal": -7.16,
+      "navOriginal": 37.64,
+      "pco": -226.14,
+      "profitForYear": -226.14
+    },
+    {
+      "year": 2025,
+      "epsBasic": -36.58,
+      "nav": -1.7,
+      "profit": -1155.35,
+      "comprehensive": -1155.35,
+      "oci": 0,
+      "epsContBasicOriginal": -36.58,
+      "navOriginal": -1.7,
+      "pco": -1155.35,
+      "profitForYear": -1155.35
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 5,
+      "stock_pct": 5,
+      "yield_pct": 0.68,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 5,
+      "stock_pct": 5,
+      "yield_pct": 0.72,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 5,
+      "stock_pct": 5,
+      "yield_pct": 0.7,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 41.9,
+        "government": 0,
+        "institution": 34.73,
+        "foreign": 0,
+        "public": 23.37
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 41.9,
+        "government": 0,
+        "institution": 34.38,
+        "foreign": 0,
+        "public": 23.72
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 41.9,
+        "government": 0,
+        "institution": 33.65,
+        "foreign": 0,
+        "public": 24.45
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 27.3,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 31588529,
+      "week52_low": 25.6,
+      "week52_high": 40
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 3.62
+      },
+      {
+        "year": 2019,
+        "eps": 2.92
+      },
+      {
+        "year": 2020,
+        "eps": 2.08
+      },
+      {
+        "year": 2021,
+        "eps": 2.73
+      },
+      {
+        "year": 2022,
+        "eps": 1.95
+      },
+      {
+        "year": 2023,
+        "eps": 0.57
+      },
+      {
+        "year": 2024,
+        "eps": -7.16
+      },
+      {
+        "year": 2025,
+        "eps": -36.58
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 38.33
+      },
+      {
+        "year": 2019,
+        "nav": 33.19
+      },
+      {
+        "year": 2020,
+        "nav": 32.73
+      },
+      {
+        "year": 2021,
+        "nav": 70.14
+      },
+      {
+        "year": 2022,
+        "nav": 57.9
+      },
+      {
+        "year": 2023,
+        "nav": 50.58
+      },
+      {
+        "year": 2024,
+        "nav": 37.64
+      },
+      {
+        "year": 2025,
+        "nav": -1.7
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 81.45
+      },
+      {
+        "year": 2019,
+        "profit_mn": 72.2
+      },
+      {
+        "year": 2020,
+        "profit_mn": 54.08
+      },
+      {
+        "year": 2021,
+        "profit_mn": 74.38
+      },
+      {
+        "year": 2022,
+        "profit_mn": 55.82
+      },
+      {
+        "year": 2023,
+        "profit_mn": 17.23
+      },
+      {
+        "year": 2024,
+        "profit_mn": -226.14
+      },
+      {
+        "year": 2025,
+        "profit_mn": -1155.35
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 5,
+        "stock_pct": 5,
+        "yield_pct": 0.68,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 5,
+        "stock_pct": 5,
+        "yield_pct": 0.72,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 5,
+        "stock_pct": 5,
+        "yield_pct": 0.7,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/MEGHNACEM",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

@@ -1,0 +1,373 @@
+{
+  "code": "ARAMITCEM",
+  "name": "Aramit Cement Limited",
+  "sector": "Cement",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1998,
+  "isin": "BD0633ARACM8",
+  "scrip_code": 21633,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 338800000,
+  "authorized_capital": 500,
+  "shares_outstanding": 33880000,
+  "market_cap": 332024000,
+  "free_float_pct": 47.566065525384,
+  "year_end": "June",
+  "agm_date": "30-12-2024",
+  "website": "www.aramitcement.com",
+  "financial_statements_url": "aramitcement.com/financial_discloser.php",
+  "market_snapshot": {
+    "price": 10,
+    "prev_close": 9.8,
+    "open": 10.1,
+    "high": 10.1,
+    "low": 9.9,
+    "as_of_date": "2026-12-06",
+    "week52_low": 8.6,
+    "week52_high": 15,
+    "pe": 0,
+    "eps": -14.47,
+    "nav": -18.9,
+    "dividend_yield": 0,
+    "volume": 30403,
+    "trades": 35
+  },
+  "annual_financials": [
+    {
+      "year": 2017,
+      "epsBasic": -2.97,
+      "nav": 11.16,
+      "profit": -100.67,
+      "comprehensive": -100.67,
+      "oci": 0,
+      "epsContBasicOriginal": -2.97,
+      "navOriginal": 11.16,
+      "pco": -100.67,
+      "profitForYear": -100.67
+    },
+    {
+      "year": 2018,
+      "epsBasic": -4.56,
+      "nav": 6,
+      "profit": -154.61,
+      "comprehensive": -154.61,
+      "oci": 0,
+      "epsContBasicOriginal": -4.56,
+      "navOriginal": 6,
+      "pco": -154.61,
+      "profitForYear": -154.61
+    },
+    {
+      "year": 2019,
+      "epsBasic": -5.15,
+      "nav": 0.85,
+      "profit": -174.58,
+      "comprehensive": -174.58,
+      "oci": 0,
+      "epsContBasicOriginal": -5.15,
+      "navOriginal": 0.85,
+      "pco": -174.58,
+      "profitForYear": -174.58
+    },
+    {
+      "year": 2020,
+      "epsBasic": -6.86,
+      "nav": 25.63,
+      "profit": -232.3,
+      "comprehensive": 838.01,
+      "oci": 1070.31,
+      "epsContBasicOriginal": -6.86,
+      "navOriginal": 25.63,
+      "pco": -232.3,
+      "profitForYear": -232.3
+    },
+    {
+      "year": 2021,
+      "epsBasic": 0.6,
+      "nav": 29.13,
+      "profit": 20.27,
+      "pe": 73.39,
+      "comprehensive": 20.27,
+      "oci": 0,
+      "epsContBasicOriginal": 0.6,
+      "navOriginal": 29.13,
+      "pco": 20.27,
+      "profitForYear": 20.27,
+      "peContBasicOriginal": 73.39
+    },
+    {
+      "year": 2022,
+      "epsBasic": -16.88,
+      "nav": 12.58,
+      "profit": -572.05,
+      "comprehensive": -572.05,
+      "oci": 0,
+      "epsContBasicOriginal": -16.88,
+      "navOriginal": 12.58,
+      "pco": -572.05,
+      "profitForYear": -572.05,
+      "dividendPct": "5.00",
+      "dividendYield": 1.59
+    },
+    {
+      "year": 2023,
+      "epsBasic": -17.14,
+      "nav": -4.49,
+      "profit": -580.79,
+      "comprehensive": -580.79,
+      "oci": 0,
+      "epsContBasicOriginal": -17.14,
+      "navOriginal": -4.49,
+      "pco": -580.79,
+      "profitForYear": -580.79
+    },
+    {
+      "year": 2024,
+      "epsBasic": -14.47,
+      "nav": -18.9,
+      "profit": -490.27,
+      "comprehensive": -490.27,
+      "oci": 0,
+      "epsContBasicOriginal": -14.47,
+      "navOriginal": -18.9,
+      "pco": -490.27,
+      "profitForYear": -490.27
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2020,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 1.59,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2024 (year ended)",
+      "pattern": {
+        "sponsor": 45.92,
+        "government": 0,
+        "institution": 10.6,
+        "foreign": 0,
+        "public": 43.48
+      }
+    },
+    {
+      "date": "Nov 30, 2025",
+      "pattern": {
+        "sponsor": 45.92,
+        "government": 0,
+        "institution": 10.01,
+        "foreign": 0,
+        "public": 44.07
+      }
+    },
+    {
+      "date": "Dec 31, 2025",
+      "pattern": {
+        "sponsor": 45.92,
+        "government": 0,
+        "institution": 9.99,
+        "foreign": 0,
+        "public": 44.09
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 10,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 33880000,
+      "week52_low": 8.6,
+      "week52_high": 15
+    },
+    "annual_eps": [
+      {
+        "year": 2017,
+        "eps": -2.97
+      },
+      {
+        "year": 2018,
+        "eps": -4.56
+      },
+      {
+        "year": 2019,
+        "eps": -5.15
+      },
+      {
+        "year": 2020,
+        "eps": -6.86
+      },
+      {
+        "year": 2021,
+        "eps": 0.6
+      },
+      {
+        "year": 2022,
+        "eps": -16.88
+      },
+      {
+        "year": 2023,
+        "eps": -17.14
+      },
+      {
+        "year": 2024,
+        "eps": -14.47
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2017,
+        "nav": 11.16
+      },
+      {
+        "year": 2018,
+        "nav": 6
+      },
+      {
+        "year": 2019,
+        "nav": 0.85
+      },
+      {
+        "year": 2020,
+        "nav": 25.63
+      },
+      {
+        "year": 2021,
+        "nav": 29.13
+      },
+      {
+        "year": 2022,
+        "nav": 12.58
+      },
+      {
+        "year": 2023,
+        "nav": -4.49
+      },
+      {
+        "year": 2024,
+        "nav": -18.9
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2017,
+        "profit_mn": -100.67
+      },
+      {
+        "year": 2018,
+        "profit_mn": -154.61
+      },
+      {
+        "year": 2019,
+        "profit_mn": -174.58
+      },
+      {
+        "year": 2020,
+        "profit_mn": -232.3
+      },
+      {
+        "year": 2021,
+        "profit_mn": 20.27
+      },
+      {
+        "year": 2022,
+        "profit_mn": -572.05
+      },
+      {
+        "year": 2023,
+        "profit_mn": -580.79
+      },
+      {
+        "year": 2024,
+        "profit_mn": -490.27
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2020,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 1.59,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/ARAMITCEM",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

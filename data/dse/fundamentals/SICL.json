@@ -1,0 +1,228 @@
+{
+  "code": "SICL",
+  "name": "Sikder Insurance PLC.",
+  "sector": "Insurance",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2024,
+  "isin": "BD0758SICL05",
+  "scrip_code": 25758,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 400000000,
+  "authorized_capital": 500,
+  "shares_outstanding": 40000000,
+  "market_cap": 1676000000,
+  "free_float_pct": 40,
+  "year_end": "December",
+  "agm_date": "24-12-2025",
+  "website": "www.sikderinsurance.com",
+  "financial_statements_url": "https://www.sikderinsurance.com/annual-report-2021/topic/149",
+  "market_snapshot": {
+    "price": 42.1,
+    "prev_close": 41.9,
+    "open": 42,
+    "high": 43,
+    "low": 41,
+    "as_of_date": "2026-12-06",
+    "week52_low": 17.8,
+    "week52_high": 43.3,
+    "pe": 32.890625,
+    "eps": 1.28,
+    "nav": 12.28,
+    "dividend_yield": 2.37,
+    "volume": 653512,
+    "trades": 910
+  },
+  "annual_financials": [
+    {
+      "year": 2022,
+      "epsBasic": 1.22,
+      "nav": 28.73,
+      "profit": 29.21,
+      "comprehensive": 29.21,
+      "oci": 0,
+      "epsContBasicOriginal": 1.22,
+      "epsContDiluted": 0.73,
+      "navOriginal": 28.73,
+      "navDiluted": 17.64,
+      "pco": 29.21,
+      "profitForYear": 29.21
+    },
+    {
+      "year": 2023,
+      "epsBasic": 1.34,
+      "nav": 30.49,
+      "profit": 32.1,
+      "comprehensive": 32.1,
+      "oci": 0,
+      "epsContBasicOriginal": 1.34,
+      "navOriginal": 30.49,
+      "pco": 32.1,
+      "profitForYear": 32.1,
+      "dividendPct": "3.00"
+    },
+    {
+      "year": 2024,
+      "epsBasic": 1.28,
+      "nav": 12.28,
+      "profit": 49.92,
+      "pe": 16.48,
+      "comprehensive": 49.92,
+      "oci": 0,
+      "epsContBasicOriginal": 1.28,
+      "navOriginal": 12.28,
+      "pco": 49.92,
+      "profitForYear": 49.92,
+      "peContBasicOriginal": 16.48,
+      "dividendPct": "5.00",
+      "dividendYield": 2.37
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 3,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 2.37,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2024 (year ended)",
+      "pattern": {
+        "sponsor": 60,
+        "government": 0,
+        "institution": 1.86,
+        "foreign": 0,
+        "public": 38.14
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 50.4,
+        "government": 0,
+        "institution": 5.04,
+        "foreign": 0,
+        "public": 44.56
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 50.4,
+        "government": 0,
+        "institution": 11.76,
+        "foreign": 0,
+        "public": 37.84
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 42.1,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 40000000,
+      "week52_low": 17.8,
+      "week52_high": 43.3
+    },
+    "annual_eps": [
+      {
+        "year": 2022,
+        "eps": 1.22
+      },
+      {
+        "year": 2023,
+        "eps": 1.34
+      },
+      {
+        "year": 2024,
+        "eps": 1.28
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2022,
+        "nav": 28.73
+      },
+      {
+        "year": 2023,
+        "nav": 30.49
+      },
+      {
+        "year": 2024,
+        "nav": 12.28
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2022,
+        "profit_mn": 29.21
+      },
+      {
+        "year": 2023,
+        "profit_mn": 32.1
+      },
+      {
+        "year": 2024,
+        "profit_mn": 49.92
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 3,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 2.37,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/SICL",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

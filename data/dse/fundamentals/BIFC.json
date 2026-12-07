@@ -1,0 +1,369 @@
+{
+  "code": "BIFC",
+  "name": "Bangladesh Industrial Fin. Co. Ltd.",
+  "sector": "Financial In",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2006,
+  "isin": "BD0136BIFC05",
+  "scrip_code": 11136,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1006799440,
+  "authorized_capital": 4000,
+  "shares_outstanding": 100679944,
+  "market_cap": 352379804,
+  "free_float_pct": 26.569825068635,
+  "year_end": "December",
+  "agm_date": "21-09-2026",
+  "website": "https://bifcol.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 3.5,
+    "prev_close": 3.5,
+    "open": 3.5,
+    "high": 3.5,
+    "low": 3.5,
+    "as_of_date": "2026-12-06",
+    "week52_low": 0.9,
+    "week52_high": 7.9,
+    "pe": 0,
+    "eps": -7.38,
+    "nav": -133.58,
+    "dividend_yield": 0,
+    "volume": 33184,
+    "trades": 9
+  },
+  "annual_financials": [
+    {
+      "year": 2016,
+      "epsBasic": -6.77,
+      "nav": 3.15,
+      "profit": -681.44,
+      "comprehensive": -681.44,
+      "oci": 0,
+      "epsContBasicOriginal": -6.77,
+      "navOriginal": 3.15,
+      "pco": -681.44,
+      "profitForYear": -681.44
+    },
+    {
+      "year": 2017,
+      "epsBasic": -69.55,
+      "nav": -66.4,
+      "profit": -7001.91,
+      "comprehensive": -7001.91,
+      "oci": 0,
+      "epsContBasicOriginal": -69.55,
+      "navOriginal": -66.4,
+      "pco": -7001.91,
+      "profitForYear": -7001.91
+    },
+    {
+      "year": 2020,
+      "epsBasic": -8.1,
+      "nav": -102.37,
+      "profit": -815.26,
+      "comprehensive": -815.26,
+      "oci": 0,
+      "epsContBasicOriginal": -8.1,
+      "navOriginal": -102.37,
+      "pco": -815.26,
+      "profitForYear": -815.26
+    },
+    {
+      "year": 2021,
+      "epsBasic": -9.78,
+      "nav": -106.83,
+      "profit": -985.05,
+      "comprehensive": -985.05,
+      "oci": 0,
+      "epsContBasicOriginal": -9.78,
+      "navOriginal": -106.83,
+      "pco": -985.05,
+      "profitForYear": -985.05
+    },
+    {
+      "year": 2022,
+      "epsBasic": -7.58,
+      "nav": -114.42,
+      "profit": -763.42,
+      "comprehensive": -763.42,
+      "oci": 0,
+      "epsContBasicOriginal": -7.58,
+      "navOriginal": -114.42,
+      "pco": -763.42,
+      "profitForYear": -763.42
+    },
+    {
+      "year": 2023,
+      "epsBasic": -5.66,
+      "nav": -119.45,
+      "profit": -569.4,
+      "comprehensive": -569.4,
+      "oci": 0,
+      "epsContBasicOriginal": -5.66,
+      "navOriginal": -119.45,
+      "pco": -569.4,
+      "profitForYear": -569.4
+    },
+    {
+      "year": 2024,
+      "epsBasic": -6.66,
+      "nav": -126.11,
+      "profit": -670.9,
+      "comprehensive": -670.9,
+      "oci": 0,
+      "epsContBasicOriginal": -6.66,
+      "navOriginal": -126.11,
+      "pco": -670.9,
+      "profitForYear": -670.9
+    },
+    {
+      "year": 2025,
+      "epsBasic": -7.38,
+      "nav": -133.58,
+      "profit": -743.46,
+      "comprehensive": -743.46,
+      "oci": 0,
+      "epsContBasicOriginal": -7.38,
+      "navOriginal": -133.58,
+      "pco": -743.46,
+      "profitForYear": -743.46
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 38.35,
+        "government": 0,
+        "institution": 42.97,
+        "foreign": 0,
+        "public": 18.68
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 38.35,
+        "government": 0,
+        "institution": 38.97,
+        "foreign": 0,
+        "public": 22.68
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 38.35,
+        "government": 0,
+        "institution": 39.49,
+        "foreign": 0,
+        "public": 22.16
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 3.5,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 100679944,
+      "week52_low": 0.9,
+      "week52_high": 7.9
+    },
+    "annual_eps": [
+      {
+        "year": 2016,
+        "eps": -6.77
+      },
+      {
+        "year": 2017,
+        "eps": -69.55
+      },
+      {
+        "year": 2020,
+        "eps": -8.1
+      },
+      {
+        "year": 2021,
+        "eps": -9.78
+      },
+      {
+        "year": 2022,
+        "eps": -7.58
+      },
+      {
+        "year": 2023,
+        "eps": -5.66
+      },
+      {
+        "year": 2024,
+        "eps": -6.66
+      },
+      {
+        "year": 2025,
+        "eps": -7.38
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2016,
+        "nav": 3.15
+      },
+      {
+        "year": 2017,
+        "nav": -66.4
+      },
+      {
+        "year": 2020,
+        "nav": -102.37
+      },
+      {
+        "year": 2021,
+        "nav": -106.83
+      },
+      {
+        "year": 2022,
+        "nav": -114.42
+      },
+      {
+        "year": 2023,
+        "nav": -119.45
+      },
+      {
+        "year": 2024,
+        "nav": -126.11
+      },
+      {
+        "year": 2025,
+        "nav": -133.58
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2016,
+        "profit_mn": -681.44
+      },
+      {
+        "year": 2017,
+        "profit_mn": -7001.91
+      },
+      {
+        "year": 2020,
+        "profit_mn": -815.26
+      },
+      {
+        "year": 2021,
+        "profit_mn": -985.05
+      },
+      {
+        "year": 2022,
+        "profit_mn": -763.42
+      },
+      {
+        "year": 2023,
+        "profit_mn": -569.4
+      },
+      {
+        "year": 2024,
+        "profit_mn": -670.9
+      },
+      {
+        "year": 2025,
+        "profit_mn": -743.46
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/BIFC",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

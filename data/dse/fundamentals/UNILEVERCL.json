@@ -1,0 +1,399 @@
+{
+  "code": "UNILEVERCL",
+  "name": "Unilever Consumer Care Limited",
+  "sector": "FoodAllied",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1976,
+  "isin": "BD0454GLAXO1",
+  "scrip_code": 18454,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 192743180,
+  "authorized_capital": 200,
+  "shares_outstanding": 19274318,
+  "market_cap": 32608291192.399998,
+  "free_float_pct": 7.1799842671476,
+  "year_end": "December",
+  "agm_date": "18-05-2026",
+  "website": "www.unileverconsumercarebd.com",
+  "financial_statements_url": "www.unileverconsumercarebd.com/investor-relations/quarterly-results/",
+  "market_snapshot": {
+    "price": 1698.8,
+    "prev_close": 1691.8,
+    "open": 1709.9,
+    "high": 1709.9,
+    "low": 1695.3,
+    "as_of_date": "2026-12-06",
+    "week52_low": 1662,
+    "week52_high": 2294.5,
+    "pe": 41.22300412521233,
+    "eps": 41.21,
+    "nav": 116.3,
+    "dividend_yield": 1.95,
+    "volume": 328,
+    "trades": 42
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": -52.75,
+      "nav": 104.1,
+      "profit": -635.48,
+      "comprehensive": -635.48,
+      "oci": 0,
+      "epsContBasicOriginal": -52.75,
+      "navOriginal": 104.1,
+      "pco": -635.48,
+      "profitForYear": -635.48,
+      "dividendPct": "530.00",
+      "dividendYield": 3.65
+    },
+    {
+      "year": 2019,
+      "epsBasic": 81.83,
+      "nav": 132.14,
+      "profit": 985.74,
+      "pe": 21.46,
+      "comprehensive": 985.74,
+      "oci": 0,
+      "epsContBasicOriginal": 81.83,
+      "navOriginal": 132.14,
+      "pco": 985.74,
+      "profitForYear": 985.74,
+      "peContBasicOriginal": 21.46,
+      "dividendPct": "530.00",
+      "dividendYield": 3.02
+    },
+    {
+      "year": 2020,
+      "epsBasic": 43.94,
+      "nav": 123.08,
+      "profit": 529.33,
+      "pe": 63.93,
+      "comprehensive": 529.33,
+      "oci": 0,
+      "epsContBasicOriginal": 43.94,
+      "navOriginal": 123.08,
+      "pco": 529.33,
+      "profitForYear": 529.33,
+      "peContBasicOriginal": 63.93,
+      "dividendPct": "440.00",
+      "dividendYield": 1.57
+    },
+    {
+      "year": 2021,
+      "epsBasic": 43.8,
+      "nav": 122.88,
+      "profit": 527.62,
+      "pe": 67.97,
+      "comprehensive": 527.62,
+      "oci": 0,
+      "epsContBasicOriginal": 43.8,
+      "navOriginal": 122.88,
+      "pco": 527.62,
+      "profitForYear": 527.62,
+      "peContBasicOriginal": 67.97,
+      "dividendPct": "440.00",
+      "dividendYield": 1.48
+    },
+    {
+      "year": 2022,
+      "epsBasic": 60.64,
+      "nav": 139.6,
+      "profit": 730.49,
+      "pe": 46.98,
+      "comprehensive": 730.49,
+      "oci": 0,
+      "epsContBasicOriginal": 60.64,
+      "navOriginal": 139.6,
+      "pco": 730.49,
+      "profitForYear": 730.49,
+      "peContBasicOriginal": 46.98,
+      "dividendPct": "240%, 60%B",
+      "dividendYield": 0.84
+    },
+    {
+      "year": 2023,
+      "epsBasic": 49.89,
+      "nav": 122.21,
+      "profit": 961.57,
+      "pe": 40.47,
+      "comprehensive": 961.57,
+      "oci": 0,
+      "epsContBasicOriginal": 49.89,
+      "navOriginal": 122.21,
+      "pco": 961.57,
+      "profitForYear": 961.57,
+      "peContBasicOriginal": 40.47,
+      "dividendPct": "300.00",
+      "dividendYield": 1.49
+    },
+    {
+      "year": 2024,
+      "epsBasic": 34.62,
+      "nav": 126.83,
+      "profit": 667.21,
+      "pe": 73.66,
+      "comprehensive": 667.21,
+      "oci": 0,
+      "epsContBasicOriginal": 34.62,
+      "navOriginal": 126.83,
+      "pco": 667.21,
+      "profitForYear": 667.21,
+      "peContBasicOriginal": 73.66,
+      "dividendPct": "520.00",
+      "dividendYield": 2.04
+    },
+    {
+      "year": 2025,
+      "epsBasic": 41.21,
+      "nav": 116.3,
+      "profit": 794.32,
+      "pe": 52.19,
+      "comprehensive": 794.32,
+      "oci": 0,
+      "epsContBasicOriginal": 41.21,
+      "navOriginal": 116.3,
+      "pco": 794.32,
+      "profitForYear": 794.32,
+      "peContBasicOriginal": 52.19,
+      "dividendPct": "420.00",
+      "dividendYield": 1.95
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 440,
+      "stock_pct": 0,
+      "yield_pct": 1.48,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 240,
+      "stock_pct": 60,
+      "yield_pct": 0.84,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 300,
+      "stock_pct": 0,
+      "yield_pct": 1.49,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 520,
+      "stock_pct": 0,
+      "yield_pct": 2.04,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 420,
+      "stock_pct": 0,
+      "yield_pct": 1.95,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 92.8,
+        "government": 0,
+        "institution": 3.58,
+        "foreign": 0.11,
+        "public": 3.51
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 92.82,
+        "government": 0,
+        "institution": 3.44,
+        "foreign": 0.11,
+        "public": 3.63
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 92.82,
+        "government": 0,
+        "institution": 3.43,
+        "foreign": 0.11,
+        "public": 3.64
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 1698.8,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 19274318,
+      "week52_low": 1662,
+      "week52_high": 2294.5
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": -52.75
+      },
+      {
+        "year": 2019,
+        "eps": 81.83
+      },
+      {
+        "year": 2020,
+        "eps": 43.94
+      },
+      {
+        "year": 2021,
+        "eps": 43.8
+      },
+      {
+        "year": 2022,
+        "eps": 60.64
+      },
+      {
+        "year": 2023,
+        "eps": 49.89
+      },
+      {
+        "year": 2024,
+        "eps": 34.62
+      },
+      {
+        "year": 2025,
+        "eps": 41.21
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 104.1
+      },
+      {
+        "year": 2019,
+        "nav": 132.14
+      },
+      {
+        "year": 2020,
+        "nav": 123.08
+      },
+      {
+        "year": 2021,
+        "nav": 122.88
+      },
+      {
+        "year": 2022,
+        "nav": 139.6
+      },
+      {
+        "year": 2023,
+        "nav": 122.21
+      },
+      {
+        "year": 2024,
+        "nav": 126.83
+      },
+      {
+        "year": 2025,
+        "nav": 116.3
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": -635.48
+      },
+      {
+        "year": 2019,
+        "profit_mn": 985.74
+      },
+      {
+        "year": 2020,
+        "profit_mn": 529.33
+      },
+      {
+        "year": 2021,
+        "profit_mn": 527.62
+      },
+      {
+        "year": 2022,
+        "profit_mn": 730.49
+      },
+      {
+        "year": 2023,
+        "profit_mn": 961.57
+      },
+      {
+        "year": 2024,
+        "profit_mn": 667.21
+      },
+      {
+        "year": 2025,
+        "profit_mn": 794.32
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 440,
+        "stock_pct": 0,
+        "yield_pct": 1.48,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 240,
+        "stock_pct": 60,
+        "yield_pct": 0.84,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 300,
+        "stock_pct": 0,
+        "yield_pct": 1.49,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 520,
+        "stock_pct": 0,
+        "yield_pct": 2.04,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 420,
+        "stock_pct": 0,
+        "yield_pct": 1.95,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/UNILEVERCL",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

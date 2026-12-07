@@ -1,0 +1,374 @@
+{
+  "code": "PREMIERLEA",
+  "name": "Premier Leasing & Finance Limited",
+  "sector": "Financial In",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2005,
+  "isin": "BD0132PRLSG4",
+  "scrip_code": 11132,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1329702100,
+  "authorized_capital": 3000,
+  "shares_outstanding": 132970210,
+  "market_cap": 212752336,
+  "free_float_pct": 79.27762992929,
+  "year_end": "December",
+  "agm_date": "24-09-2026",
+  "website": "www.premierleasing.com.bd",
+  "financial_statements_url": "https://premierleasing.com.bd/investor-relations/financial-annual-reports/quarterly-financial-statement/",
+  "market_snapshot": {
+    "price": 1.7,
+    "prev_close": 1.6,
+    "open": 1.7,
+    "high": 1.7,
+    "low": 1.6,
+    "as_of_date": "2026-12-06",
+    "week52_low": 0.3,
+    "week52_high": 4.4,
+    "pe": 0,
+    "eps": -21.98,
+    "nav": -96.38,
+    "dividend_yield": 0,
+    "volume": 80259,
+    "trades": 35
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 0.58,
+      "nav": 16.28,
+      "profit": 73.78,
+      "pe": 15.28,
+      "comprehensive": 73.78,
+      "oci": 0,
+      "epsContBasicOriginal": 0.58,
+      "navOriginal": 16.28,
+      "pco": 73.78,
+      "profitForYear": 73.78,
+      "peContBasicOriginal": 15.28,
+      "dividendPct": "5%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": 0.17,
+      "nav": 18.96,
+      "profit": 22.42,
+      "pe": 40.33,
+      "comprehensive": 22.42,
+      "oci": 0,
+      "epsContBasicOriginal": 0.17,
+      "navOriginal": 18.96,
+      "pco": 22.42,
+      "profitForYear": 22.42,
+      "peContBasicOriginal": 40.33
+    },
+    {
+      "year": 2020,
+      "epsBasic": -2.93,
+      "nav": 16.03,
+      "profit": -389,
+      "comprehensive": -389,
+      "oci": 0,
+      "epsContBasicOriginal": -2.93,
+      "navOriginal": 16.03,
+      "pco": -389,
+      "profitForYear": -389
+    },
+    {
+      "year": 2021,
+      "epsBasic": -18.18,
+      "nav": -2.12,
+      "profit": -2416.99,
+      "comprehensive": -2416.99,
+      "oci": 0,
+      "epsContBasicOriginal": -18.18,
+      "navOriginal": -2.12,
+      "pco": -2416.99,
+      "profitForYear": -2416.99
+    },
+    {
+      "year": 2022,
+      "epsBasic": -15.97,
+      "nav": -18.23,
+      "profit": -2123.03,
+      "comprehensive": -2123.03,
+      "oci": 0,
+      "epsContBasicOriginal": -15.97,
+      "navOriginal": -18.23,
+      "pco": -2123.03,
+      "profitForYear": -2123.03
+    },
+    {
+      "year": 2023,
+      "epsBasic": -28.55,
+      "nav": -46.79,
+      "profit": -3795.81,
+      "comprehensive": -3795.81,
+      "oci": 0,
+      "epsContBasicOriginal": -28.55,
+      "navOriginal": -46.79,
+      "pco": -3795.81,
+      "profitForYear": -3795.81
+    },
+    {
+      "year": 2024,
+      "epsBasic": -27.5,
+      "nav": -74.36,
+      "profit": -3656.29,
+      "comprehensive": -3656.29,
+      "oci": 0,
+      "epsContBasicOriginal": -27.5,
+      "navOriginal": -74.36,
+      "pco": -3656.29,
+      "profitForYear": -3656.29
+    },
+    {
+      "year": 2025,
+      "epsBasic": -21.98,
+      "nav": -96.38,
+      "profit": -2923.18,
+      "comprehensive": -2923.18,
+      "oci": 0,
+      "epsContBasicOriginal": -21.98,
+      "navOriginal": -96.38,
+      "pco": -2923.18,
+      "profitForYear": -2923.18
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 20.72,
+        "government": 0,
+        "institution": 21.18,
+        "foreign": 0,
+        "public": 58.1
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 20.72,
+        "government": 0,
+        "institution": 9.67,
+        "foreign": 0,
+        "public": 69.61
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 20.72,
+        "government": 0,
+        "institution": 9.67,
+        "foreign": 0,
+        "public": 69.61
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 1.7,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 132970210,
+      "week52_low": 0.3,
+      "week52_high": 4.4
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 0.58
+      },
+      {
+        "year": 2019,
+        "eps": 0.17
+      },
+      {
+        "year": 2020,
+        "eps": -2.93
+      },
+      {
+        "year": 2021,
+        "eps": -18.18
+      },
+      {
+        "year": 2022,
+        "eps": -15.97
+      },
+      {
+        "year": 2023,
+        "eps": -28.55
+      },
+      {
+        "year": 2024,
+        "eps": -27.5
+      },
+      {
+        "year": 2025,
+        "eps": -21.98
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 16.28
+      },
+      {
+        "year": 2019,
+        "nav": 18.96
+      },
+      {
+        "year": 2020,
+        "nav": 16.03
+      },
+      {
+        "year": 2021,
+        "nav": -2.12
+      },
+      {
+        "year": 2022,
+        "nav": -18.23
+      },
+      {
+        "year": 2023,
+        "nav": -46.79
+      },
+      {
+        "year": 2024,
+        "nav": -74.36
+      },
+      {
+        "year": 2025,
+        "nav": -96.38
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 73.78
+      },
+      {
+        "year": 2019,
+        "profit_mn": 22.42
+      },
+      {
+        "year": 2020,
+        "profit_mn": -389
+      },
+      {
+        "year": 2021,
+        "profit_mn": -2416.99
+      },
+      {
+        "year": 2022,
+        "profit_mn": -2123.03
+      },
+      {
+        "year": 2023,
+        "profit_mn": -3795.81
+      },
+      {
+        "year": 2024,
+        "profit_mn": -3656.29
+      },
+      {
+        "year": 2025,
+        "profit_mn": -2923.18
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/PREMIERLEA",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

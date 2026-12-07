@@ -1,0 +1,403 @@
+{
+  "code": "KEYACOSMET",
+  "name": "Keya Cosmetics Ltd.",
+  "sector": "PharmaChem",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2001,
+  "isin": "BD0477KECOS5",
+  "scrip_code": 18477,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 11023173240,
+  "authorized_capital": 15000,
+  "shares_outstanding": 1102317324,
+  "market_cap": 4850196225.6,
+  "free_float_pct": 53.954779086825,
+  "year_end": "June",
+  "agm_date": "19-01-2021",
+  "website": "www.keyacosmetics.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 4.4,
+    "prev_close": 4.4,
+    "open": 4.4,
+    "high": 4.5,
+    "low": 4.3,
+    "as_of_date": "2026-12-06",
+    "week52_low": 4,
+    "week52_high": 6.1,
+    "pe": 20.952380952380956,
+    "eps": 0.21,
+    "nav": 0.23,
+    "dividend_yield": 3.57,
+    "volume": 476096,
+    "trades": 130
+  },
+  "annual_financials": [
+    {
+      "year": 2013,
+      "epsBasic": 1.55,
+      "nav": 21.54,
+      "profit": 252.1,
+      "pe": 19.79,
+      "epsContBasicOriginal": 1.55,
+      "epsContBasicRestated": 1.41,
+      "navOriginal": 21.54,
+      "navRestated": 19.58,
+      "pco": 252.1,
+      "profitForYear": 252.1,
+      "peContBasicOriginal": 19.79,
+      "peContBasicRestated": 19.79,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2014,
+      "epsBasic": 1.51,
+      "nav": 21.09,
+      "profit": 270.1,
+      "pe": 15.7,
+      "comprehensive": 270.1,
+      "oci": 0,
+      "epsContBasicOriginal": 1.51,
+      "epsContBasicRestated": 0.46,
+      "navOriginal": 21.09,
+      "navRestated": 13.37,
+      "pco": 270.1,
+      "profitForYear": 270.1,
+      "peContBasicOriginal": 15.7,
+      "peContBasicRestated": 51.52,
+      "dividendPct": "20%B"
+    },
+    {
+      "year": 2015,
+      "epsBasic": 0.29,
+      "nav": 16.67,
+      "profit": 169.7,
+      "pe": 67.93,
+      "comprehensive": 169.7,
+      "oci": 0,
+      "epsContBasicOriginal": 0.29,
+      "epsContBasicRestated": 0.24,
+      "navOriginal": 16.67,
+      "navRestated": 13.89,
+      "pco": 169.7,
+      "profitForYear": 169.7,
+      "peContBasicOriginal": 67.93,
+      "peContBasicRestated": 82.08,
+      "dividendPct": "20%B"
+    },
+    {
+      "year": 2016,
+      "epsBasic": 1.87,
+      "nav": 15.77,
+      "profit": 1325.68,
+      "pe": 6.36,
+      "comprehensive": 1325.68,
+      "oci": 0,
+      "epsContBasicOriginal": 1.87,
+      "epsContBasicRestated": 1.59,
+      "navOriginal": 15.77,
+      "navRestated": 13.36,
+      "pco": 1325.68,
+      "profitForYear": 1325.68,
+      "peContBasicOriginal": 6.36,
+      "peContBasicRestated": 82.08,
+      "dividendPct": "18%B"
+    },
+    {
+      "year": 2017,
+      "epsBasic": 2.01,
+      "nav": 15.37,
+      "profit": 1675.04,
+      "pe": 7.33,
+      "comprehensive": 1675.04,
+      "oci": 0,
+      "epsContBasicOriginal": 2.01,
+      "epsContBasicRestated": 1.67,
+      "navOriginal": 15.37,
+      "navRestated": 12.81,
+      "pco": 1675.04,
+      "profitForYear": 1675.04,
+      "peContBasicOriginal": 7.33,
+      "dividendPct": "20%B"
+    },
+    {
+      "year": 2018,
+      "epsBasic": 1.21,
+      "nav": 14.02,
+      "profit": 1211.88,
+      "pe": 7.28,
+      "comprehensive": 1211.88,
+      "oci": 0,
+      "epsContBasicOriginal": 1.21,
+      "navOriginal": 14.02,
+      "pco": 1211.88,
+      "profitForYear": 1211.88,
+      "peContBasicOriginal": 7.28,
+      "dividendPct": "10% B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": -12.94,
+      "nav": 0.02,
+      "profit": -12968.36,
+      "comprehensive": -12968.36,
+      "oci": 0,
+      "epsContBasicOriginal": -12.94,
+      "navOriginal": 0.02,
+      "pco": -12968.36,
+      "profitForYear": -12968.36
+    },
+    {
+      "year": 2020,
+      "epsBasic": 0.21,
+      "nav": 0.23,
+      "profit": 236.38,
+      "pe": 13.06,
+      "comprehensive": 236.38,
+      "oci": 0,
+      "epsContBasicOriginal": 0.21,
+      "navOriginal": 0.23,
+      "pco": 236.38,
+      "profitForYear": 236.38,
+      "peContBasicOriginal": 13.06,
+      "dividendPct": "1.00",
+      "dividendYield": 3.57
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2016,
+      "cash_pct": 0,
+      "stock_pct": 18,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2017,
+      "cash_pct": 0,
+      "stock_pct": 20,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2018,
+      "cash_pct": 0,
+      "stock_pct": 10,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2019,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2020,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 3.57,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2020 (year ended)",
+      "pattern": {
+        "sponsor": 46.27,
+        "government": 0,
+        "institution": 9.25,
+        "foreign": 0,
+        "public": 44.48
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 46.05,
+        "government": 0,
+        "institution": 8.27,
+        "foreign": 0,
+        "public": 45.68
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 46.05,
+        "government": 0,
+        "institution": 8.26,
+        "foreign": 0,
+        "public": 45.69
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 4.4,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 1102317324,
+      "week52_low": 4,
+      "week52_high": 6.1
+    },
+    "annual_eps": [
+      {
+        "year": 2013,
+        "eps": 1.55
+      },
+      {
+        "year": 2014,
+        "eps": 1.51
+      },
+      {
+        "year": 2015,
+        "eps": 0.29
+      },
+      {
+        "year": 2016,
+        "eps": 1.87
+      },
+      {
+        "year": 2017,
+        "eps": 2.01
+      },
+      {
+        "year": 2018,
+        "eps": 1.21
+      },
+      {
+        "year": 2019,
+        "eps": -12.94
+      },
+      {
+        "year": 2020,
+        "eps": 0.21
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2013,
+        "nav": 21.54
+      },
+      {
+        "year": 2014,
+        "nav": 21.09
+      },
+      {
+        "year": 2015,
+        "nav": 16.67
+      },
+      {
+        "year": 2016,
+        "nav": 15.77
+      },
+      {
+        "year": 2017,
+        "nav": 15.37
+      },
+      {
+        "year": 2018,
+        "nav": 14.02
+      },
+      {
+        "year": 2019,
+        "nav": 0.02
+      },
+      {
+        "year": 2020,
+        "nav": 0.23
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2013,
+        "profit_mn": 252.1
+      },
+      {
+        "year": 2014,
+        "profit_mn": 270.1
+      },
+      {
+        "year": 2015,
+        "profit_mn": 169.7
+      },
+      {
+        "year": 2016,
+        "profit_mn": 1325.68
+      },
+      {
+        "year": 2017,
+        "profit_mn": 1675.04
+      },
+      {
+        "year": 2018,
+        "profit_mn": 1211.88
+      },
+      {
+        "year": 2019,
+        "profit_mn": -12968.36
+      },
+      {
+        "year": 2020,
+        "profit_mn": 236.38
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2016,
+        "cash_pct": 0,
+        "stock_pct": 18,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2017,
+        "cash_pct": 0,
+        "stock_pct": 20,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2018,
+        "cash_pct": 0,
+        "stock_pct": 10,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2019,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2020,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 3.57,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/KEYACOSMET",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "code": "RANFOUNDRY",
+  "name": "Rangpur Foundry Ltd.",
+  "sector": "Engineering",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1999,
+  "isin": "BD0224RPFDL3",
+  "scrip_code": 13224,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 100000000,
+  "authorized_capital": 200,
+  "shares_outstanding": 10000000,
+  "market_cap": 1429000000,
+  "free_float_pct": 50.1125,
+  "year_end": "June",
+  "agm_date": "24-12-2025",
+  "website": "www.rangpurfoundry.com",
+  "financial_statements_url": "https://www.rangpurfoundry.com/investor.php",
+  "market_snapshot": {
+    "price": 143,
+    "prev_close": 142.9,
+    "open": 142.8,
+    "high": 145,
+    "low": 141,
+    "as_of_date": "2026-12-06",
+    "week52_low": 135,
+    "week52_high": 180.5,
+    "pe": 37.046632124352335,
+    "eps": 3.86,
+    "nav": 35.09,
+    "dividend_yield": 1.69,
+    "volume": 11676,
+    "trades": 123
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 3.9,
+      "nav": 25.32,
+      "profit": 38.95,
+      "pe": 36.89,
+      "comprehensive": 38.95,
+      "oci": 0,
+      "epsContBasicOriginal": 3.9,
+      "navOriginal": 25.32,
+      "pco": 38.95,
+      "profitForYear": 38.95,
+      "peContBasicOriginal": 36.89,
+      "dividendPct": "23.00",
+      "dividendYield": 1.6
+    },
+    {
+      "year": 2019,
+      "epsBasic": 3.91,
+      "nav": 26.92,
+      "profit": 39.06,
+      "pe": 37.25,
+      "comprehensive": 39.06,
+      "oci": 0,
+      "epsContBasicOriginal": 3.91,
+      "navOriginal": 26.92,
+      "pco": 39.06,
+      "profitForYear": 39.06,
+      "peContBasicOriginal": 37.25,
+      "dividendPct": "23.00",
+      "dividendYield": 1.58
+    },
+    {
+      "year": 2020,
+      "epsBasic": 3.11,
+      "nav": 27.73,
+      "profit": 31.05,
+      "pe": 38.42,
+      "comprehensive": 31.05,
+      "oci": 0,
+      "epsContBasicOriginal": 3.11,
+      "navOriginal": 27.73,
+      "pco": 31.05,
+      "profitForYear": 31.05,
+      "peContBasicOriginal": 38.42,
+      "dividendPct": "23.00",
+      "dividendYield": 1.93
+    },
+    {
+      "year": 2021,
+      "epsBasic": 3.68,
+      "nav": 29.11,
+      "profit": 36.81,
+      "pe": 34.51,
+      "comprehensive": 36.81,
+      "oci": 0,
+      "epsContBasicOriginal": 3.68,
+      "navOriginal": 29.11,
+      "pco": 36.81,
+      "profitForYear": 36.81,
+      "peContBasicOriginal": 34.51,
+      "dividendPct": "23.00",
+      "dividendYield": 1.81
+    },
+    {
+      "year": 2022,
+      "epsBasic": 3.81,
+      "nav": 30.61,
+      "profit": 38.05,
+      "pe": 45.67,
+      "comprehensive": 38.05,
+      "oci": 0,
+      "epsContBasicOriginal": 3.81,
+      "navOriginal": 30.61,
+      "pco": 38.05,
+      "profitForYear": 38.05,
+      "peContBasicOriginal": 45.67,
+      "dividendPct": "23.00",
+      "dividendYield": 1.32
+    },
+    {
+      "year": 2023,
+      "epsBasic": 3.74,
+      "nav": 32.06,
+      "profit": 37.42,
+      "pe": 45.56,
+      "comprehensive": 37.42,
+      "oci": 0,
+      "epsContBasicOriginal": 3.74,
+      "navOriginal": 32.06,
+      "pco": 37.42,
+      "profitForYear": 37.42,
+      "peContBasicOriginal": 45.56,
+      "dividendPct": "23.00",
+      "dividendYield": 1.35
+    },
+    {
+      "year": 2024,
+      "epsBasic": 3.78,
+      "nav": 33.54,
+      "profit": 37.83,
+      "pe": 38.7,
+      "comprehensive": 37.83,
+      "oci": 0,
+      "epsContBasicOriginal": 3.78,
+      "navOriginal": 33.54,
+      "pco": 37.83,
+      "profitForYear": 37.83,
+      "peContBasicOriginal": 38.7,
+      "dividendPct": "23.00",
+      "dividendYield": 1.57
+    },
+    {
+      "year": 2025,
+      "epsBasic": 3.86,
+      "nav": 35.09,
+      "profit": 38.55,
+      "pe": 35.36,
+      "comprehensive": 38.55,
+      "oci": 0,
+      "epsContBasicOriginal": 3.86,
+      "navOriginal": 35.09,
+      "pco": 38.55,
+      "profitForYear": 38.55,
+      "peContBasicOriginal": 35.36,
+      "dividendPct": "23.00",
+      "dividendYield": 1.69
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 23,
+      "stock_pct": 0,
+      "yield_pct": 1.81,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 23,
+      "stock_pct": 0,
+      "yield_pct": 1.32,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 23,
+      "stock_pct": 0,
+      "yield_pct": 1.35,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 23,
+      "stock_pct": 0,
+      "yield_pct": 1.57,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 23,
+      "stock_pct": 0,
+      "yield_pct": 1.69,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 49.89,
+        "government": 0,
+        "institution": 31.59,
+        "foreign": 0,
+        "public": 18.52
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 49.89,
+        "government": 0,
+        "institution": 29.97,
+        "foreign": 0,
+        "public": 20.14
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 49.89,
+        "government": 0,
+        "institution": 29.99,
+        "foreign": 0,
+        "public": 20.12
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 143,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 10000000,
+      "week52_low": 135,
+      "week52_high": 180.5
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 3.9
+      },
+      {
+        "year": 2019,
+        "eps": 3.91
+      },
+      {
+        "year": 2020,
+        "eps": 3.11
+      },
+      {
+        "year": 2021,
+        "eps": 3.68
+      },
+      {
+        "year": 2022,
+        "eps": 3.81
+      },
+      {
+        "year": 2023,
+        "eps": 3.74
+      },
+      {
+        "year": 2024,
+        "eps": 3.78
+      },
+      {
+        "year": 2025,
+        "eps": 3.86
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 25.32
+      },
+      {
+        "year": 2019,
+        "nav": 26.92
+      },
+      {
+        "year": 2020,
+        "nav": 27.73
+      },
+      {
+        "year": 2021,
+        "nav": 29.11
+      },
+      {
+        "year": 2022,
+        "nav": 30.61
+      },
+      {
+        "year": 2023,
+        "nav": 32.06
+      },
+      {
+        "year": 2024,
+        "nav": 33.54
+      },
+      {
+        "year": 2025,
+        "nav": 35.09
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 38.95
+      },
+      {
+        "year": 2019,
+        "profit_mn": 39.06
+      },
+      {
+        "year": 2020,
+        "profit_mn": 31.05
+      },
+      {
+        "year": 2021,
+        "profit_mn": 36.81
+      },
+      {
+        "year": 2022,
+        "profit_mn": 38.05
+      },
+      {
+        "year": 2023,
+        "profit_mn": 37.42
+      },
+      {
+        "year": 2024,
+        "profit_mn": 37.83
+      },
+      {
+        "year": 2025,
+        "profit_mn": 38.55
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 23,
+        "stock_pct": 0,
+        "yield_pct": 1.81,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 23,
+        "stock_pct": 0,
+        "yield_pct": 1.32,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 23,
+        "stock_pct": 0,
+        "yield_pct": 1.35,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 23,
+        "stock_pct": 0,
+        "yield_pct": 1.57,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 23,
+        "stock_pct": 0,
+        "yield_pct": 1.69,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/RANFOUNDRY",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}
