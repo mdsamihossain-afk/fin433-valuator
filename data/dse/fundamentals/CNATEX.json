@@ -1,0 +1,386 @@
+{
+  "code": "CNATEX",
+  "name": "C & A Textiles Limited",
+  "sector": "Textile",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2015,
+  "isin": "BD0465CATEX0",
+  "scrip_code": 17465,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 2393160000,
+  "authorized_capital": 3000,
+  "shares_outstanding": 239316000,
+  "market_cap": 574358400,
+  "free_float_pct": 92.89642146785,
+  "year_end": "June",
+  "agm_date": "28-12-2023",
+  "website": "",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 2.5,
+    "prev_close": 2.4,
+    "open": 2.5,
+    "high": 2.5,
+    "low": 2.4,
+    "as_of_date": "2026-12-06",
+    "week52_low": 2,
+    "week52_high": 4.9,
+    "pe": 13.157894736842104,
+    "eps": 0.19,
+    "nav": -3.81,
+    "dividend_yield": 0.44,
+    "volume": 353412,
+    "trades": 79
+  },
+  "annual_financials": [
+    {
+      "year": 2015,
+      "epsBasic": 2.61,
+      "nav": 17.56,
+      "profit": 454.79,
+      "pe": 6.7,
+      "comprehensive": 454.79,
+      "oci": 0,
+      "epsContBasicOriginal": 2.61,
+      "epsContBasicRestated": 2.09,
+      "navOriginal": 17.56,
+      "navRestated": 15.68,
+      "pco": 454.79,
+      "profitForYear": 454.79,
+      "peContBasicOriginal": 6.7,
+      "peContBasicRestated": 8.37,
+      "dividendPct": "12%B"
+    },
+    {
+      "year": 2016,
+      "epsBasic": 1.14,
+      "nav": 16.74,
+      "profit": 247,
+      "pe": 7.63,
+      "comprehensive": 247,
+      "oci": 0,
+      "epsContBasicOriginal": 1.14,
+      "navOriginal": 16.74,
+      "pco": 247,
+      "profitForYear": 247,
+      "peContBasicOriginal": 7.63,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2018,
+      "epsBasic": -1.59,
+      "nav": 3.57,
+      "profit": -380.91,
+      "comprehensive": -380.91,
+      "oci": 0,
+      "epsContBasicOriginal": -1.59,
+      "navOriginal": 3.57,
+      "pco": -380.91,
+      "profitForYear": -380.91
+    },
+    {
+      "year": 2019,
+      "epsBasic": -1.28,
+      "nav": 2.28,
+      "profit": -307.32,
+      "comprehensive": -307.32,
+      "oci": 0,
+      "epsContBasicOriginal": -1.28,
+      "navOriginal": 2.28,
+      "pco": -307.32,
+      "profitForYear": -307.32
+    },
+    {
+      "year": 2020,
+      "epsBasic": -1.28,
+      "nav": 1.01,
+      "profit": -305.58,
+      "comprehensive": -305.58,
+      "oci": 0,
+      "epsContBasicOriginal": -1.28,
+      "navOriginal": 1.01,
+      "pco": -305.58,
+      "profitForYear": -305.58
+    },
+    {
+      "year": 2021,
+      "epsBasic": -5.07,
+      "nav": -4.06,
+      "profit": -1212.47,
+      "comprehensive": -1212.47,
+      "oci": 0,
+      "epsContBasicOriginal": -5.07,
+      "navOriginal": -4.06,
+      "pco": -1212.47,
+      "profitForYear": -1212.47
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.1,
+      "nav": -3.61,
+      "profit": 23.74,
+      "pe": 101.82,
+      "comprehensive": 23.74,
+      "oci": 0,
+      "epsContBasicOriginal": 0.1,
+      "navOriginal": -3.61,
+      "pco": 23.74,
+      "profitForYear": 23.74,
+      "peContBasicOriginal": 101.82,
+      "dividendPct": "0.40",
+      "dividendYield": 0.4
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.19,
+      "nav": -3.81,
+      "profit": 45.07,
+      "pe": 60.53,
+      "comprehensive": 45.07,
+      "oci": 0,
+      "epsContBasicOriginal": 0.19,
+      "navOriginal": -3.81,
+      "pco": 45.07,
+      "profitForYear": 45.07,
+      "peContBasicOriginal": 60.53,
+      "dividendPct": "0.50",
+      "dividendYield": 0.44
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2019,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2020,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0.4,
+      "stock_pct": 0,
+      "yield_pct": 0.4,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0.5,
+      "stock_pct": 0,
+      "yield_pct": 0.44,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Feb 28, 2025",
+      "pattern": {
+        "sponsor": 7.1,
+        "government": 0,
+        "institution": 10.19,
+        "foreign": 0,
+        "public": 82.71
+      }
+    },
+    {
+      "date": "Mar 31, 2025",
+      "pattern": {
+        "sponsor": 7.1,
+        "government": 0,
+        "institution": 10.15,
+        "foreign": 0,
+        "public": 82.75
+      }
+    },
+    {
+      "date": "Apr 30, 2025",
+      "pattern": {
+        "sponsor": 7.1,
+        "government": 0,
+        "institution": 10.04,
+        "foreign": 0,
+        "public": 82.86
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 2.5,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 239316000,
+      "week52_low": 2,
+      "week52_high": 4.9
+    },
+    "annual_eps": [
+      {
+        "year": 2015,
+        "eps": 2.61
+      },
+      {
+        "year": 2016,
+        "eps": 1.14
+      },
+      {
+        "year": 2018,
+        "eps": -1.59
+      },
+      {
+        "year": 2019,
+        "eps": -1.28
+      },
+      {
+        "year": 2020,
+        "eps": -1.28
+      },
+      {
+        "year": 2021,
+        "eps": -5.07
+      },
+      {
+        "year": 2022,
+        "eps": 0.1
+      },
+      {
+        "year": 2023,
+        "eps": 0.19
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2015,
+        "nav": 17.56
+      },
+      {
+        "year": 2016,
+        "nav": 16.74
+      },
+      {
+        "year": 2018,
+        "nav": 3.57
+      },
+      {
+        "year": 2019,
+        "nav": 2.28
+      },
+      {
+        "year": 2020,
+        "nav": 1.01
+      },
+      {
+        "year": 2021,
+        "nav": -4.06
+      },
+      {
+        "year": 2022,
+        "nav": -3.61
+      },
+      {
+        "year": 2023,
+        "nav": -3.81
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2015,
+        "profit_mn": 454.79
+      },
+      {
+        "year": 2016,
+        "profit_mn": 247
+      },
+      {
+        "year": 2018,
+        "profit_mn": -380.91
+      },
+      {
+        "year": 2019,
+        "profit_mn": -307.32
+      },
+      {
+        "year": 2020,
+        "profit_mn": -305.58
+      },
+      {
+        "year": 2021,
+        "profit_mn": -1212.47
+      },
+      {
+        "year": 2022,
+        "profit_mn": 23.74
+      },
+      {
+        "year": 2023,
+        "profit_mn": 45.07
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2019,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2020,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0.4,
+        "stock_pct": 0,
+        "yield_pct": 0.4,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0.5,
+        "stock_pct": 0,
+        "yield_pct": 0.44,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/CNATEX",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

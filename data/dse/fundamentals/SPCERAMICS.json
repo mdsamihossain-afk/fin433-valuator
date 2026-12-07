@@ -1,0 +1,391 @@
+{
+  "code": "SPCERAMICS",
+  "name": "Shinepukur Ceramics PLC.",
+  "sector": "Ceramic",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2008,
+  "isin": "BD0633SPKCR2",
+  "scrip_code": 24633,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1469660550,
+  "authorized_capital": 5000,
+  "shares_outstanding": 146966055,
+  "market_cap": 4570644310.5,
+  "free_float_pct": 50.000009866224,
+  "year_end": "June",
+  "agm_date": "30-12-2024",
+  "website": "www.shinepukur.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 30.7,
+    "prev_close": 31.1,
+    "open": 31.8,
+    "high": 32.4,
+    "low": 30.1,
+    "as_of_date": "2026-12-06",
+    "week52_low": 12.9,
+    "week52_high": 37,
+    "pe": 191.875,
+    "eps": 0.16,
+    "nav": 31.22,
+    "dividend_yield": 0.6,
+    "volume": 2962435,
+    "trades": 1911
+  },
+  "annual_financials": [
+    {
+      "year": 2017,
+      "epsBasic": 0.06,
+      "nav": 28.37,
+      "profit": 8.29,
+      "comprehensive": 40.19,
+      "oci": 31.9,
+      "epsContBasicOriginal": 0.06,
+      "navOriginal": 28.37,
+      "pco": 8.29,
+      "profitForYear": 8.29
+    },
+    {
+      "year": 2018,
+      "epsBasic": 0.42,
+      "nav": 28.68,
+      "profit": 61.55,
+      "pe": 39.88,
+      "comprehensive": 61.55,
+      "oci": 0,
+      "epsContBasicOriginal": 0.42,
+      "navOriginal": 28.68,
+      "pco": 61.55,
+      "profitForYear": 61.55,
+      "peContBasicOriginal": 39.88
+    },
+    {
+      "year": 2019,
+      "epsBasic": 0.43,
+      "nav": 29.04,
+      "profit": 62.71,
+      "comprehensive": 62.71,
+      "oci": 0,
+      "epsContBasicOriginal": 0.43,
+      "navOriginal": 29.04,
+      "pco": 62.71,
+      "profitForYear": 62.71
+    },
+    {
+      "year": 2020,
+      "epsBasic": 0.21,
+      "nav": 29.09,
+      "profit": 31.59,
+      "pe": 37.22,
+      "comprehensive": 31.59,
+      "oci": 0,
+      "epsContBasicOriginal": 0.21,
+      "navOriginal": 29.09,
+      "pco": 31.59,
+      "profitForYear": 31.59,
+      "peContBasicOriginal": 37.22,
+      "dividendPct": "2.00",
+      "dividendYield": 2.5
+    },
+    {
+      "year": 2021,
+      "epsBasic": 0.32,
+      "nav": 30.63,
+      "profit": 46.38,
+      "pe": 81.76,
+      "comprehensive": 46.38,
+      "oci": 0,
+      "epsContBasicOriginal": 0.32,
+      "navOriginal": 30.63,
+      "pco": 46.38,
+      "profitForYear": 46.38,
+      "peContBasicOriginal": 81.76,
+      "dividendPct": "2.50",
+      "dividendYield": 0.97
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.39,
+      "nav": 31.53,
+      "profit": 57.98,
+      "pe": 131.3,
+      "comprehensive": 57.98,
+      "oci": 0,
+      "epsContBasicOriginal": 0.39,
+      "navOriginal": 31.53,
+      "pco": 57.98,
+      "profitForYear": 57.98,
+      "peContBasicOriginal": 131.3,
+      "dividendPct": "3.00",
+      "dividendYield": 0.58
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.41,
+      "nav": 31.37,
+      "profit": 59.69,
+      "pe": 105.87,
+      "comprehensive": 59.69,
+      "oci": 0,
+      "epsContBasicOriginal": 0.41,
+      "navOriginal": 31.37,
+      "pco": 59.69,
+      "profitForYear": 59.69,
+      "peContBasicOriginal": 105.87,
+      "dividendPct": "3.00",
+      "dividendYield": 0.7
+    },
+    {
+      "year": 2024,
+      "epsBasic": 0.16,
+      "nav": 31.22,
+      "profit": 22.89,
+      "pe": 212.5,
+      "comprehensive": 22.89,
+      "oci": 0,
+      "epsContBasicOriginal": 0.16,
+      "navOriginal": 31.22,
+      "pco": 22.89,
+      "profitForYear": 22.89,
+      "peContBasicOriginal": 212.5,
+      "dividendPct": "2.00",
+      "dividendYield": 0.6
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2020,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 2.5,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 2.5,
+      "stock_pct": 0,
+      "yield_pct": 0.97,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 3,
+      "stock_pct": 0,
+      "yield_pct": 0.58,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 3,
+      "stock_pct": 0,
+      "yield_pct": 0.7,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 0.6,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2024 (year ended)",
+      "pattern": {
+        "sponsor": 50,
+        "government": 0,
+        "institution": 8.35,
+        "foreign": 0,
+        "public": 41.65
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 50,
+        "government": 0,
+        "institution": 6.48,
+        "foreign": 0,
+        "public": 43.52
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 50,
+        "government": 0,
+        "institution": 6.39,
+        "foreign": 0,
+        "public": 43.61
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 30.7,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 146966055,
+      "week52_low": 12.9,
+      "week52_high": 37
+    },
+    "annual_eps": [
+      {
+        "year": 2017,
+        "eps": 0.06
+      },
+      {
+        "year": 2018,
+        "eps": 0.42
+      },
+      {
+        "year": 2019,
+        "eps": 0.43
+      },
+      {
+        "year": 2020,
+        "eps": 0.21
+      },
+      {
+        "year": 2021,
+        "eps": 0.32
+      },
+      {
+        "year": 2022,
+        "eps": 0.39
+      },
+      {
+        "year": 2023,
+        "eps": 0.41
+      },
+      {
+        "year": 2024,
+        "eps": 0.16
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2017,
+        "nav": 28.37
+      },
+      {
+        "year": 2018,
+        "nav": 28.68
+      },
+      {
+        "year": 2019,
+        "nav": 29.04
+      },
+      {
+        "year": 2020,
+        "nav": 29.09
+      },
+      {
+        "year": 2021,
+        "nav": 30.63
+      },
+      {
+        "year": 2022,
+        "nav": 31.53
+      },
+      {
+        "year": 2023,
+        "nav": 31.37
+      },
+      {
+        "year": 2024,
+        "nav": 31.22
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2017,
+        "profit_mn": 8.29
+      },
+      {
+        "year": 2018,
+        "profit_mn": 61.55
+      },
+      {
+        "year": 2019,
+        "profit_mn": 62.71
+      },
+      {
+        "year": 2020,
+        "profit_mn": 31.59
+      },
+      {
+        "year": 2021,
+        "profit_mn": 46.38
+      },
+      {
+        "year": 2022,
+        "profit_mn": 57.98
+      },
+      {
+        "year": 2023,
+        "profit_mn": 59.69
+      },
+      {
+        "year": 2024,
+        "profit_mn": 22.89
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2020,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 2.5,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 2.5,
+        "stock_pct": 0,
+        "yield_pct": 0.97,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 3,
+        "stock_pct": 0,
+        "yield_pct": 0.58,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 3,
+        "stock_pct": 0,
+        "yield_pct": 0.7,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 0.6,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/SPCERAMICS",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

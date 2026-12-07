@@ -1,0 +1,348 @@
+{
+  "code": "RINGSHINE",
+  "name": "Ring Shine Textiles Limited",
+  "sector": "Textile",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2019,
+  "isin": "BD0483RSTL07",
+  "scrip_code": 17483,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 5003130430,
+  "authorized_capital": 5400,
+  "shares_outstanding": 500313043,
+  "market_cap": 1651033041.8999999,
+  "free_float_pct": 53.602852404549,
+  "year_end": "June",
+  "agm_date": "18-12-2024",
+  "website": "www.ringshine.com",
+  "financial_statements_url": "https://www.ringshine.com/investors-information/",
+  "market_snapshot": {
+    "price": 3.3,
+    "prev_close": 3.3,
+    "open": 3.4,
+    "high": 3.4,
+    "low": 3.2,
+    "as_of_date": "2026-12-06",
+    "week52_low": 2.5,
+    "week52_high": 5.3,
+    "pe": 0,
+    "eps": -3.06,
+    "nav": -8.03,
+    "dividend_yield": 0,
+    "volume": 246654,
+    "trades": 88
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 1.99,
+      "nav": 23.17,
+      "profit": 554.24,
+      "comprehensive": 554.24,
+      "oci": 0,
+      "epsContBasicOriginal": 1.99,
+      "epsContDiluted": 1.27,
+      "navOriginal": 23.17,
+      "navDiluted": 15.18,
+      "pco": 554.24,
+      "profitForYear": 554.24
+    },
+    {
+      "year": 2019,
+      "epsBasic": 1.72,
+      "nav": 24.88,
+      "profit": 491.68,
+      "comprehensive": 491.98,
+      "oci": 0.3,
+      "epsContBasicOriginal": 1.72,
+      "navOriginal": 24.88,
+      "pco": 491.68,
+      "profitForYear": 491.98,
+      "dividendPct": "15%B"
+    },
+    {
+      "year": 2020,
+      "epsBasic": 0.29,
+      "nav": 6.72,
+      "profit": 134.6,
+      "comprehensive": 134.6,
+      "oci": 0,
+      "epsContBasicOriginal": 0.29,
+      "navOriginal": 6.72,
+      "pco": 134.6,
+      "profitForYear": 134.6
+    },
+    {
+      "year": 2021,
+      "epsBasic": -1.75,
+      "nav": -1.46,
+      "profit": -886.66,
+      "comprehensive": -886.66,
+      "oci": 0,
+      "epsContBasicOriginal": -1.75,
+      "navOriginal": -1.46,
+      "pco": -886.66,
+      "profitForYear": -886.66
+    },
+    {
+      "year": 2022,
+      "epsBasic": -1.54,
+      "nav": -2.5,
+      "profit": -772.62,
+      "comprehensive": -772.62,
+      "oci": 0,
+      "epsContBasicOriginal": -1.54,
+      "navOriginal": -2.5,
+      "pco": -772.62,
+      "profitForYear": -772.62
+    },
+    {
+      "year": 2023,
+      "epsBasic": -2.53,
+      "nav": -4.97,
+      "profit": -1264.88,
+      "comprehensive": -1264.88,
+      "oci": 0,
+      "epsContBasicOriginal": -2.53,
+      "navOriginal": -4.97,
+      "pco": -1264.88,
+      "profitForYear": -1264.88
+    },
+    {
+      "year": 2024,
+      "epsBasic": -3.06,
+      "nav": -8.03,
+      "profit": -1532.86,
+      "comprehensive": -1532.86,
+      "oci": 0,
+      "epsContBasicOriginal": -3.06,
+      "navOriginal": -8.03,
+      "pco": -1532.86,
+      "profitForYear": -1532.86
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2020,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2024 (year ended)",
+      "pattern": {
+        "sponsor": 26.24,
+        "government": 0,
+        "institution": 6.67,
+        "foreign": 1.88,
+        "public": 65.21
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 36.46,
+        "government": 0,
+        "institution": 2.77,
+        "foreign": 0.01,
+        "public": 60.76
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 36.46,
+        "government": 0,
+        "institution": 4.3,
+        "foreign": 0.01,
+        "public": 59.23
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 3.3,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 500313043,
+      "week52_low": 2.5,
+      "week52_high": 5.3
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 1.99
+      },
+      {
+        "year": 2019,
+        "eps": 1.72
+      },
+      {
+        "year": 2020,
+        "eps": 0.29
+      },
+      {
+        "year": 2021,
+        "eps": -1.75
+      },
+      {
+        "year": 2022,
+        "eps": -1.54
+      },
+      {
+        "year": 2023,
+        "eps": -2.53
+      },
+      {
+        "year": 2024,
+        "eps": -3.06
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 23.17
+      },
+      {
+        "year": 2019,
+        "nav": 24.88
+      },
+      {
+        "year": 2020,
+        "nav": 6.72
+      },
+      {
+        "year": 2021,
+        "nav": -1.46
+      },
+      {
+        "year": 2022,
+        "nav": -2.5
+      },
+      {
+        "year": 2023,
+        "nav": -4.97
+      },
+      {
+        "year": 2024,
+        "nav": -8.03
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 554.24
+      },
+      {
+        "year": 2019,
+        "profit_mn": 491.68
+      },
+      {
+        "year": 2020,
+        "profit_mn": 134.6
+      },
+      {
+        "year": 2021,
+        "profit_mn": -886.66
+      },
+      {
+        "year": 2022,
+        "profit_mn": -772.62
+      },
+      {
+        "year": 2023,
+        "profit_mn": -1264.88
+      },
+      {
+        "year": 2024,
+        "profit_mn": -1532.86
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2020,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/RINGSHINE",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

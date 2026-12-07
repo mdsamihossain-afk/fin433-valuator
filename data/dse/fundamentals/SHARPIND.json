@@ -1,0 +1,382 @@
+{
+  "code": "SHARPIND",
+  "name": "Sharp Industries PLC",
+  "sector": "Textile",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2010,
+  "isin": "BD0450RNSP08",
+  "scrip_code": 17450,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 3034521090,
+  "authorized_capital": 7500,
+  "shares_outstanding": 303452109,
+  "market_cap": 4187639104.2000003,
+  "free_float_pct": 43.516536574804,
+  "year_end": "June",
+  "agm_date": "21-12-2025",
+  "website": "www.sharpindustriesplc.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 14,
+    "prev_close": 13.8,
+    "open": 13.8,
+    "high": 14.2,
+    "low": 13.8,
+    "as_of_date": "2026-12-06",
+    "week52_low": 1.7,
+    "week52_high": 45.5,
+    "pe": 127.27272727272727,
+    "eps": 0.11,
+    "nav": 10.08,
+    "dividend_yield": 0,
+    "volume": 870784,
+    "trades": 421
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 0.58,
+      "nav": 18.34,
+      "profit": 206.27,
+      "pe": 19.9,
+      "comprehensive": 206.27,
+      "oci": 0,
+      "epsContBasicOriginal": 0.58,
+      "epsContBasicRestated": 0.53,
+      "navOriginal": 18.34,
+      "navRestated": 16.67,
+      "pco": 206.27,
+      "profitForYear": 206.27,
+      "peContBasicOriginal": 19.9,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": -15.47,
+      "nav": 1.21,
+      "profit": -6071.11,
+      "pe": -0.42,
+      "comprehensive": -6071.11,
+      "oci": 0,
+      "epsContBasicOriginal": -15.47,
+      "navOriginal": 1.21,
+      "pco": -6071.11,
+      "profitForYear": -6071.11,
+      "peContBasicOriginal": -0.42
+    },
+    {
+      "year": 2020,
+      "epsBasic": -0.88,
+      "nav": 0.33,
+      "profit": -344.94,
+      "comprehensive": -344.94,
+      "oci": 0,
+      "epsContBasicOriginal": -0.88,
+      "navOriginal": 0.33,
+      "pco": -344.94,
+      "profitForYear": -344.94
+    },
+    {
+      "year": 2021,
+      "epsBasic": -0.18,
+      "nav": 0.15,
+      "profit": -69.87,
+      "comprehensive": -69.87,
+      "oci": 0,
+      "epsContBasicOriginal": -0.18,
+      "navOriginal": 0.15,
+      "pco": -69.87,
+      "profitForYear": -69.87
+    },
+    {
+      "year": 2022,
+      "epsBasic": -0.09,
+      "nav": 0.06,
+      "profit": -36.55,
+      "comprehensive": -36.55,
+      "oci": 0,
+      "epsContBasicOriginal": -0.09,
+      "navOriginal": 0.06,
+      "pco": -36.55,
+      "profitForYear": -36.55
+    },
+    {
+      "year": 2023,
+      "epsBasic": -0.08,
+      "nav": -0.02,
+      "profit": -31.47,
+      "comprehensive": -31.47,
+      "oci": 0,
+      "epsContBasicOriginal": -0.08,
+      "navOriginal": -0.02,
+      "pco": -31.47,
+      "profitForYear": -31.47
+    },
+    {
+      "year": 2024,
+      "epsBasic": 0.19,
+      "nav": 10.07,
+      "profit": 56.98,
+      "pe": 66.84,
+      "comprehensive": 56.98,
+      "oci": 0,
+      "epsContBasicOriginal": 0.19,
+      "navOriginal": 10.07,
+      "pco": 56.98,
+      "profitForYear": 56.98,
+      "peContBasicOriginal": 66.84,
+      "dividendPct": "1.00",
+      "dividendYield": 0.79
+    },
+    {
+      "year": 2025,
+      "epsBasic": 0.11,
+      "nav": 10.08,
+      "profit": 34.81,
+      "pe": 138.6,
+      "comprehensive": 34.81,
+      "oci": 0,
+      "epsContBasicOriginal": 0.11,
+      "navOriginal": 10.08,
+      "pco": 34.81,
+      "profitForYear": 34.81,
+      "peContBasicOriginal": 138.6
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 0.79,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 36.63,
+        "government": 0,
+        "institution": 23.51,
+        "foreign": 0.01,
+        "public": 39.85
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 36.63,
+        "government": 0,
+        "institution": 31.97,
+        "foreign": 0,
+        "public": 31.4
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 36.63,
+        "government": 0,
+        "institution": 28.49,
+        "foreign": 0,
+        "public": 34.88
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 14,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 303452109,
+      "week52_low": 1.7,
+      "week52_high": 45.5
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 0.58
+      },
+      {
+        "year": 2019,
+        "eps": -15.47
+      },
+      {
+        "year": 2020,
+        "eps": -0.88
+      },
+      {
+        "year": 2021,
+        "eps": -0.18
+      },
+      {
+        "year": 2022,
+        "eps": -0.09
+      },
+      {
+        "year": 2023,
+        "eps": -0.08
+      },
+      {
+        "year": 2024,
+        "eps": 0.19
+      },
+      {
+        "year": 2025,
+        "eps": 0.11
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 18.34
+      },
+      {
+        "year": 2019,
+        "nav": 1.21
+      },
+      {
+        "year": 2020,
+        "nav": 0.33
+      },
+      {
+        "year": 2021,
+        "nav": 0.15
+      },
+      {
+        "year": 2022,
+        "nav": 0.06
+      },
+      {
+        "year": 2023,
+        "nav": -0.02
+      },
+      {
+        "year": 2024,
+        "nav": 10.07
+      },
+      {
+        "year": 2025,
+        "nav": 10.08
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 206.27
+      },
+      {
+        "year": 2019,
+        "profit_mn": -6071.11
+      },
+      {
+        "year": 2020,
+        "profit_mn": -344.94
+      },
+      {
+        "year": 2021,
+        "profit_mn": -69.87
+      },
+      {
+        "year": 2022,
+        "profit_mn": -36.55
+      },
+      {
+        "year": 2023,
+        "profit_mn": -31.47
+      },
+      {
+        "year": 2024,
+        "profit_mn": 56.98
+      },
+      {
+        "year": 2025,
+        "profit_mn": 34.81
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 0.79,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/SHARPIND",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

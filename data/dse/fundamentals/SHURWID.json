@@ -1,0 +1,377 @@
+{
+  "code": "SHURWID",
+  "name": "Shurwid Industries Limited",
+  "sector": "Engineering",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2014,
+  "isin": "BD0234SIL004",
+  "scrip_code": 13234,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 573677500,
+  "authorized_capital": 1000,
+  "shares_outstanding": 57367750,
+  "market_cap": 275365200,
+  "free_float_pct": 78.238827564267,
+  "year_end": "June",
+  "agm_date": "30/12/2019",
+  "website": "www.shurwid.com.bd",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 4.7,
+    "prev_close": 4.8,
+    "open": 4.7,
+    "high": 4.9,
+    "low": 4.7,
+    "as_of_date": "2026-12-06",
+    "week52_low": 3.7,
+    "week52_high": 7.8,
+    "pe": 3.405797101449276,
+    "eps": 1.38,
+    "nav": 12.21,
+    "dividend_yield": 2.98,
+    "volume": 31632,
+    "trades": 32
+  },
+  "annual_financials": [
+    {
+      "year": 2012,
+      "epsBasic": 0.92,
+      "nav": 13.03,
+      "profit": 28.85,
+      "epsContBasicOriginal": 0.92,
+      "navOriginal": 13.03,
+      "pco": 28.85,
+      "profitForYear": 28.85
+    },
+    {
+      "year": 2013,
+      "epsBasic": 1.09,
+      "nav": 14.11,
+      "profit": 34.22,
+      "epsContBasicOriginal": 1.09,
+      "epsContBasicRestated": 0.75,
+      "navOriginal": 14.11,
+      "navRestated": 12.84,
+      "pco": 34.22,
+      "profitForYear": 34.22
+    },
+    {
+      "year": 2014,
+      "epsBasic": 1.64,
+      "nav": 20.22,
+      "profit": 51.53,
+      "comprehensive": 51.53,
+      "oci": 0,
+      "epsContBasicOriginal": 1.64,
+      "navOriginal": 20.22,
+      "pco": 51.53,
+      "profitForYear": 51.53,
+      "dividendPct": "15%B"
+    },
+    {
+      "year": 2015,
+      "epsBasic": -0.03,
+      "nav": 12.12,
+      "profit": -1.7,
+      "comprehensive": -1.65,
+      "oci": 0.05,
+      "epsContBasicOriginal": -0.03,
+      "navOriginal": 12.12,
+      "pco": -1.7,
+      "profitForYear": -1.7
+    },
+    {
+      "year": 2016,
+      "epsBasic": -0.04,
+      "nav": 12.08,
+      "profit": -2.18,
+      "comprehensive": -2.24,
+      "oci": -0.06,
+      "epsContBasicOriginal": -0.04,
+      "navOriginal": 12.08,
+      "pco": -2.18,
+      "profitForYear": -2.18
+    },
+    {
+      "year": 2017,
+      "epsBasic": -0.57,
+      "nav": 11.51,
+      "profit": -29.5,
+      "comprehensive": -29.83,
+      "oci": -0.33,
+      "epsContBasicOriginal": -0.57,
+      "navOriginal": 11.51,
+      "pco": -29.5,
+      "profitForYear": -29.5
+    },
+    {
+      "year": 2018,
+      "epsBasic": 0.41,
+      "nav": 11.92,
+      "profit": 21.25,
+      "pe": 41.48,
+      "comprehensive": 21.25,
+      "oci": 0,
+      "epsContBasicOriginal": 0.41,
+      "navOriginal": 11.92,
+      "pco": 21.25,
+      "profitForYear": 21.25,
+      "peContBasicOriginal": 41.48,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": 1.38,
+      "nav": 12.21,
+      "profit": 79.25,
+      "pe": 24.32,
+      "comprehensive": 79.25,
+      "oci": 0,
+      "epsContBasicOriginal": 1.38,
+      "epsContBasicRestated": 0.37,
+      "navOriginal": 12.21,
+      "navRestated": 10.83,
+      "pco": 79.25,
+      "profitForYear": 79.25,
+      "peContBasicOriginal": 24.32,
+      "dividendPct": "10.00",
+      "dividendYield": 2.98
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2015,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2016,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2017,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2018,
+      "cash_pct": 0,
+      "stock_pct": 10,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2019,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 2.98,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2019 (year ended)",
+      "pattern": {
+        "sponsor": 9.99,
+        "government": 0,
+        "institution": 22.8,
+        "foreign": 0,
+        "public": 67.21
+      }
+    },
+    {
+      "date": "Aug 31, 2026",
+      "pattern": {
+        "sponsor": 12.01,
+        "government": 0,
+        "institution": 9.75,
+        "foreign": 0,
+        "public": 78.24
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 12.01,
+        "government": 0,
+        "institution": 9.75,
+        "foreign": 0,
+        "public": 78.24
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 4.7,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 57367750,
+      "week52_low": 3.7,
+      "week52_high": 7.8
+    },
+    "annual_eps": [
+      {
+        "year": 2012,
+        "eps": 0.92
+      },
+      {
+        "year": 2013,
+        "eps": 1.09
+      },
+      {
+        "year": 2014,
+        "eps": 1.64
+      },
+      {
+        "year": 2015,
+        "eps": -0.03
+      },
+      {
+        "year": 2016,
+        "eps": -0.04
+      },
+      {
+        "year": 2017,
+        "eps": -0.57
+      },
+      {
+        "year": 2018,
+        "eps": 0.41
+      },
+      {
+        "year": 2019,
+        "eps": 1.38
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2012,
+        "nav": 13.03
+      },
+      {
+        "year": 2013,
+        "nav": 14.11
+      },
+      {
+        "year": 2014,
+        "nav": 20.22
+      },
+      {
+        "year": 2015,
+        "nav": 12.12
+      },
+      {
+        "year": 2016,
+        "nav": 12.08
+      },
+      {
+        "year": 2017,
+        "nav": 11.51
+      },
+      {
+        "year": 2018,
+        "nav": 11.92
+      },
+      {
+        "year": 2019,
+        "nav": 12.21
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2012,
+        "profit_mn": 28.85
+      },
+      {
+        "year": 2013,
+        "profit_mn": 34.22
+      },
+      {
+        "year": 2014,
+        "profit_mn": 51.53
+      },
+      {
+        "year": 2015,
+        "profit_mn": -1.7
+      },
+      {
+        "year": 2016,
+        "profit_mn": -2.18
+      },
+      {
+        "year": 2017,
+        "profit_mn": -29.5
+      },
+      {
+        "year": 2018,
+        "profit_mn": 21.25
+      },
+      {
+        "year": 2019,
+        "profit_mn": 79.25
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2015,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2016,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2017,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2018,
+        "cash_pct": 0,
+        "stock_pct": 10,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2019,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 2.98,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/SHURWID",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

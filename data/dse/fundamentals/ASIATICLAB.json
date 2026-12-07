@@ -1,0 +1,269 @@
+{
+  "code": "ASIATICLAB",
+  "name": "Asiatic Laboratories Limited",
+  "sector": "PharmaChem",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2024,
+  "isin": "BD0498ALL007",
+  "scrip_code": 18498,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1223934550,
+  "authorized_capital": 2000,
+  "shares_outstanding": 122393455,
+  "market_cap": 13744784996.5,
+  "free_float_pct": 28.224920196917,
+  "year_end": "June",
+  "agm_date": "24-12-2025",
+  "website": "www.asiaticlaboratories.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 122.4,
+    "prev_close": 112.3,
+    "open": 112.3,
+    "high": 123.5,
+    "low": 112.2,
+    "as_of_date": "2026-12-06",
+    "week52_low": 44.2,
+    "week52_high": 146.9,
+    "pe": 58.564593301435416,
+    "eps": 2.09,
+    "nav": 54.08,
+    "dividend_yield": 2.58,
+    "volume": 2202960,
+    "trades": 3471
+  },
+  "annual_financials": [
+    {
+      "year": 2022,
+      "epsBasic": 3.06,
+      "nav": 59.68,
+      "profit": 268.56,
+      "comprehensive": 268.56,
+      "oci": 0,
+      "epsContBasicOriginal": 3.06,
+      "epsContDiluted": 2.19,
+      "navOriginal": 59.68,
+      "navDiluted": 50.6,
+      "pco": 268.56,
+      "profitForYear": 268.56
+    },
+    {
+      "year": 2023,
+      "epsBasic": 2.19,
+      "nav": 64.48,
+      "profit": 205.85,
+      "comprehensive": 205.85,
+      "oci": 0,
+      "epsContBasicOriginal": 2.19,
+      "navOriginal": 64.48,
+      "pco": 205.85,
+      "profitForYear": 205.85
+    },
+    {
+      "year": 2024,
+      "epsBasic": 2.82,
+      "nav": 52.58,
+      "profit": 278.48,
+      "pe": 17.68,
+      "comprehensive": 279.42,
+      "oci": 0.94,
+      "epsContBasicOriginal": 2.82,
+      "navOriginal": 52.58,
+      "pco": 278.48,
+      "profitForYear": 278.48,
+      "peContBasicOriginal": 17.68,
+      "dividendPct": "10.00",
+      "dividendYield": 2.01
+    },
+    {
+      "year": 2025,
+      "epsBasic": 2.09,
+      "nav": 54.08,
+      "profit": 255.36,
+      "pe": 18.56,
+      "comprehensive": 256.29,
+      "oci": 0.93,
+      "epsContBasicOriginal": 2.09,
+      "navOriginal": 54.08,
+      "pco": 255.36,
+      "profitForYear": 255.36,
+      "peContBasicOriginal": 18.56,
+      "dividendPct": "10.00",
+      "dividendYield": 2.58
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 2.01,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 2.58,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 40.71,
+        "government": 0,
+        "institution": 18.09,
+        "foreign": 0,
+        "public": 41.2
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 40.71,
+        "government": 0,
+        "institution": 14.39,
+        "foreign": 0,
+        "public": 44.9
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 40.71,
+        "government": 0,
+        "institution": 13.73,
+        "foreign": 0,
+        "public": 45.56
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 122.4,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 122393455,
+      "week52_low": 44.2,
+      "week52_high": 146.9
+    },
+    "annual_eps": [
+      {
+        "year": 2022,
+        "eps": 3.06
+      },
+      {
+        "year": 2023,
+        "eps": 2.19
+      },
+      {
+        "year": 2024,
+        "eps": 2.82
+      },
+      {
+        "year": 2025,
+        "eps": 2.09
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2022,
+        "nav": 59.68
+      },
+      {
+        "year": 2023,
+        "nav": 64.48
+      },
+      {
+        "year": 2024,
+        "nav": 52.58
+      },
+      {
+        "year": 2025,
+        "nav": 54.08
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2022,
+        "profit_mn": 268.56
+      },
+      {
+        "year": 2023,
+        "profit_mn": 205.85
+      },
+      {
+        "year": 2024,
+        "profit_mn": 278.48
+      },
+      {
+        "year": 2025,
+        "profit_mn": 255.36
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 2.01,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 2.58,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/ASIATICLAB",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

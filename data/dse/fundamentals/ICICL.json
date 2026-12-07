@@ -1,0 +1,316 @@
+{
+  "code": "ICICL",
+  "name": "Islami Commercial Insurance PLC.",
+  "sector": "Insurance",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2022,
+  "isin": "BD0756ICICL7",
+  "scrip_code": 25756,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 506527660,
+  "authorized_capital": 1000,
+  "shares_outstanding": 50652766,
+  "market_cap": 1869087065.3999999,
+  "free_float_pct": 39.99999921031,
+  "year_end": "December",
+  "agm_date": "06-08-2026",
+  "website": "www.iciclbd.com",
+  "financial_statements_url": "https://iciclbd.com/audited-financial-statements/",
+  "market_snapshot": {
+    "price": 37.7,
+    "prev_close": 36.9,
+    "open": 37.4,
+    "high": 37.9,
+    "low": 36.8,
+    "as_of_date": "2026-12-06",
+    "week52_low": 20.2,
+    "week52_high": 41.7,
+    "pe": 33.362831858407084,
+    "eps": 1.13,
+    "nav": 17.36,
+    "dividend_yield": 4.48,
+    "volume": 302604,
+    "trades": 519
+  },
+  "annual_financials": [
+    {
+      "year": 2021,
+      "epsBasic": 1.82,
+      "nav": 20.96,
+      "profit": 55.37,
+      "comprehensive": 55.37,
+      "oci": 0,
+      "epsContBasicOriginal": 1.82,
+      "epsContDiluted": 1.09,
+      "navOriginal": 20.96,
+      "navDiluted": 12.58,
+      "pco": 55.37,
+      "profitForYear": 55.37,
+      "dividendPct": "10.00"
+    },
+    {
+      "year": 2022,
+      "epsBasic": 1.03,
+      "nav": 17.01,
+      "profit": 52.14,
+      "pe": 27.3,
+      "comprehensive": 52.14,
+      "oci": 0,
+      "epsContBasicOriginal": 1.03,
+      "navOriginal": 17.01,
+      "pco": 52.14,
+      "profitForYear": 52.14,
+      "peContBasicOriginal": 27.3,
+      "dividendPct": "10.00",
+      "dividendYield": 3.56
+    },
+    {
+      "year": 2023,
+      "epsBasic": 1.12,
+      "nav": 17.12,
+      "profit": 56.54,
+      "pe": 27.95,
+      "comprehensive": 56.54,
+      "oci": 0,
+      "epsContBasicOriginal": 1.12,
+      "navOriginal": 17.12,
+      "pco": 56.54,
+      "profitForYear": 56.54,
+      "peContBasicOriginal": 27.95,
+      "dividendPct": "10.00",
+      "dividendYield": 3.21
+    },
+    {
+      "year": 2024,
+      "epsBasic": 1.12,
+      "nav": 17.24,
+      "profit": 56.64,
+      "pe": 19.23,
+      "comprehensive": 56.64,
+      "oci": 0,
+      "epsContBasicOriginal": 1.12,
+      "navOriginal": 17.24,
+      "pco": 56.64,
+      "profitForYear": 56.64,
+      "peContBasicOriginal": 19.23,
+      "dividendPct": "10.00",
+      "dividendYield": 4.65
+    },
+    {
+      "year": 2025,
+      "epsBasic": 1.13,
+      "nav": 17.36,
+      "profit": 57,
+      "pe": 19.82,
+      "comprehensive": 57,
+      "oci": 0,
+      "epsContBasicOriginal": 1.13,
+      "navOriginal": 17.36,
+      "pco": 57,
+      "profitForYear": 57,
+      "peContBasicOriginal": 19.82,
+      "dividendPct": "10.00",
+      "dividendYield": 4.48
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 3.56,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 3.21,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 4.65,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 4.48,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 41.3,
+        "government": 0,
+        "institution": 4.15,
+        "foreign": 0,
+        "public": 54.55
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 44.05,
+        "government": 0,
+        "institution": 6.66,
+        "foreign": 0,
+        "public": 49.29
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 44.05,
+        "government": 0,
+        "institution": 4.32,
+        "foreign": 0,
+        "public": 51.63
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 37.7,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 50652766,
+      "week52_low": 20.2,
+      "week52_high": 41.7
+    },
+    "annual_eps": [
+      {
+        "year": 2021,
+        "eps": 1.82
+      },
+      {
+        "year": 2022,
+        "eps": 1.03
+      },
+      {
+        "year": 2023,
+        "eps": 1.12
+      },
+      {
+        "year": 2024,
+        "eps": 1.12
+      },
+      {
+        "year": 2025,
+        "eps": 1.13
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2021,
+        "nav": 20.96
+      },
+      {
+        "year": 2022,
+        "nav": 17.01
+      },
+      {
+        "year": 2023,
+        "nav": 17.12
+      },
+      {
+        "year": 2024,
+        "nav": 17.24
+      },
+      {
+        "year": 2025,
+        "nav": 17.36
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2021,
+        "profit_mn": 55.37
+      },
+      {
+        "year": 2022,
+        "profit_mn": 52.14
+      },
+      {
+        "year": 2023,
+        "profit_mn": 56.54
+      },
+      {
+        "year": 2024,
+        "profit_mn": 56.64
+      },
+      {
+        "year": 2025,
+        "profit_mn": 57
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 3.56,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 3.21,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 4.65,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 4.48,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/ICICL",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

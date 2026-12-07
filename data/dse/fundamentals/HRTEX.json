@@ -1,0 +1,401 @@
+{
+  "code": "HRTEX",
+  "name": "H.R.Textile Ltd.",
+  "sector": "Textile",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1997,
+  "isin": "BD0442HRTEX2",
+  "scrip_code": 17442,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 292215000,
+  "authorized_capital": 1000,
+  "shares_outstanding": 29221500,
+  "market_cap": 517220550,
+  "free_float_pct": 65.457122324316,
+  "year_end": "June",
+  "agm_date": "19-03-2025",
+  "website": "www.pride-grp.com/hrt",
+  "financial_statements_url": "http://www.pride-grp.com/hrt/quarterly_accounts.php",
+  "market_snapshot": {
+    "price": 19.4,
+    "prev_close": 17.7,
+    "open": 18.3,
+    "high": 19.4,
+    "low": 18.3,
+    "as_of_date": "2026-12-06",
+    "week52_low": 14.8,
+    "week52_high": 23,
+    "pe": 0,
+    "eps": -19.67,
+    "nav": 21.43,
+    "dividend_yield": 0,
+    "volume": 274006,
+    "trades": 451
+  },
+  "annual_financials": [
+    {
+      "year": 2017,
+      "epsBasic": 1.43,
+      "nav": 14.66,
+      "profit": 36.29,
+      "pe": 24.68,
+      "comprehensive": 36.29,
+      "oci": 0,
+      "epsContBasicOriginal": 1.43,
+      "navOriginal": 14.66,
+      "pco": 36.29,
+      "profitForYear": 36.29,
+      "peContBasicOriginal": 24.68,
+      "dividendPct": "10.00",
+      "dividendYield": 2.82
+    },
+    {
+      "year": 2018,
+      "epsBasic": 1.7,
+      "nav": 15.36,
+      "profit": 43.09,
+      "pe": 25.54,
+      "comprehensive": 43.09,
+      "oci": 0,
+      "epsContBasicOriginal": 1.7,
+      "navOriginal": 15.36,
+      "pco": 43.09,
+      "profitForYear": 43.09,
+      "peContBasicOriginal": 25.54,
+      "dividendPct": "10.00",
+      "dividendYield": 2.3
+    },
+    {
+      "year": 2019,
+      "epsBasic": 1.91,
+      "nav": 43.4,
+      "profit": 48.34,
+      "pe": 26.59,
+      "comprehensive": 48.34,
+      "oci": 0,
+      "epsContBasicOriginal": 1.91,
+      "navOriginal": 43.4,
+      "pco": 48.34,
+      "profitForYear": 48.34,
+      "peContBasicOriginal": 26.59,
+      "dividendPct": "10.00",
+      "dividendYield": 1.97
+    },
+    {
+      "year": 2020,
+      "epsBasic": 1.11,
+      "nav": 42.78,
+      "profit": 28.16,
+      "pe": 28.93,
+      "comprehensive": 28.16,
+      "oci": 0,
+      "epsContBasicOriginal": 1.11,
+      "navOriginal": 42.78,
+      "pco": 28.16,
+      "profitForYear": 28.16,
+      "peContBasicOriginal": 28.93,
+      "dividendPct": "10.00",
+      "dividendYield": 3.11
+    },
+    {
+      "year": 2021,
+      "epsBasic": 2.89,
+      "nav": 45.18,
+      "profit": 73.03,
+      "pe": 16.56,
+      "comprehensive": 73.03,
+      "oci": 0,
+      "epsContBasicOriginal": 2.89,
+      "epsContBasicRestated": 2.75,
+      "navOriginal": 45.18,
+      "navRestated": 43.03,
+      "pco": 73.03,
+      "profitForYear": 73.03,
+      "peContBasicOriginal": 16.56,
+      "dividendPct": "5.00, 5%B",
+      "dividendYield": 1.05
+    },
+    {
+      "year": 2022,
+      "epsBasic": 2.79,
+      "nav": 45.35,
+      "profit": 74.18,
+      "pe": 34.99,
+      "comprehensive": 74.18,
+      "oci": 0,
+      "epsContBasicOriginal": 2.79,
+      "epsContBasicRestated": 2.54,
+      "navOriginal": 45.35,
+      "navRestated": 41.23,
+      "pco": 74.18,
+      "profitForYear": 74.18,
+      "peContBasicOriginal": 34.99,
+      "dividendPct": "5.00, 10% B",
+      "dividendYield": 0.51
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.54,
+      "nav": 41.33,
+      "profit": 15.91,
+      "pe": 212.87,
+      "comprehensive": 15.91,
+      "oci": 0,
+      "epsContBasicOriginal": 0.54,
+      "navOriginal": 41.33,
+      "pco": 15.91,
+      "profitForYear": 15.91,
+      "peContBasicOriginal": 212.87,
+      "dividendPct": "5.00",
+      "dividendYield": 0.43
+    },
+    {
+      "year": 2024,
+      "epsBasic": -19.67,
+      "nav": 21.43,
+      "profit": -574.81,
+      "comprehensive": -574.81,
+      "oci": 0,
+      "epsContBasicOriginal": -19.67,
+      "navOriginal": 21.43,
+      "pco": -574.81,
+      "profitForYear": -574.81
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2020,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 3.11,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 5,
+      "stock_pct": 5,
+      "yield_pct": 1.05,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 5,
+      "stock_pct": 10,
+      "yield_pct": 0.51,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 0.43,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2024 (year ended)",
+      "pattern": {
+        "sponsor": 48.23,
+        "government": 0,
+        "institution": 7.32,
+        "foreign": 0,
+        "public": 44.45
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 34.54,
+        "government": 0,
+        "institution": 16.52,
+        "foreign": 0,
+        "public": 48.94
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 34.54,
+        "government": 0,
+        "institution": 16.6,
+        "foreign": 0,
+        "public": 48.86
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 19.4,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 29221500,
+      "week52_low": 14.8,
+      "week52_high": 23
+    },
+    "annual_eps": [
+      {
+        "year": 2017,
+        "eps": 1.43
+      },
+      {
+        "year": 2018,
+        "eps": 1.7
+      },
+      {
+        "year": 2019,
+        "eps": 1.91
+      },
+      {
+        "year": 2020,
+        "eps": 1.11
+      },
+      {
+        "year": 2021,
+        "eps": 2.89
+      },
+      {
+        "year": 2022,
+        "eps": 2.79
+      },
+      {
+        "year": 2023,
+        "eps": 0.54
+      },
+      {
+        "year": 2024,
+        "eps": -19.67
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2017,
+        "nav": 14.66
+      },
+      {
+        "year": 2018,
+        "nav": 15.36
+      },
+      {
+        "year": 2019,
+        "nav": 43.4
+      },
+      {
+        "year": 2020,
+        "nav": 42.78
+      },
+      {
+        "year": 2021,
+        "nav": 45.18
+      },
+      {
+        "year": 2022,
+        "nav": 45.35
+      },
+      {
+        "year": 2023,
+        "nav": 41.33
+      },
+      {
+        "year": 2024,
+        "nav": 21.43
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2017,
+        "profit_mn": 36.29
+      },
+      {
+        "year": 2018,
+        "profit_mn": 43.09
+      },
+      {
+        "year": 2019,
+        "profit_mn": 48.34
+      },
+      {
+        "year": 2020,
+        "profit_mn": 28.16
+      },
+      {
+        "year": 2021,
+        "profit_mn": 73.03
+      },
+      {
+        "year": 2022,
+        "profit_mn": 74.18
+      },
+      {
+        "year": 2023,
+        "profit_mn": 15.91
+      },
+      {
+        "year": 2024,
+        "profit_mn": -574.81
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2020,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 3.11,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 5,
+        "stock_pct": 5,
+        "yield_pct": 1.05,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 5,
+        "stock_pct": 10,
+        "yield_pct": 0.51,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 0.43,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/HRTEX",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "code": "SIPLC",
+  "name": "Sena Insurance PLC",
+  "sector": "Insurance",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2021,
+  "isin": "BD0752SKICL8",
+  "scrip_code": 25752,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 400000000,
+  "authorized_capital": 1000,
+  "shares_outstanding": 40000000,
+  "market_cap": 5700000000,
+  "free_float_pct": 40,
+  "year_end": "December",
+  "agm_date": "31-03-2026",
+  "website": "https://www.senainsurance.com/",
+  "financial_statements_url": "https://www.senainsurance.com/?page_id=10043",
+  "market_snapshot": {
+    "price": 150,
+    "prev_close": 142.5,
+    "open": 143.9,
+    "high": 150.9,
+    "low": 141.9,
+    "as_of_date": "2026-12-06",
+    "week52_low": 48.9,
+    "week52_high": 166.2,
+    "pe": 29.013539651837526,
+    "eps": 5.17,
+    "nav": 28.58,
+    "dividend_yield": 2.84,
+    "volume": 535632,
+    "trades": 2139
+  },
+  "annual_financials": [
+    {
+      "year": 2020,
+      "epsBasic": 3.93,
+      "nav": 21.09,
+      "profit": 94.28,
+      "comprehensive": 94.28,
+      "oci": 0,
+      "epsContBasicOriginal": 3.93,
+      "epsContDiluted": 2.36,
+      "navOriginal": 21.09,
+      "navDiluted": 16.66,
+      "pco": 94.28,
+      "profitForYear": 94.28
+    },
+    {
+      "year": 2021,
+      "epsBasic": 3.83,
+      "nav": 26.99,
+      "profit": 106.15,
+      "pe": 29.13,
+      "comprehensive": 106.15,
+      "oci": 0,
+      "epsContBasicOriginal": 3.83,
+      "epsContDiluted": 2.65,
+      "navOriginal": 26.99,
+      "navDiluted": 18.71,
+      "pco": 106.15,
+      "profitForYear": 106.15,
+      "peContBasicOriginal": 29.13,
+      "dividendPct": "12.00",
+      "dividendYield": 1.55
+    },
+    {
+      "year": 2022,
+      "epsBasic": 2.86,
+      "nav": 20.17,
+      "profit": 114.33,
+      "pe": 20.15,
+      "comprehensive": 114.33,
+      "oci": 0,
+      "epsContBasicOriginal": 2.86,
+      "navOriginal": 20.17,
+      "pco": 114.33,
+      "profitForYear": 114.33,
+      "peContBasicOriginal": 20.15,
+      "dividendPct": "12.00",
+      "dividendYield": 2.08
+    },
+    {
+      "year": 2023,
+      "epsBasic": 3.42,
+      "nav": 22.43,
+      "profit": 136.66,
+      "pe": 15.4,
+      "comprehensive": 136.66,
+      "oci": 0,
+      "epsContBasicOriginal": 3.42,
+      "navOriginal": 22.43,
+      "pco": 136.66,
+      "profitForYear": 136.66,
+      "peContBasicOriginal": 15.4,
+      "dividendPct": "13.50",
+      "dividendYield": 2.57
+    },
+    {
+      "year": 2024,
+      "epsBasic": 4.29,
+      "nav": 25.16,
+      "profit": 171.68,
+      "pe": 10.02,
+      "comprehensive": 171.68,
+      "oci": 0,
+      "epsContBasicOriginal": 4.29,
+      "navOriginal": 25.16,
+      "pco": 171.68,
+      "profitForYear": 171.68,
+      "peContBasicOriginal": 10.02,
+      "dividendPct": "15.00",
+      "dividendYield": 3.49
+    },
+    {
+      "year": 2025,
+      "epsBasic": 5.17,
+      "nav": 28.58,
+      "profit": 206.6,
+      "pe": 10.22,
+      "comprehensive": 206.6,
+      "oci": 0,
+      "epsContBasicOriginal": 5.17,
+      "navOriginal": 28.58,
+      "pco": 206.6,
+      "profitForYear": 206.6,
+      "peContBasicOriginal": 10.22,
+      "dividendPct": "15.00",
+      "dividendYield": 2.84
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 12,
+      "stock_pct": 0,
+      "yield_pct": 1.55,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 12,
+      "stock_pct": 0,
+      "yield_pct": 2.08,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 13.5,
+      "stock_pct": 0,
+      "yield_pct": 2.57,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 15,
+      "stock_pct": 0,
+      "yield_pct": 3.49,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 15,
+      "stock_pct": 0,
+      "yield_pct": 2.84,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 60,
+        "government": 0,
+        "institution": 11.78,
+        "foreign": 0,
+        "public": 28.22
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 60,
+        "government": 0,
+        "institution": 7.24,
+        "foreign": 0,
+        "public": 32.76
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 60,
+        "government": 0,
+        "institution": 11.3,
+        "foreign": 0,
+        "public": 28.7
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 150,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 40000000,
+      "week52_low": 48.9,
+      "week52_high": 166.2
+    },
+    "annual_eps": [
+      {
+        "year": 2020,
+        "eps": 3.93
+      },
+      {
+        "year": 2021,
+        "eps": 3.83
+      },
+      {
+        "year": 2022,
+        "eps": 2.86
+      },
+      {
+        "year": 2023,
+        "eps": 3.42
+      },
+      {
+        "year": 2024,
+        "eps": 4.29
+      },
+      {
+        "year": 2025,
+        "eps": 5.17
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2020,
+        "nav": 21.09
+      },
+      {
+        "year": 2021,
+        "nav": 26.99
+      },
+      {
+        "year": 2022,
+        "nav": 20.17
+      },
+      {
+        "year": 2023,
+        "nav": 22.43
+      },
+      {
+        "year": 2024,
+        "nav": 25.16
+      },
+      {
+        "year": 2025,
+        "nav": 28.58
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2020,
+        "profit_mn": 94.28
+      },
+      {
+        "year": 2021,
+        "profit_mn": 106.15
+      },
+      {
+        "year": 2022,
+        "profit_mn": 114.33
+      },
+      {
+        "year": 2023,
+        "profit_mn": 136.66
+      },
+      {
+        "year": 2024,
+        "profit_mn": 171.68
+      },
+      {
+        "year": 2025,
+        "profit_mn": 206.6
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 12,
+        "stock_pct": 0,
+        "yield_pct": 1.55,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 12,
+        "stock_pct": 0,
+        "yield_pct": 2.08,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 13.5,
+        "stock_pct": 0,
+        "yield_pct": 2.57,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 15,
+        "stock_pct": 0,
+        "yield_pct": 3.49,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 15,
+        "stock_pct": 0,
+        "yield_pct": 2.84,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/SIPLC",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

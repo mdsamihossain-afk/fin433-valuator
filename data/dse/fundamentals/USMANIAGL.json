@@ -1,0 +1,372 @@
+{
+  "code": "USMANIAGL",
+  "name": "Usmania Glass Sheet Factory Limited",
+  "sector": "Misc",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1987,
+  "isin": "BD0608UGLAS9",
+  "scrip_code": 99608,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 174109000,
+  "authorized_capital": 500,
+  "shares_outstanding": 17410900,
+  "market_cap": 854875190,
+  "free_float_pct": 46.999000626045,
+  "year_end": "June",
+  "agm_date": "21-12-2025",
+  "website": "www.ugsflbd.com",
+  "financial_statements_url": "http://www.ugsflbd.com/financial_report.php",
+  "market_snapshot": {
+    "price": 47.8,
+    "prev_close": 49.1,
+    "open": 49.3,
+    "high": 50.3,
+    "low": 47.1,
+    "as_of_date": "2026-12-06",
+    "week52_low": 30,
+    "week52_high": 84.7,
+    "pe": 0,
+    "eps": -5.34,
+    "nav": 64.73,
+    "dividend_yield": 0,
+    "volume": 12551,
+    "trades": 79
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": -1.5,
+      "nav": 118.5,
+      "profit": -23.8,
+      "comprehensive": -23.8,
+      "oci": 0,
+      "epsContBasicOriginal": -1.5,
+      "navOriginal": 118.5,
+      "pco": -23.8,
+      "profitForYear": -23.8,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": -6.21,
+      "nav": 99.65,
+      "profit": -108.2,
+      "comprehensive": 1647.19,
+      "oci": 1755.39,
+      "epsContBasicOriginal": -6.21,
+      "epsContBasicRestated": -1.37,
+      "navOriginal": 99.65,
+      "navRestated": 107.73,
+      "pco": -108.2,
+      "profitForYear": -108.2
+    },
+    {
+      "year": 2020,
+      "epsBasic": -7.21,
+      "nav": 92.44,
+      "profit": -125.47,
+      "comprehensive": 1629.93,
+      "oci": 1755.4,
+      "epsContBasicOriginal": -7.21,
+      "navOriginal": 92.44,
+      "pco": -125.47,
+      "profitForYear": -125.47
+    },
+    {
+      "year": 2021,
+      "epsBasic": -6.66,
+      "nav": 85.82,
+      "profit": -115.92,
+      "comprehensive": 1649.71,
+      "oci": 1765.63,
+      "epsContBasicOriginal": -6.66,
+      "navOriginal": 85.82,
+      "pco": -115.92,
+      "profitForYear": -115.92
+    },
+    {
+      "year": 2022,
+      "epsBasic": -2.66,
+      "nav": 83.16,
+      "profit": -46.3,
+      "comprehensive": 1709.81,
+      "oci": 1756.11,
+      "epsContBasicOriginal": -2.66,
+      "navOriginal": 83.16,
+      "pco": -46.3,
+      "profitForYear": -46.3
+    },
+    {
+      "year": 2023,
+      "epsBasic": -5.94,
+      "nav": 76.97,
+      "profit": -103.37,
+      "comprehensive": 1652.87,
+      "oci": 1756.24,
+      "epsContBasicOriginal": -5.94,
+      "navOriginal": 76.97,
+      "pco": -103.37,
+      "profitForYear": -103.37
+    },
+    {
+      "year": 2024,
+      "epsBasic": -6.92,
+      "nav": 70.06,
+      "profit": -120.56,
+      "comprehensive": -120.56,
+      "oci": 0,
+      "epsContBasicOriginal": -6.92,
+      "navOriginal": 70.06,
+      "pco": -120.56,
+      "profitForYear": -120.56
+    },
+    {
+      "year": 2025,
+      "epsBasic": -5.34,
+      "nav": 64.73,
+      "profit": -92.92,
+      "comprehensive": -92.92,
+      "oci": 0,
+      "epsContBasicOriginal": -5.34,
+      "navOriginal": 64.73,
+      "pco": -92.92,
+      "profitForYear": -92.92
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 2,
+        "government": 51,
+        "institution": 14.18,
+        "foreign": 0,
+        "public": 32.82
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 2,
+        "government": 51,
+        "institution": 14.36,
+        "foreign": 0,
+        "public": 32.64
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 2,
+        "government": 51,
+        "institution": 14.83,
+        "foreign": 0,
+        "public": 32.17
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 47.8,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 17410900,
+      "week52_low": 30,
+      "week52_high": 84.7
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": -1.5
+      },
+      {
+        "year": 2019,
+        "eps": -6.21
+      },
+      {
+        "year": 2020,
+        "eps": -7.21
+      },
+      {
+        "year": 2021,
+        "eps": -6.66
+      },
+      {
+        "year": 2022,
+        "eps": -2.66
+      },
+      {
+        "year": 2023,
+        "eps": -5.94
+      },
+      {
+        "year": 2024,
+        "eps": -6.92
+      },
+      {
+        "year": 2025,
+        "eps": -5.34
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 118.5
+      },
+      {
+        "year": 2019,
+        "nav": 99.65
+      },
+      {
+        "year": 2020,
+        "nav": 92.44
+      },
+      {
+        "year": 2021,
+        "nav": 85.82
+      },
+      {
+        "year": 2022,
+        "nav": 83.16
+      },
+      {
+        "year": 2023,
+        "nav": 76.97
+      },
+      {
+        "year": 2024,
+        "nav": 70.06
+      },
+      {
+        "year": 2025,
+        "nav": 64.73
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": -23.8
+      },
+      {
+        "year": 2019,
+        "profit_mn": -108.2
+      },
+      {
+        "year": 2020,
+        "profit_mn": -125.47
+      },
+      {
+        "year": 2021,
+        "profit_mn": -115.92
+      },
+      {
+        "year": 2022,
+        "profit_mn": -46.3
+      },
+      {
+        "year": 2023,
+        "profit_mn": -103.37
+      },
+      {
+        "year": 2024,
+        "profit_mn": -120.56
+      },
+      {
+        "year": 2025,
+        "profit_mn": -92.92
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/USMANIAGL",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

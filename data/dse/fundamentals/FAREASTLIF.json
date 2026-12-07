@@ -1,0 +1,211 @@
+{
+  "code": "FAREASTLIF",
+  "name": "Fareast Islami Life Insurance Co. Ltd.",
+  "sector": "Insurance",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2005,
+  "isin": "BD0725FILCL9",
+  "scrip_code": 25725,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 747427510,
+  "authorized_capital": 1000,
+  "shares_outstanding": 74742751,
+  "market_cap": 1225781116.3999999,
+  "free_float_pct": 81.377262926809,
+  "year_end": "December",
+  "agm_date": "25-05-2025",
+  "website": "www.fareastislamilife.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 16.2,
+    "prev_close": 16.4,
+    "open": 16.8,
+    "high": 16.8,
+    "low": 16.1,
+    "as_of_date": "2026-12-06",
+    "week52_low": 15.7,
+    "week52_high": 26.6,
+    "pe": 0,
+    "eps": 0,
+    "nav": 0,
+    "dividend_yield": 0,
+    "volume": 17086,
+    "trades": 59
+  },
+  "annual_financials": [
+    {
+      "year": 2013,
+      "dividendPct": "40.00"
+    },
+    {
+      "year": 2014,
+      "dividendPct": "35.00, 10%B",
+      "dividendYield": 4.66
+    },
+    {
+      "year": 2015,
+      "dividendPct": "39.00",
+      "dividendYield": 6.24
+    },
+    {
+      "year": 2016,
+      "dividendPct": "15.00, 20%B",
+      "dividendYield": 2.22
+    },
+    {
+      "year": 2017,
+      "dividendPct": "25.00",
+      "dividendYield": 3.5
+    },
+    {
+      "year": 2018,
+      "dividendPct": "20.00",
+      "dividendYield": 3.16
+    },
+    {
+      "year": 2019,
+      "dividendPct": "10.00",
+      "dividendYield": 2.02
+    },
+    {
+      "year": 2020
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2016,
+      "cash_pct": 15,
+      "stock_pct": 20,
+      "yield_pct": 2.22,
+      "rights": ""
+    },
+    {
+      "year": 2017,
+      "cash_pct": 25,
+      "stock_pct": 0,
+      "yield_pct": 3.5,
+      "rights": ""
+    },
+    {
+      "year": 2018,
+      "cash_pct": 20,
+      "stock_pct": 0,
+      "yield_pct": 3.16,
+      "rights": ""
+    },
+    {
+      "year": 2019,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 2.02,
+      "rights": ""
+    },
+    {
+      "year": 2020,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2020 (year ended)",
+      "pattern": {
+        "sponsor": 32.56,
+        "government": 0,
+        "institution": 41.021,
+        "foreign": 1.118,
+        "public": 25.301
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 18.06,
+        "government": 0,
+        "institution": 42.78,
+        "foreign": 0,
+        "public": 39.16
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 18.06,
+        "government": 0,
+        "institution": 42.65,
+        "foreign": 0,
+        "public": 39.29
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 16.2,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 74742751,
+      "week52_low": 15.7,
+      "week52_high": 26.6
+    },
+    "annual_eps": [],
+    "annual_nav": [],
+    "annual_profit_mn": [],
+    "dividends": [
+      {
+        "year": 2016,
+        "cash_pct": 15,
+        "stock_pct": 20,
+        "yield_pct": 2.22,
+        "rights": ""
+      },
+      {
+        "year": 2017,
+        "cash_pct": 25,
+        "stock_pct": 0,
+        "yield_pct": 3.5,
+        "rights": ""
+      },
+      {
+        "year": 2018,
+        "cash_pct": 20,
+        "stock_pct": 0,
+        "yield_pct": 3.16,
+        "rights": ""
+      },
+      {
+        "year": 2019,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 2.02,
+        "rights": ""
+      },
+      {
+        "year": 2020,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/FAREASTLIF",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

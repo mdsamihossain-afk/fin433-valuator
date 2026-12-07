@@ -1,0 +1,301 @@
+{
+  "code": "SONALILIFE",
+  "name": "Sonali Life Insurance PLC",
+  "sector": "Insurance",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2021,
+  "isin": "BD0751SLICL8",
+  "scrip_code": 25751,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 475000000,
+  "authorized_capital": 1000,
+  "shares_outstanding": 47500000,
+  "market_cap": 3714500000,
+  "free_float_pct": 37.505395789474,
+  "year_end": "December",
+  "agm_date": "27-08-2026",
+  "website": "www.sonalilife.com",
+  "financial_statements_url": "https://sonalilife.com/Financials.html",
+  "market_snapshot": {
+    "price": 76,
+    "prev_close": 78.2,
+    "open": 78,
+    "high": 80,
+    "low": 75,
+    "as_of_date": "2026-12-06",
+    "week52_low": 55,
+    "week52_high": 109.5,
+    "pe": 46.913580246913575,
+    "eps": 1.62,
+    "nav": 32.15,
+    "dividend_yield": 2.47,
+    "volume": 196239,
+    "trades": 701
+  },
+  "annual_financials": [
+    {
+      "year": 2019
+    },
+    {
+      "year": 2020,
+      "dividendPct": "10.00"
+    },
+    {
+      "year": 2021,
+      "epsBasic": 1.61,
+      "nav": 30.37,
+      "profit": 76.63,
+      "pe": 39.25,
+      "comprehensive": 76.63,
+      "oci": 0,
+      "epsContBasicOriginal": 1.61,
+      "navOriginal": 30.37,
+      "pco": 76.63,
+      "profitForYear": 76.63,
+      "peContBasicOriginal": 39.25,
+      "dividendPct": "15.00",
+      "dividendYield": 2.37
+    },
+    {
+      "year": 2022,
+      "dividendPct": "20.00",
+      "dividendYield": 3.36
+    },
+    {
+      "year": 2023,
+      "epsBasic": 1.49,
+      "nav": 35.6,
+      "profit": 70.87,
+      "pe": 54.3,
+      "comprehensive": 70.87,
+      "oci": 0,
+      "epsContBasicOriginal": 1.49,
+      "navOriginal": 35.6,
+      "pco": 70.87,
+      "profitForYear": 70.87,
+      "peContBasicOriginal": 54.3,
+      "dividendPct": "10.00",
+      "dividendYield": 1.24
+    },
+    {
+      "year": 2024,
+      "epsBasic": 1.73,
+      "nav": 39.64,
+      "profit": 82.39,
+      "pe": 27.96,
+      "comprehensive": 82.39,
+      "oci": 0,
+      "epsContBasicOriginal": 1.73,
+      "navOriginal": 39.64,
+      "pco": 82.39,
+      "profitForYear": 82.39,
+      "peContBasicOriginal": 27.96,
+      "dividendPct": "15.00",
+      "dividendYield": 3.09
+    },
+    {
+      "year": 2025,
+      "epsBasic": 1.62,
+      "nav": 32.15,
+      "profit": 76.95,
+      "pe": 37.53,
+      "comprehensive": 76.95,
+      "oci": 0,
+      "epsContBasicOriginal": 1.62,
+      "navOriginal": 32.15,
+      "pco": 76.95,
+      "profitForYear": 76.95,
+      "peContBasicOriginal": 37.53,
+      "dividendPct": "15.00",
+      "dividendYield": 2.47
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 15,
+      "stock_pct": 0,
+      "yield_pct": 2.37,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 20,
+      "stock_pct": 0,
+      "yield_pct": 3.36,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 1.24,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 15,
+      "stock_pct": 0,
+      "yield_pct": 3.09,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 15,
+      "stock_pct": 0,
+      "yield_pct": 2.47,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 54.85,
+        "government": 0,
+        "institution": 5.7,
+        "foreign": 0,
+        "public": 39.45
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 54.85,
+        "government": 0,
+        "institution": 3.49,
+        "foreign": 0,
+        "public": 41.66
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 54.85,
+        "government": 0,
+        "institution": 3.46,
+        "foreign": 0,
+        "public": 41.69
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 76,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 47500000,
+      "week52_low": 55,
+      "week52_high": 109.5
+    },
+    "annual_eps": [
+      {
+        "year": 2021,
+        "eps": 1.61
+      },
+      {
+        "year": 2023,
+        "eps": 1.49
+      },
+      {
+        "year": 2024,
+        "eps": 1.73
+      },
+      {
+        "year": 2025,
+        "eps": 1.62
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2021,
+        "nav": 30.37
+      },
+      {
+        "year": 2023,
+        "nav": 35.6
+      },
+      {
+        "year": 2024,
+        "nav": 39.64
+      },
+      {
+        "year": 2025,
+        "nav": 32.15
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2021,
+        "profit_mn": 76.63
+      },
+      {
+        "year": 2023,
+        "profit_mn": 70.87
+      },
+      {
+        "year": 2024,
+        "profit_mn": 82.39
+      },
+      {
+        "year": 2025,
+        "profit_mn": 76.95
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 15,
+        "stock_pct": 0,
+        "yield_pct": 2.37,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 20,
+        "stock_pct": 0,
+        "yield_pct": 3.36,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 1.24,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 15,
+        "stock_pct": 0,
+        "yield_pct": 3.09,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 15,
+        "stock_pct": 0,
+        "yield_pct": 2.47,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/SONALILIFE",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

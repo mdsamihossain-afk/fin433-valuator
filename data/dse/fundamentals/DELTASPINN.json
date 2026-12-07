@@ -1,0 +1,398 @@
+{
+  "code": "DELTASPINN",
+  "name": "Delta Spinners Ltd.",
+  "sector": "Textile",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1995,
+  "isin": "BD0427DLSP06",
+  "scrip_code": 17427,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1664819640,
+  "authorized_capital": 1750,
+  "shares_outstanding": 166481964,
+  "market_cap": 1198670140.8,
+  "free_float_pct": 79.4014960083,
+  "year_end": "June",
+  "agm_date": "30/12/2017",
+  "website": "www.delta-spinners.com.",
+  "financial_statements_url": "https://www.delta-spinners.com/Financial%20Facts.html",
+  "market_snapshot": {
+    "price": 7.2,
+    "prev_close": 7.2,
+    "open": 7.1,
+    "high": 7.3,
+    "low": 7.1,
+    "as_of_date": "2026-12-06",
+    "week52_low": 4.4,
+    "week52_high": 8.2,
+    "pe": 24.827586206896555,
+    "eps": 0.29,
+    "nav": 14.41,
+    "dividend_yield": 0,
+    "volume": 503123,
+    "trades": 127
+  },
+  "annual_financials": [
+    {
+      "year": 2010,
+      "epsBasic": 1.04,
+      "nav": 23.29,
+      "profit": 31.66,
+      "pe": 44.14,
+      "epsContBasicOriginal": 1.04,
+      "navOriginal": 23.29,
+      "pco": 31.66,
+      "profitForYear": 31.66,
+      "peContBasicOriginal": 44.14,
+      "peContBasicRestated": 44.14,
+      "dividendPct": "10.00",
+      "dividendYield": 2.19
+    },
+    {
+      "year": 2011,
+      "epsBasic": 1.38,
+      "nav": 21.61,
+      "profit": 42.27,
+      "pe": 33.54,
+      "epsContBasicOriginal": 1.38,
+      "navOriginal": 21.61,
+      "pco": 42.27,
+      "profitForYear": 42.27,
+      "peContBasicOriginal": 33.54,
+      "peContBasicRestated": 33.54,
+      "dividendPct": "10.00",
+      "dividendYield": 2.16
+    },
+    {
+      "year": 2012,
+      "epsBasic": 3.06,
+      "nav": 38.68,
+      "profit": 93.53,
+      "pe": 13.63,
+      "epsContBasicOriginal": 3.06,
+      "epsContBasicRestated": 2.04,
+      "navOriginal": 38.68,
+      "navRestated": 25.79,
+      "pco": 93.53,
+      "profitForYear": 93.53,
+      "peContBasicOriginal": 13.63,
+      "peContBasicRestated": 13.63,
+      "dividendPct": "50%B"
+    },
+    {
+      "year": 2013,
+      "epsBasic": 1.04,
+      "nav": 26.84,
+      "profit": 47.89,
+      "pe": 31.73,
+      "epsContBasicOriginal": 1.04,
+      "navOriginal": 26.84,
+      "pco": 47.89,
+      "profitForYear": 47.89,
+      "peContBasicOriginal": 31.73,
+      "peContBasicRestated": 31.73,
+      "dividendPct": "10.00",
+      "dividendYield": 3.03
+    },
+    {
+      "year": 2014,
+      "epsBasic": 1.41,
+      "nav": 27.2,
+      "profit": 65,
+      "pe": 13.62,
+      "epsContBasicOriginal": 1.41,
+      "navOriginal": 27.2,
+      "pco": 65,
+      "profitForYear": 65,
+      "peContBasicOriginal": 13.62,
+      "peContBasicRestated": 13.62,
+      "dividendPct": "10.00",
+      "dividendYield": 5.21
+    },
+    {
+      "year": 2015,
+      "epsBasic": 0.58,
+      "nav": 15.89,
+      "profit": 72.06,
+      "pe": 20.52,
+      "comprehensive": 72.06,
+      "oci": 0,
+      "epsContBasicOriginal": 0.58,
+      "navOriginal": 15.89,
+      "pco": 72.06,
+      "profitForYear": 72.06,
+      "peContBasicOriginal": 20.52,
+      "dividendPct": "5.00",
+      "dividendYield": 4.2
+    },
+    {
+      "year": 2016,
+      "epsBasic": 0.34,
+      "nav": 15.5,
+      "profit": 46.73,
+      "pe": 24.12,
+      "comprehensive": 46.73,
+      "oci": 0,
+      "epsContBasicOriginal": 0.34,
+      "epsContBasicRestated": 0.31,
+      "navOriginal": 15.5,
+      "navRestated": 14.09,
+      "pco": 46.73,
+      "profitForYear": 46.73,
+      "peContBasicOriginal": 24.12,
+      "peContBasicRestated": 26.45,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2017,
+      "epsBasic": 0.29,
+      "nav": 14.41,
+      "profit": 43.72,
+      "pe": 41.89,
+      "comprehensive": 43.72,
+      "oci": 0,
+      "epsContBasicOriginal": 0.29,
+      "navOriginal": 14.41,
+      "pco": 43.72,
+      "profitForYear": 43.72,
+      "peContBasicOriginal": 41.89,
+      "dividendPct": "10%B"
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2013,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 3.03,
+      "rights": ""
+    },
+    {
+      "year": 2014,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 5.21,
+      "rights": ""
+    },
+    {
+      "year": 2015,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 4.2,
+      "rights": ""
+    },
+    {
+      "year": 2016,
+      "cash_pct": 0,
+      "stock_pct": 10,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2017,
+      "cash_pct": 0,
+      "stock_pct": 10,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2017 (year ended)",
+      "pattern": {
+        "sponsor": 19,
+        "government": 0,
+        "institution": 14,
+        "foreign": 0,
+        "public": 67
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 20.6,
+        "government": 0,
+        "institution": 8.78,
+        "foreign": 0,
+        "public": 70.62
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 20.6,
+        "government": 0,
+        "institution": 6.72,
+        "foreign": 0,
+        "public": 72.68
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 7.2,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 166481964,
+      "week52_low": 4.4,
+      "week52_high": 8.2
+    },
+    "annual_eps": [
+      {
+        "year": 2010,
+        "eps": 1.04
+      },
+      {
+        "year": 2011,
+        "eps": 1.38
+      },
+      {
+        "year": 2012,
+        "eps": 3.06
+      },
+      {
+        "year": 2013,
+        "eps": 1.04
+      },
+      {
+        "year": 2014,
+        "eps": 1.41
+      },
+      {
+        "year": 2015,
+        "eps": 0.58
+      },
+      {
+        "year": 2016,
+        "eps": 0.34
+      },
+      {
+        "year": 2017,
+        "eps": 0.29
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2010,
+        "nav": 23.29
+      },
+      {
+        "year": 2011,
+        "nav": 21.61
+      },
+      {
+        "year": 2012,
+        "nav": 38.68
+      },
+      {
+        "year": 2013,
+        "nav": 26.84
+      },
+      {
+        "year": 2014,
+        "nav": 27.2
+      },
+      {
+        "year": 2015,
+        "nav": 15.89
+      },
+      {
+        "year": 2016,
+        "nav": 15.5
+      },
+      {
+        "year": 2017,
+        "nav": 14.41
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2010,
+        "profit_mn": 31.66
+      },
+      {
+        "year": 2011,
+        "profit_mn": 42.27
+      },
+      {
+        "year": 2012,
+        "profit_mn": 93.53
+      },
+      {
+        "year": 2013,
+        "profit_mn": 47.89
+      },
+      {
+        "year": 2014,
+        "profit_mn": 65
+      },
+      {
+        "year": 2015,
+        "profit_mn": 72.06
+      },
+      {
+        "year": 2016,
+        "profit_mn": 46.73
+      },
+      {
+        "year": 2017,
+        "profit_mn": 43.72
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2013,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 3.03,
+        "rights": ""
+      },
+      {
+        "year": 2014,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 5.21,
+        "rights": ""
+      },
+      {
+        "year": 2015,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 4.2,
+        "rights": ""
+      },
+      {
+        "year": 2016,
+        "cash_pct": 0,
+        "stock_pct": 10,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2017,
+        "cash_pct": 0,
+        "stock_pct": 10,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/DELTASPINN",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

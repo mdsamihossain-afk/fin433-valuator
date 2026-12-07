@@ -1,0 +1,391 @@
+{
+  "code": "FAMILYTEX",
+  "name": "Familytex (BD) Limited",
+  "sector": "Textile",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2013,
+  "isin": "BD0457FAMTX3",
+  "scrip_code": 17457,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 3541603880,
+  "authorized_capital": 4000,
+  "shares_outstanding": 354160388,
+  "market_cap": 708320776,
+  "free_float_pct": 95.987347687229,
+  "year_end": "June",
+  "agm_date": "24-12-2020",
+  "website": "www.familytexbd.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 2,
+    "prev_close": 2,
+    "open": 2,
+    "high": 2,
+    "low": 1.9,
+    "as_of_date": "2026-12-06",
+    "week52_low": 1,
+    "week52_high": 4.6,
+    "pe": 0,
+    "eps": -0.15,
+    "nav": 11.48,
+    "dividend_yield": 0,
+    "volume": 214207,
+    "trades": 84
+  },
+  "annual_financials": [
+    {
+      "year": 2012,
+      "epsBasic": 4.92,
+      "nav": 16.74,
+      "profit": 517.07,
+      "epsContBasicOriginal": 4.92,
+      "epsContBasicRestated": 3.72,
+      "navOriginal": 16.74,
+      "navRestated": 15.09,
+      "pco": 517.07,
+      "profitForYear": 517.07
+    },
+    {
+      "year": 2013,
+      "epsBasic": 7.26,
+      "nav": 21.72,
+      "profit": 921.82,
+      "pe": 17.55,
+      "epsContBasicOriginal": 7.26,
+      "epsContBasicRestated": 3.31,
+      "navOriginal": 21.72,
+      "navRestated": 10.86,
+      "pco": 921.82,
+      "profitForYear": 921.82,
+      "peContBasicOriginal": 17.55,
+      "peContBasicRestated": 17.55,
+      "dividendPct": "100%B"
+    },
+    {
+      "year": 2014,
+      "epsBasic": 3.28,
+      "nav": 14.14,
+      "profit": 911.99,
+      "pe": 6.68,
+      "comprehensive": 911.99,
+      "oci": 0,
+      "epsContBasicOriginal": 3.28,
+      "epsContBasicRestated": 2.98,
+      "navOriginal": 14.14,
+      "navRestated": 12.86,
+      "pco": 911.99,
+      "profitForYear": 911.99,
+      "peContBasicOriginal": 6.68,
+      "peContBasicRestated": 7.35,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2015.3,
+      "epsBasic": 0.82,
+      "nav": 13.68,
+      "profit": 252.29,
+      "pe": 10.61,
+      "comprehensive": 252.29,
+      "oci": 0,
+      "epsContBasicOriginal": 0.82,
+      "epsContBasicRestated": 0.79,
+      "navOriginal": 13.68,
+      "navRestated": 13.03,
+      "pco": 252.29,
+      "profitForYear": 252.29,
+      "peContBasicOriginal": 10.61,
+      "peContBasicRestated": 11.01,
+      "dividendPct": "5%B"
+    },
+    {
+      "year": 2017,
+      "epsBasic": -0.044,
+      "nav": 12.98,
+      "profit": -14.06,
+      "comprehensive": -14.06,
+      "oci": 0,
+      "epsContBasicOriginal": -0.044,
+      "epsContBasicRestated": -0.042,
+      "navOriginal": 12.98,
+      "navRestated": 12.37,
+      "pco": -14.06,
+      "profitForYear": -14.06,
+      "dividendPct": "5%B"
+    },
+    {
+      "year": 2018,
+      "epsBasic": -0.072,
+      "nav": 12.29,
+      "profit": -24.25,
+      "comprehensive": -24.25,
+      "oci": 0,
+      "epsContBasicOriginal": -0.072,
+      "epsContBasicRestated": -0.068,
+      "navOriginal": 12.29,
+      "navRestated": 11.71,
+      "pco": -24.25,
+      "profitForYear": -24.25,
+      "dividendPct": "5%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": -0.08,
+      "nav": 11.63,
+      "profit": -28.1,
+      "comprehensive": -28.1,
+      "oci": 0,
+      "epsContBasicOriginal": -0.08,
+      "navOriginal": 11.63,
+      "pco": -28.1,
+      "profitForYear": -28.1
+    },
+    {
+      "year": 2020,
+      "epsBasic": -0.15,
+      "nav": 11.48,
+      "profit": -53.31,
+      "comprehensive": -53.31,
+      "oci": 0,
+      "epsContBasicOriginal": -0.15,
+      "navOriginal": 11.48,
+      "pco": -53.31,
+      "profitForYear": -53.31
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2016,
+      "cash_pct": 0,
+      "stock_pct": 5,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2017,
+      "cash_pct": 0,
+      "stock_pct": 5,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2018,
+      "cash_pct": 0,
+      "stock_pct": 5,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2019,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2020,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2020 (year ended)",
+      "pattern": {
+        "sponsor": 4.02,
+        "government": 0,
+        "institution": 18.41,
+        "foreign": 0,
+        "public": 77.57
+      }
+    },
+    {
+      "date": "Jun 30, 2022",
+      "pattern": {
+        "sponsor": 4.02,
+        "government": 0,
+        "institution": 18.41,
+        "foreign": 0,
+        "public": 77.57
+      }
+    },
+    {
+      "date": "Jul 31, 2022",
+      "pattern": {
+        "sponsor": 4.02,
+        "government": 0,
+        "institution": 18.41,
+        "foreign": 0,
+        "public": 77.57
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 2,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 354160388,
+      "week52_low": 1,
+      "week52_high": 4.6
+    },
+    "annual_eps": [
+      {
+        "year": 2012,
+        "eps": 4.92
+      },
+      {
+        "year": 2013,
+        "eps": 7.26
+      },
+      {
+        "year": 2014,
+        "eps": 3.28
+      },
+      {
+        "year": 2015.3,
+        "eps": 0.82
+      },
+      {
+        "year": 2017,
+        "eps": -0.044
+      },
+      {
+        "year": 2018,
+        "eps": -0.072
+      },
+      {
+        "year": 2019,
+        "eps": -0.08
+      },
+      {
+        "year": 2020,
+        "eps": -0.15
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2012,
+        "nav": 16.74
+      },
+      {
+        "year": 2013,
+        "nav": 21.72
+      },
+      {
+        "year": 2014,
+        "nav": 14.14
+      },
+      {
+        "year": 2015.3,
+        "nav": 13.68
+      },
+      {
+        "year": 2017,
+        "nav": 12.98
+      },
+      {
+        "year": 2018,
+        "nav": 12.29
+      },
+      {
+        "year": 2019,
+        "nav": 11.63
+      },
+      {
+        "year": 2020,
+        "nav": 11.48
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2012,
+        "profit_mn": 517.07
+      },
+      {
+        "year": 2013,
+        "profit_mn": 921.82
+      },
+      {
+        "year": 2014,
+        "profit_mn": 911.99
+      },
+      {
+        "year": 2015.3,
+        "profit_mn": 252.29
+      },
+      {
+        "year": 2017,
+        "profit_mn": -14.06
+      },
+      {
+        "year": 2018,
+        "profit_mn": -24.25
+      },
+      {
+        "year": 2019,
+        "profit_mn": -28.1
+      },
+      {
+        "year": 2020,
+        "profit_mn": -53.31
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2016,
+        "cash_pct": 0,
+        "stock_pct": 5,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2017,
+        "cash_pct": 0,
+        "stock_pct": 5,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2018,
+        "cash_pct": 0,
+        "stock_pct": 5,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2019,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2020,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/FAMILYTEX",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

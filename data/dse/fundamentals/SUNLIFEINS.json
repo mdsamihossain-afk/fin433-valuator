@@ -1,0 +1,205 @@
+{
+  "code": "SUNLIFEINS",
+  "name": "Sunlife Insurance Company Limited",
+  "sector": "Insurance",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2013,
+  "isin": "BD0746SLIC00",
+  "scrip_code": 25746,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 357606900,
+  "authorized_capital": 500,
+  "shares_outstanding": 35760690,
+  "market_cap": 1580622498,
+  "free_float_pct": 57.84369373186,
+  "year_end": "December",
+  "agm_date": "03-09-2026",
+  "website": "https://sunlife.com.bd/",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 43.5,
+    "prev_close": 44.2,
+    "open": 44.2,
+    "high": 44.5,
+    "low": 43.4,
+    "as_of_date": "2026-12-06",
+    "week52_low": 43.4,
+    "week52_high": 86.8,
+    "pe": 0,
+    "eps": 0,
+    "nav": 0,
+    "dividend_yield": 0,
+    "volume": 304237,
+    "trades": 754
+  },
+  "annual_financials": [
+    {
+      "year": 2017,
+      "dividendPct": "2%B"
+    },
+    {
+      "year": 2019
+    },
+    {
+      "year": 2020,
+      "dividendPct": "1.00",
+      "dividendYield": 0.1
+    },
+    {
+      "year": 2021
+    },
+    {
+      "year": 2022
+    },
+    {
+      "year": 2023,
+      "dividendPct": "0.50",
+      "dividendYield": 0.09
+    },
+    {
+      "year": 2024,
+      "dividendPct": "0.10",
+      "dividendYield": 0.02
+    },
+    {
+      "year": 2025
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0.5,
+      "stock_pct": 0,
+      "yield_pct": 0.09,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0.1,
+      "stock_pct": 0,
+      "yield_pct": 0.02,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 35.66,
+        "government": 0,
+        "institution": 9.72,
+        "foreign": 0,
+        "public": 54.62
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 35.66,
+        "government": 0,
+        "institution": 11.38,
+        "foreign": 0,
+        "public": 52.96
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 35.66,
+        "government": 0,
+        "institution": 11.63,
+        "foreign": 0,
+        "public": 52.71
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 43.5,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 35760690,
+      "week52_low": 43.4,
+      "week52_high": 86.8
+    },
+    "annual_eps": [],
+    "annual_nav": [],
+    "annual_profit_mn": [],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0.5,
+        "stock_pct": 0,
+        "yield_pct": 0.09,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0.1,
+        "stock_pct": 0,
+        "yield_pct": 0.02,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/SUNLIFEINS",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

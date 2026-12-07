@@ -12,6 +12,8 @@ from fin433_valuator import __version__
 from fin433_valuator.engine import run_valuation
 from fin433_valuator.excel_export import export_workbook
 from fin433_valuator.ingest import load_upload_pack
+from fin433_valuator.dse_backfill import backfill_amarstock
+from fin433_valuator.dse_collect import DseClient, collect_dse, parse_code_list
 from fin433_valuator.us_workflow import build_us_fixture
 from fin433_valuator.validate import validate_pack
 
@@ -75,6 +77,72 @@ def cmd_fetch_us(args: argparse.Namespace) -> int:
     for note in result.notes:
         print(f"  note={note}")
     print(f"  next: fin433-valuator validate --uploads {result.fixture_dir}")
+    return 0
+
+
+def cmd_fetch_dse(args: argparse.Namespace) -> int:
+    if args.prices_only and args.fundamentals_only:
+        print("error: choose at most one of --prices-only and --fundamentals-only", file=sys.stderr)
+        return 1
+    try:
+        sleep_s = float(args.sleep)
+        max_age = int(args.fundamentals_max_age_days)
+        workers = int(args.workers)
+    except ValueError:
+        print("error: --sleep, --workers, and --fundamentals-max-age-days must be numeric", file=sys.stderr)
+        return 1
+    if sleep_s < 0 or workers < 1 or max_age < 0:
+        print("error: --sleep must be >= 0, --workers >= 1, and max age >= 0", file=sys.stderr)
+        return 1
+
+    if args.backfill_amarstock:
+        try:
+            stats = backfill_amarstock(
+                Path(args.out),
+                start=args.backfill_from,
+                end=args.backfill_to,
+                sleep_s=sleep_s,
+                codes=parse_code_list(args.codes),
+            )
+        except Exception as exc:
+            print(f"error: Amarstock backfill failed: {exc}", file=sys.stderr)
+            return 1
+        print("AMARSTOCK BACKFILL")
+        print(f"  earliest={stats.get('earliest')} rows={stats.get('rows')} added={stats.get('added_rows')}")
+        print(f"  sessions={stats.get('sessions')} failed_days={len(stats.get('failed_days') or [])}")
+        return 0
+
+    client = DseClient(sleep_s=sleep_s, timeout=float(args.timeout))
+    try:
+        result = collect_dse(
+            Path(args.out),
+            client=client,
+            codes=parse_code_list(args.codes),
+            include_prices=not args.fundamentals_only,
+            include_fundamentals=not args.prices_only,
+            refresh_fundamentals=args.refresh_fundamentals,
+            fundamentals_max_age_days=max_age,
+            limit=int(args.limit or 0),
+            workers=workers,
+        )
+    except Exception as exc:
+        print(f"error: DSE collect failed: {exc}", file=sys.stderr)
+        return 1
+
+    prices = result.summary.get("prices", {})
+    fundamentals = result.summary.get("fundamentals", {})
+    print("DSE DATASET")
+    print(f"  dir={result.out_dir}")
+    print(f"  companies={result.summary.get('companies_listed')}")
+    print(f"  price_rows={prices.get('rows')} earliest={prices.get('earliest')} latest={prices.get('latest')}")
+    print(f"  median_symbol_start={prices.get('median_symbol_start')}")
+    print(f"  fundamentals={fundamentals.get('symbols')}")
+    print(f"  failures={len(result.failures)}")
+    if result.failures:
+        for item in result.failures[:15]:
+            print(f"  fail {item['stage']} {item['code']}: {item['error']}")
+        if len(result.failures) > 15:
+            print(f"  ... {len(result.failures) - 15} more in collection.json")
     return 0
 
 
@@ -173,7 +241,7 @@ def cmd_run(args: argparse.Namespace) -> int:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="fin433-valuator",
-        description="DSE-first, upload-only FIN433 valuation CLI + Excel exporter",
+        description="DSE-first FIN433 valuation CLI, Excel exporter, and DSE market-data collector",
     )
     parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -211,6 +279,77 @@ def build_parser() -> argparse.ArgumentParser:
         help="Fail instead of writing demo fixture when network/data fetch fails",
     )
     p_fetch.set_defaults(func=cmd_fetch_us)
+
+    p_dse = sub.add_parser(
+        "fetch-dse",
+        help="Collect DSE listed-universe prices and fundamentals (no valuation)",
+    )
+    p_dse.add_argument(
+        "--out",
+        default="data/dse",
+        help="Output directory (default: data/dse)",
+    )
+    p_dse.add_argument(
+        "--codes",
+        default="",
+        help="Comma-separated trading codes (default: every listed instrument)",
+    )
+    p_dse.add_argument(
+        "--prices-only",
+        action="store_true",
+        help="Update day-end prices only; keep existing fundamentals",
+    )
+    p_dse.add_argument(
+        "--fundamentals-only",
+        action="store_true",
+        help="Update company fundamentals only; keep existing price files",
+    )
+    p_dse.add_argument(
+        "--refresh-fundamentals",
+        action="store_true",
+        help="Re-download company pages even if they are still inside the freshness window",
+    )
+    p_dse.add_argument(
+        "--fundamentals-max-age-days",
+        default="7",
+        help="Reuse company-page files newer than this many days (default: 7)",
+    )
+    p_dse.add_argument(
+        "--sleep",
+        default="0.4",
+        help="Minimum seconds between HTTP requests (default: 0.4)",
+    )
+    p_dse.add_argument(
+        "--workers",
+        default="2",
+        help="Concurrent requests sharing the rate limit (default: 2)",
+    )
+    p_dse.add_argument(
+        "--timeout",
+        default="40",
+        help="Per-request timeout in seconds (default: 40)",
+    )
+    p_dse.add_argument(
+        "--limit",
+        default="0",
+        help="Fetch at most N symbols after sorting (0 = all). For smoke tests.",
+    )
+    p_dse.add_argument(
+        "--backfill-amarstock",
+        action="store_true",
+        help="Merge unadjusted Amarstock EOD sessions from 1999-01-03 through 2024-12-07",
+    )
+    p_dse.add_argument(
+        "--backfill-from",
+        default="1999-01-03",
+        help="First Amarstock session to request (default: 1999-01-03, the archive start)",
+    )
+    p_dse.add_argument(
+        "--backfill-to",
+        default="2024-12-07",
+        help="Last Amarstock session to request (default: 2024-12-07, the day before the DSE archive)",
+    )
+    p_dse.set_defaults(func=cmd_fetch_dse)
 
     p_val = sub.add_parser("validate", help="Validate an upload pack")
     p_val.add_argument(

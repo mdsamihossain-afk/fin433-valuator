@@ -1,0 +1,373 @@
+{
+  "code": "ALLTEX",
+  "name": "Alltex Industries Ltd.",
+  "sector": "Textile",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1996,
+  "isin": "BD0440ALTEX4",
+  "scrip_code": 17440,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 559680000,
+  "authorized_capital": 1000,
+  "shares_outstanding": 55968000,
+  "market_cap": 1695830400,
+  "free_float_pct": 63.750714694111,
+  "year_end": "June",
+  "agm_date": "18-06-2026",
+  "website": "www.alltexbd.com",
+  "financial_statements_url": "www.alltexbd.com",
+  "market_snapshot": {
+    "price": 29.8,
+    "prev_close": 30.3,
+    "open": 29.8,
+    "high": 31.5,
+    "low": 29.8,
+    "as_of_date": "2026-12-06",
+    "week52_low": 12.7,
+    "week52_high": 31.6,
+    "pe": 0,
+    "eps": -0.18,
+    "nav": 24.77,
+    "dividend_yield": 0,
+    "volume": 313622,
+    "trades": 270
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": -7.97,
+      "nav": 18.14,
+      "profit": -446.19,
+      "comprehensive": -446.19,
+      "oci": 0,
+      "epsContBasicOriginal": -7.97,
+      "navOriginal": 18.14,
+      "pco": -446.19,
+      "profitForYear": -446.19
+    },
+    {
+      "year": 2019,
+      "epsBasic": -6.09,
+      "nav": 12.05,
+      "profit": -340.63,
+      "comprehensive": -340.63,
+      "oci": 0,
+      "epsContBasicOriginal": -6.09,
+      "navOriginal": 12.05,
+      "pco": -340.63,
+      "profitForYear": -340.63
+    },
+    {
+      "year": 2020,
+      "epsBasic": -5.47,
+      "nav": 15.78,
+      "profit": -306.38,
+      "comprehensive": -306.38,
+      "oci": 0,
+      "epsContBasicOriginal": -5.47,
+      "navOriginal": 15.78,
+      "pco": -306.38,
+      "profitForYear": -306.38
+    },
+    {
+      "year": 2021,
+      "epsBasic": -5.08,
+      "nav": 5.87,
+      "profit": -284.26,
+      "comprehensive": -284.26,
+      "oci": 0,
+      "epsContBasicOriginal": -5.08,
+      "navOriginal": 5.87,
+      "pco": -284.26,
+      "profitForYear": -284.26
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.2,
+      "nav": 8.75,
+      "profit": 11.05,
+      "pe": 127.62,
+      "comprehensive": 164.99,
+      "oci": 153.94,
+      "epsContBasicOriginal": 0.2,
+      "navOriginal": 8.75,
+      "pco": 11.05,
+      "profitForYear": 11.05,
+      "peContBasicOriginal": 127.62,
+      "dividendPct": "1.00",
+      "dividendYield": 0.4
+    },
+    {
+      "year": 2023,
+      "epsBasic": -2.7,
+      "nav": 5.5,
+      "profit": -151.02,
+      "comprehensive": -151.02,
+      "oci": 0,
+      "epsContBasicOriginal": -2.7,
+      "navOriginal": 5.5,
+      "pco": -151.02,
+      "profitForYear": -151.02
+    },
+    {
+      "year": 2024,
+      "epsBasic": -0.01,
+      "nav": 19.92,
+      "profit": -0.81,
+      "comprehensive": -0.81,
+      "oci": 0,
+      "epsContBasicOriginal": -0.01,
+      "navOriginal": 19.92,
+      "pco": -0.81,
+      "profitForYear": -0.81
+    },
+    {
+      "year": 2025,
+      "epsBasic": -0.18,
+      "nav": 24.77,
+      "profit": -10.19,
+      "comprehensive": -10.19,
+      "oci": 0,
+      "epsContBasicOriginal": -0.18,
+      "navOriginal": 24.77,
+      "pco": -10.19,
+      "profitForYear": -10.19
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 0.4,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 38.35,
+        "government": 0,
+        "institution": 8.47,
+        "foreign": 0,
+        "public": 53.18
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 36.25,
+        "government": 0,
+        "institution": 17.68,
+        "foreign": 0,
+        "public": 46.07
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 36.25,
+        "government": 0,
+        "institution": 18.1,
+        "foreign": 0,
+        "public": 45.65
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 29.8,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 55968000,
+      "week52_low": 12.7,
+      "week52_high": 31.6
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": -7.97
+      },
+      {
+        "year": 2019,
+        "eps": -6.09
+      },
+      {
+        "year": 2020,
+        "eps": -5.47
+      },
+      {
+        "year": 2021,
+        "eps": -5.08
+      },
+      {
+        "year": 2022,
+        "eps": 0.2
+      },
+      {
+        "year": 2023,
+        "eps": -2.7
+      },
+      {
+        "year": 2024,
+        "eps": -0.01
+      },
+      {
+        "year": 2025,
+        "eps": -0.18
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 18.14
+      },
+      {
+        "year": 2019,
+        "nav": 12.05
+      },
+      {
+        "year": 2020,
+        "nav": 15.78
+      },
+      {
+        "year": 2021,
+        "nav": 5.87
+      },
+      {
+        "year": 2022,
+        "nav": 8.75
+      },
+      {
+        "year": 2023,
+        "nav": 5.5
+      },
+      {
+        "year": 2024,
+        "nav": 19.92
+      },
+      {
+        "year": 2025,
+        "nav": 24.77
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": -446.19
+      },
+      {
+        "year": 2019,
+        "profit_mn": -340.63
+      },
+      {
+        "year": 2020,
+        "profit_mn": -306.38
+      },
+      {
+        "year": 2021,
+        "profit_mn": -284.26
+      },
+      {
+        "year": 2022,
+        "profit_mn": 11.05
+      },
+      {
+        "year": 2023,
+        "profit_mn": -151.02
+      },
+      {
+        "year": 2024,
+        "profit_mn": -0.81
+      },
+      {
+        "year": 2025,
+        "profit_mn": -10.19
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 0.4,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/ALLTEX",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

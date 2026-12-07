@@ -1,0 +1,369 @@
+{
+  "code": "MEGCONMILK",
+  "name": "Meghna Condensed Milk Industries Ltd.",
+  "sector": "FoodAllied",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2001,
+  "isin": "BD0290MEGCO3",
+  "scrip_code": 14290,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 160000000,
+  "authorized_capital": 800,
+  "shares_outstanding": 16000000,
+  "market_cap": 520000000,
+  "free_float_pct": 62.590375,
+  "year_end": "June",
+  "agm_date": "24-12-2025",
+  "website": "http://www.meghnagroupbd.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 32.1,
+    "prev_close": 32.5,
+    "open": 31.5,
+    "high": 34.5,
+    "low": 31.5,
+    "as_of_date": "2026-12-06",
+    "week52_low": 12,
+    "week52_high": 51,
+    "pe": 0,
+    "eps": -10.05,
+    "nav": -16.15,
+    "dividend_yield": 0,
+    "volume": 28477,
+    "trades": 118
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": -7.89,
+      "nav": -44.08,
+      "profit": -126.3,
+      "comprehensive": -126.3,
+      "oci": 0,
+      "epsContBasicOriginal": -7.89,
+      "navOriginal": -44.08,
+      "pco": -126.3,
+      "profitForYear": -126.3
+    },
+    {
+      "year": 2019,
+      "epsBasic": -7.8,
+      "nav": -51.88,
+      "profit": -124.74,
+      "comprehensive": -124.74,
+      "oci": 0,
+      "epsContBasicOriginal": -7.8,
+      "navOriginal": -51.88,
+      "pco": -124.74,
+      "profitForYear": -124.74
+    },
+    {
+      "year": 2020,
+      "epsBasic": -7.67,
+      "nav": -59.55,
+      "profit": -122.68,
+      "comprehensive": -122.68,
+      "oci": 0,
+      "epsContBasicOriginal": -7.67,
+      "navOriginal": -59.55,
+      "pco": -122.68,
+      "profitForYear": -122.68
+    },
+    {
+      "year": 2021,
+      "epsBasic": -8.26,
+      "nav": -67.81,
+      "profit": -132.18,
+      "comprehensive": -132.18,
+      "oci": 0,
+      "epsContBasicOriginal": -8.26,
+      "navOriginal": -67.81,
+      "pco": -132.18,
+      "profitForYear": -132.18
+    },
+    {
+      "year": 2022,
+      "epsBasic": -2.28,
+      "nav": -70.09,
+      "profit": -36.51,
+      "comprehensive": -36.51,
+      "oci": 0,
+      "epsContBasicOriginal": -2.28,
+      "navOriginal": -70.09,
+      "pco": -36.51,
+      "profitForYear": -36.51
+    },
+    {
+      "year": 2023,
+      "epsBasic": -2.13,
+      "nav": -72.22,
+      "profit": -34.04,
+      "comprehensive": -34.04,
+      "oci": 0,
+      "epsContBasicOriginal": -2.13,
+      "navOriginal": -72.22,
+      "pco": -34.04,
+      "profitForYear": -34.04
+    },
+    {
+      "year": 2024,
+      "epsBasic": -3.21,
+      "nav": -6.1,
+      "profit": -51.38,
+      "comprehensive": -51.38,
+      "oci": 0,
+      "epsContBasicOriginal": -3.21,
+      "navOriginal": -6.1,
+      "pco": -51.38,
+      "profitForYear": -51.38
+    },
+    {
+      "year": 2025,
+      "epsBasic": -10.05,
+      "nav": -16.15,
+      "profit": -160.74,
+      "comprehensive": -160.74,
+      "oci": 0,
+      "epsContBasicOriginal": -10.05,
+      "navOriginal": -16.15,
+      "pco": -160.74,
+      "profitForYear": -160.74
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 37.43,
+        "government": 0,
+        "institution": 6.75,
+        "foreign": 0,
+        "public": 55.82
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 37.43,
+        "government": 0,
+        "institution": 6.75,
+        "foreign": 0,
+        "public": 55.82
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 37.43,
+        "government": 0,
+        "institution": 6.75,
+        "foreign": 0,
+        "public": 55.82
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 32.1,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 16000000,
+      "week52_low": 12,
+      "week52_high": 51
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": -7.89
+      },
+      {
+        "year": 2019,
+        "eps": -7.8
+      },
+      {
+        "year": 2020,
+        "eps": -7.67
+      },
+      {
+        "year": 2021,
+        "eps": -8.26
+      },
+      {
+        "year": 2022,
+        "eps": -2.28
+      },
+      {
+        "year": 2023,
+        "eps": -2.13
+      },
+      {
+        "year": 2024,
+        "eps": -3.21
+      },
+      {
+        "year": 2025,
+        "eps": -10.05
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": -44.08
+      },
+      {
+        "year": 2019,
+        "nav": -51.88
+      },
+      {
+        "year": 2020,
+        "nav": -59.55
+      },
+      {
+        "year": 2021,
+        "nav": -67.81
+      },
+      {
+        "year": 2022,
+        "nav": -70.09
+      },
+      {
+        "year": 2023,
+        "nav": -72.22
+      },
+      {
+        "year": 2024,
+        "nav": -6.1
+      },
+      {
+        "year": 2025,
+        "nav": -16.15
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": -126.3
+      },
+      {
+        "year": 2019,
+        "profit_mn": -124.74
+      },
+      {
+        "year": 2020,
+        "profit_mn": -122.68
+      },
+      {
+        "year": 2021,
+        "profit_mn": -132.18
+      },
+      {
+        "year": 2022,
+        "profit_mn": -36.51
+      },
+      {
+        "year": 2023,
+        "profit_mn": -34.04
+      },
+      {
+        "year": 2024,
+        "profit_mn": -51.38
+      },
+      {
+        "year": 2025,
+        "profit_mn": -160.74
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/MEGCONMILK",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "code": "LHB",
+  "name": "LafargeHolcim Bangladesh PLC.",
+  "sector": "Cement",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2003,
+  "isin": "BD0643LSCL09",
+  "scrip_code": 21643,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 11613735000,
+  "authorized_capital": 14000,
+  "shares_outstanding": 1161373500,
+  "market_cap": 56791164150,
+  "free_float_pct": 37.338754500598,
+  "year_end": "December",
+  "agm_date": "13-05-2026",
+  "website": "www.lafargeholcim.com.bd",
+  "financial_statements_url": "https://www.lafargeholcim.com.bd/financial-reports",
+  "market_snapshot": {
+    "price": 48.9,
+    "prev_close": 48.9,
+    "open": 49,
+    "high": 49.4,
+    "low": 48.8,
+    "as_of_date": "2026-12-06",
+    "week52_low": 46.6,
+    "week52_high": 62.4,
+    "pe": 11.113636363636362,
+    "eps": 4.4,
+    "nav": 16.41,
+    "dividend_yield": 8.57,
+    "volume": 247742,
+    "trades": 667
+  },
+  "annual_financials": [
+    {
+      "year": 2024,
+      "epsBasic": 3.29,
+      "nav": 16.01,
+      "profit": 3819.31,
+      "pe": 16.39,
+      "comprehensive": 3819.31,
+      "oci": 0,
+      "epsContBasicOriginal": 3.29,
+      "navOriginal": 16.01,
+      "pco": 3819.31,
+      "profitForYear": 3819.31,
+      "peContBasicOriginal": 16.39,
+      "dividendPct": "38.00",
+      "dividendYield": 7.05
+    },
+    {
+      "year": 2025,
+      "epsBasic": 4.4,
+      "nav": 16.41,
+      "profit": 5108.44,
+      "pe": 10.62,
+      "comprehensive": 5108.44,
+      "oci": 0,
+      "epsContBasicOriginal": 4.4,
+      "navOriginal": 16.41,
+      "pco": 5108.44,
+      "profitForYear": 5108.44,
+      "peContBasicOriginal": 10.62,
+      "dividendPct": "40.00",
+      "dividendYield": 8.57
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 25,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 48,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 50,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 38,
+      "stock_pct": 0,
+      "yield_pct": 7.05,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 40,
+      "stock_pct": 0,
+      "yield_pct": 8.57,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 63.39,
+        "government": 0,
+        "institution": 22.35,
+        "foreign": 0.76,
+        "public": 13.5
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 62.66,
+        "government": 0,
+        "institution": 23.35,
+        "foreign": 0.72,
+        "public": 13.27
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 62.66,
+        "government": 0,
+        "institution": 22.93,
+        "foreign": 0.72,
+        "public": 13.69
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 48.9,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 1161373500,
+      "week52_low": 46.6,
+      "week52_high": 62.4
+    },
+    "annual_eps": [
+      {
+        "year": 2024,
+        "eps": 3.29
+      },
+      {
+        "year": 2025,
+        "eps": 4.4
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2024,
+        "nav": 16.01
+      },
+      {
+        "year": 2025,
+        "nav": 16.41
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2024,
+        "profit_mn": 3819.31
+      },
+      {
+        "year": 2025,
+        "profit_mn": 5108.44
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 25,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 48,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 50,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 38,
+        "stock_pct": 0,
+        "yield_pct": 7.05,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 40,
+        "stock_pct": 0,
+        "yield_pct": 8.57,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/LHB",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

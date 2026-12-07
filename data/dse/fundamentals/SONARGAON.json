@@ -1,0 +1,379 @@
+{
+  "code": "SONARGAON",
+  "name": "Sonargaon Textiles Ltd.",
+  "sector": "Textile",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1995,
+  "isin": "BD0430SGTEX7",
+  "scrip_code": 17430,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 264670560,
+  "authorized_capital": 500,
+  "shares_outstanding": 26467056,
+  "market_cap": 4308836716.8,
+  "free_float_pct": 55.550413313819,
+  "year_end": "June",
+  "agm_date": "29-12-2025",
+  "website": "https://sonargaontextiles.com",
+  "financial_statements_url": "https://sonargaontextiles.com",
+  "market_snapshot": {
+    "price": 157.4,
+    "prev_close": 162.8,
+    "open": 162,
+    "high": 164,
+    "low": 155.5,
+    "as_of_date": "2026-12-06",
+    "week52_low": 25.1,
+    "week52_high": 177.8,
+    "pe": 0,
+    "eps": -0.8,
+    "nav": 18.35,
+    "dividend_yield": 0,
+    "volume": 361231,
+    "trades": 1815
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": -0.57,
+      "nav": 28.51,
+      "profit": -14.98,
+      "comprehensive": -14.98,
+      "oci": 0,
+      "epsContBasicOriginal": -0.57,
+      "navOriginal": 28.51,
+      "pco": -14.98,
+      "profitForYear": -14.98
+    },
+    {
+      "year": 2019,
+      "epsBasic": 0.93,
+      "nav": 29.44,
+      "profit": 24.52,
+      "comprehensive": 24.52,
+      "oci": 0,
+      "epsContBasicOriginal": 0.93,
+      "navOriginal": 29.44,
+      "pco": 24.52,
+      "profitForYear": 24.52,
+      "dividendPct": "3.00",
+      "dividendYield": 0.94
+    },
+    {
+      "year": 2020,
+      "epsBasic": -3.72,
+      "nav": 24.43,
+      "profit": -98.56,
+      "comprehensive": -98.56,
+      "oci": 0,
+      "epsContBasicOriginal": -3.72,
+      "navOriginal": 24.43,
+      "pco": -98.56,
+      "profitForYear": -98.56
+    },
+    {
+      "year": 2021,
+      "epsBasic": -13.35,
+      "nav": 11.08,
+      "profit": -353.33,
+      "comprehensive": -353.33,
+      "oci": 0,
+      "epsContBasicOriginal": -13.35,
+      "navOriginal": 11.08,
+      "pco": -353.33,
+      "profitForYear": -353.33
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.33,
+      "nav": 11.41,
+      "profit": 8.83,
+      "pe": 138.44,
+      "comprehensive": 8.83,
+      "oci": 0,
+      "epsContBasicOriginal": 0.33,
+      "navOriginal": 11.41,
+      "pco": 8.83,
+      "profitForYear": 8.83,
+      "peContBasicOriginal": 138.44,
+      "dividendPct": "1.00",
+      "dividendYield": 0.22
+    },
+    {
+      "year": 2023,
+      "epsBasic": -0.23,
+      "nav": 19.04,
+      "profit": -6.21,
+      "comprehensive": -6.21,
+      "oci": 0,
+      "epsContBasicOriginal": -0.23,
+      "navOriginal": 19.04,
+      "pco": -6.21,
+      "profitForYear": -6.21
+    },
+    {
+      "year": 2024,
+      "epsBasic": 0.27,
+      "nav": 19.31,
+      "profit": 7.2,
+      "pe": 95.23,
+      "comprehensive": 7.2,
+      "oci": 0,
+      "epsContBasicOriginal": 0.27,
+      "navOriginal": 19.31,
+      "pco": 7.2,
+      "profitForYear": 7.2,
+      "peContBasicOriginal": 95.23,
+      "dividendPct": "1.00",
+      "dividendYield": 0.39
+    },
+    {
+      "year": 2025,
+      "epsBasic": -0.8,
+      "nav": 18.35,
+      "profit": -21.25,
+      "comprehensive": -21.25,
+      "oci": 0,
+      "epsContBasicOriginal": -0.8,
+      "navOriginal": 18.35,
+      "pco": -21.25,
+      "profitForYear": -21.25
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 0.22,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 0.39,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 44.45,
+        "government": 0,
+        "institution": 8.78,
+        "foreign": 0.29,
+        "public": 46.48
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 44.45,
+        "government": 0,
+        "institution": 21.46,
+        "foreign": 0,
+        "public": 34.09
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 44.45,
+        "government": 0,
+        "institution": 19.28,
+        "foreign": 0,
+        "public": 36.27
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 157.4,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 26467056,
+      "week52_low": 25.1,
+      "week52_high": 177.8
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": -0.57
+      },
+      {
+        "year": 2019,
+        "eps": 0.93
+      },
+      {
+        "year": 2020,
+        "eps": -3.72
+      },
+      {
+        "year": 2021,
+        "eps": -13.35
+      },
+      {
+        "year": 2022,
+        "eps": 0.33
+      },
+      {
+        "year": 2023,
+        "eps": -0.23
+      },
+      {
+        "year": 2024,
+        "eps": 0.27
+      },
+      {
+        "year": 2025,
+        "eps": -0.8
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 28.51
+      },
+      {
+        "year": 2019,
+        "nav": 29.44
+      },
+      {
+        "year": 2020,
+        "nav": 24.43
+      },
+      {
+        "year": 2021,
+        "nav": 11.08
+      },
+      {
+        "year": 2022,
+        "nav": 11.41
+      },
+      {
+        "year": 2023,
+        "nav": 19.04
+      },
+      {
+        "year": 2024,
+        "nav": 19.31
+      },
+      {
+        "year": 2025,
+        "nav": 18.35
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": -14.98
+      },
+      {
+        "year": 2019,
+        "profit_mn": 24.52
+      },
+      {
+        "year": 2020,
+        "profit_mn": -98.56
+      },
+      {
+        "year": 2021,
+        "profit_mn": -353.33
+      },
+      {
+        "year": 2022,
+        "profit_mn": 8.83
+      },
+      {
+        "year": 2023,
+        "profit_mn": -6.21
+      },
+      {
+        "year": 2024,
+        "profit_mn": 7.2
+      },
+      {
+        "year": 2025,
+        "profit_mn": -21.25
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 0.22,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 0.39,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/SONARGAON",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "code": "JHRML",
+  "name": "JMI Hospital Requisite Manufacturing Limited",
+  "sector": "PharmaChem",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2022,
+  "isin": "BD0644JHRML2",
+  "scrip_code": 99644,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1252941200,
+  "authorized_capital": 3000,
+  "shares_outstanding": 125294120,
+  "market_cap": 4911529504,
+  "free_float_pct": 47.611667650485,
+  "year_end": "June",
+  "agm_date": "22-01-2026",
+  "website": "www.jhrml-bd.com",
+  "financial_statements_url": "https://jhrml-bd.com/investor-category/report/auditor-s-report",
+  "market_snapshot": {
+    "price": 39.6,
+    "prev_close": 39.2,
+    "open": 39.7,
+    "high": 40,
+    "low": 39.2,
+    "as_of_date": "2026-12-06",
+    "week52_low": 36.4,
+    "week52_high": 58.2,
+    "pe": 21.29032258064516,
+    "eps": 1.86,
+    "nav": 35.14,
+    "dividend_yield": 1.07,
+    "volume": 112646,
+    "trades": 255
+  },
+  "annual_financials": [
+    {
+      "year": 2021,
+      "epsBasic": 2.5,
+      "nav": 31.49,
+      "profit": 225,
+      "comprehensive": 225.11,
+      "oci": 0.11,
+      "epsContBasicOriginal": 2.5,
+      "epsContDiluted": 1.8,
+      "navOriginal": 31.49,
+      "navDiluted": 28.61,
+      "pco": 225,
+      "profitForYear": 225
+    },
+    {
+      "year": 2022,
+      "epsBasic": 3.25,
+      "nav": 38.84,
+      "profit": 325.02,
+      "pe": 25.25,
+      "comprehensive": 324.95,
+      "oci": -0.07,
+      "epsContBasicOriginal": 3.25,
+      "navOriginal": 38.84,
+      "pco": 325.02,
+      "profitForYear": 325.02,
+      "peContBasicOriginal": 25.25,
+      "dividendPct": "12.50",
+      "dividendYield": 1.52
+    },
+    {
+      "year": 2023,
+      "epsBasic": 2.41,
+      "nav": 32.12,
+      "profit": 302.29,
+      "pe": 33.08,
+      "comprehensive": 302.35,
+      "oci": 0.06,
+      "epsContBasicOriginal": 2.41,
+      "navOriginal": 32.12,
+      "pco": 302.29,
+      "profitForYear": 302.29,
+      "peContBasicOriginal": 33.08,
+      "dividendPct": "5.00",
+      "dividendYield": 0.63
+    },
+    {
+      "year": 2024,
+      "epsBasic": 2.34,
+      "nav": 33.95,
+      "profit": 293.17,
+      "pe": 30.22,
+      "comprehensive": 293,
+      "oci": -0.17,
+      "epsContBasicOriginal": 2.34,
+      "navOriginal": 33.95,
+      "pco": 293.17,
+      "profitForYear": 293.17,
+      "peContBasicOriginal": 30.22,
+      "dividendPct": "10.00",
+      "dividendYield": 1.41
+    },
+    {
+      "year": 2025,
+      "epsBasic": 1.86,
+      "nav": 35.14,
+      "profit": 233.13,
+      "pe": 25.21,
+      "comprehensive": 233.21,
+      "oci": 0.08,
+      "epsContBasicOriginal": 1.86,
+      "navOriginal": 35.14,
+      "pco": 233.13,
+      "profitForYear": 233.13,
+      "peContBasicOriginal": 25.21,
+      "dividendPct": "5.00",
+      "dividendYield": 1.07
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 12.5,
+      "stock_pct": 0,
+      "yield_pct": 1.52,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 0.63,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 1.41,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 1.07,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 32.3,
+        "government": 0,
+        "institution": 43.81,
+        "foreign": 0,
+        "public": 23.89
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 32.3,
+        "government": 0,
+        "institution": 42.6,
+        "foreign": 0,
+        "public": 25.1
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 32.3,
+        "government": 0,
+        "institution": 42.72,
+        "foreign": 0,
+        "public": 24.98
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 39.6,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 125294120,
+      "week52_low": 36.4,
+      "week52_high": 58.2
+    },
+    "annual_eps": [
+      {
+        "year": 2021,
+        "eps": 2.5
+      },
+      {
+        "year": 2022,
+        "eps": 3.25
+      },
+      {
+        "year": 2023,
+        "eps": 2.41
+      },
+      {
+        "year": 2024,
+        "eps": 2.34
+      },
+      {
+        "year": 2025,
+        "eps": 1.86
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2021,
+        "nav": 31.49
+      },
+      {
+        "year": 2022,
+        "nav": 38.84
+      },
+      {
+        "year": 2023,
+        "nav": 32.12
+      },
+      {
+        "year": 2024,
+        "nav": 33.95
+      },
+      {
+        "year": 2025,
+        "nav": 35.14
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2021,
+        "profit_mn": 225
+      },
+      {
+        "year": 2022,
+        "profit_mn": 325.02
+      },
+      {
+        "year": 2023,
+        "profit_mn": 302.29
+      },
+      {
+        "year": 2024,
+        "profit_mn": 293.17
+      },
+      {
+        "year": 2025,
+        "profit_mn": 233.13
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 12.5,
+        "stock_pct": 0,
+        "yield_pct": 1.52,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 0.63,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 1.41,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 1.07,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/JHRML",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

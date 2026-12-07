@@ -1,0 +1,355 @@
+{
+  "code": "SANDHANINS",
+  "name": "Sandhani Life Insurance Company Ltd.",
+  "sector": "Insurance",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1996,
+  "isin": "BD0718SALI06",
+  "scrip_code": 25718,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1096986330,
+  "authorized_capital": 2000,
+  "shares_outstanding": 109698633,
+  "market_cap": 2391430199.4,
+  "free_float_pct": 68.325758444046,
+  "year_end": "December",
+  "agm_date": "29-09-2026",
+  "website": "https://sandhanilife.com",
+  "financial_statements_url": "https://sandhanilife.com/financial-indicator/annual-report-2021?pageId=57&pageName=Annual-Report-2021, https://sandhanilife.com/financial-indicator/hly-(un-audited)-2024?pageId=61&pageName=Hly-(Un-Aud",
+  "market_snapshot": {
+    "price": 21.8,
+    "prev_close": 21.8,
+    "open": 21.8,
+    "high": 22.2,
+    "low": 21.7,
+    "as_of_date": "2026-12-06",
+    "week52_low": 18.5,
+    "week52_high": 30.3,
+    "pe": 18.166666666666668,
+    "eps": 1.2,
+    "nav": 18,
+    "dividend_yield": 6.19,
+    "volume": 353079,
+    "trades": 323
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "dividendPct": "15.00",
+      "dividendYield": 5.79
+    },
+    {
+      "year": 2019,
+      "dividendPct": "12.00",
+      "dividendYield": 5.38
+    },
+    {
+      "year": 2020,
+      "epsBasic": 1.41,
+      "nav": 18.15,
+      "profit": 155.21,
+      "pe": 19.43,
+      "comprehensive": 155.21,
+      "oci": 0,
+      "epsContBasicOriginal": 1.41,
+      "navOriginal": 18.15,
+      "pco": 155.21,
+      "profitForYear": 155.21,
+      "peContBasicOriginal": 19.43,
+      "dividendPct": "12.00",
+      "dividendYield": 4.38
+    },
+    {
+      "year": 2021,
+      "epsBasic": 1.43,
+      "nav": 18.68,
+      "profit": 156.74,
+      "pe": 23.66,
+      "comprehensive": 156.74,
+      "oci": 0,
+      "epsContBasicOriginal": 1.43,
+      "navOriginal": 18.68,
+      "pco": 156.74,
+      "profitForYear": 156.74,
+      "peContBasicOriginal": 23.66,
+      "dividendPct": "12.00",
+      "dividendYield": 3.55
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.88,
+      "nav": 18.57,
+      "profit": 96.53,
+      "pe": 19.08,
+      "comprehensive": 96.53,
+      "oci": 0,
+      "epsContBasicOriginal": 0.88,
+      "navOriginal": 18.57,
+      "pco": 96.53,
+      "profitForYear": 96.53,
+      "peContBasicOriginal": 19.08,
+      "dividendPct": "12.00",
+      "dividendYield": 4.46
+    },
+    {
+      "year": 2023,
+      "epsBasic": 1.1,
+      "nav": 18.48,
+      "profit": 120.67,
+      "pe": 24.45,
+      "comprehensive": 120.67,
+      "oci": 0,
+      "epsContBasicOriginal": 1.1,
+      "navOriginal": 18.48,
+      "pco": 120.67,
+      "profitForYear": 120.67,
+      "peContBasicOriginal": 24.45,
+      "dividendPct": "12.00",
+      "dividendYield": 4.46
+    },
+    {
+      "year": 2024,
+      "epsBasic": 1.15,
+      "nav": 18.31,
+      "profit": 126.69,
+      "pe": 17.22,
+      "comprehensive": 126.69,
+      "oci": 0,
+      "epsContBasicOriginal": 1.15,
+      "navOriginal": 18.31,
+      "pco": 126.69,
+      "profitForYear": 126.69,
+      "peContBasicOriginal": 17.22,
+      "dividendPct": "12.00",
+      "dividendYield": 6.06
+    },
+    {
+      "year": 2025,
+      "epsBasic": 1.2,
+      "nav": 18,
+      "profit": 131.64,
+      "pe": 16.17,
+      "comprehensive": 131.64,
+      "oci": 0,
+      "epsContBasicOriginal": 1.2,
+      "navOriginal": 18,
+      "pco": 131.64,
+      "profitForYear": 131.64,
+      "peContBasicOriginal": 16.17,
+      "dividendPct": "12.00",
+      "dividendYield": 6.19
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 12,
+      "stock_pct": 0,
+      "yield_pct": 3.55,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 12,
+      "stock_pct": 0,
+      "yield_pct": 4.46,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 12,
+      "stock_pct": 0,
+      "yield_pct": 4.46,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 12,
+      "stock_pct": 0,
+      "yield_pct": 6.06,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 12,
+      "stock_pct": 0,
+      "yield_pct": 6.19,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 31.67,
+        "government": 0,
+        "institution": 14.21,
+        "foreign": 0,
+        "public": 54.12
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 31.67,
+        "government": 0,
+        "institution": 16.32,
+        "foreign": 0,
+        "public": 52.01
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 31.67,
+        "government": 0,
+        "institution": 15.99,
+        "foreign": 0,
+        "public": 52.34
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 21.8,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 109698633,
+      "week52_low": 18.5,
+      "week52_high": 30.3
+    },
+    "annual_eps": [
+      {
+        "year": 2020,
+        "eps": 1.41
+      },
+      {
+        "year": 2021,
+        "eps": 1.43
+      },
+      {
+        "year": 2022,
+        "eps": 0.88
+      },
+      {
+        "year": 2023,
+        "eps": 1.1
+      },
+      {
+        "year": 2024,
+        "eps": 1.15
+      },
+      {
+        "year": 2025,
+        "eps": 1.2
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2020,
+        "nav": 18.15
+      },
+      {
+        "year": 2021,
+        "nav": 18.68
+      },
+      {
+        "year": 2022,
+        "nav": 18.57
+      },
+      {
+        "year": 2023,
+        "nav": 18.48
+      },
+      {
+        "year": 2024,
+        "nav": 18.31
+      },
+      {
+        "year": 2025,
+        "nav": 18
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2020,
+        "profit_mn": 155.21
+      },
+      {
+        "year": 2021,
+        "profit_mn": 156.74
+      },
+      {
+        "year": 2022,
+        "profit_mn": 96.53
+      },
+      {
+        "year": 2023,
+        "profit_mn": 120.67
+      },
+      {
+        "year": 2024,
+        "profit_mn": 126.69
+      },
+      {
+        "year": 2025,
+        "profit_mn": 131.64
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 12,
+        "stock_pct": 0,
+        "yield_pct": 3.55,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 12,
+        "stock_pct": 0,
+        "yield_pct": 4.46,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 12,
+        "stock_pct": 0,
+        "yield_pct": 4.46,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 12,
+        "stock_pct": 0,
+        "yield_pct": 6.06,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 12,
+        "stock_pct": 0,
+        "yield_pct": 6.19,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/SANDHANINS",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

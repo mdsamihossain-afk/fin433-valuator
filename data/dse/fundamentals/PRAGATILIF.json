@@ -1,0 +1,221 @@
+{
+  "code": "PRAGATILIF",
+  "name": "Pragati Life Insurance PLC.",
+  "sector": "Insurance",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2006,
+  "isin": "BD0731PLI005",
+  "scrip_code": 25731,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 357998160,
+  "authorized_capital": 1000,
+  "shares_outstanding": 35799816,
+  "market_cap": 4875934939.2,
+  "free_float_pct": 55.437846384462,
+  "year_end": "December",
+  "agm_date": "13-08-2026",
+  "website": "www.pragatilife.com",
+  "financial_statements_url": "https://www.pragatilife.com/index.php/financial-report",
+  "market_snapshot": {
+    "price": 136.3,
+    "prev_close": 136.2,
+    "open": 136.5,
+    "high": 139.4,
+    "low": 135.9,
+    "as_of_date": "2026-12-06",
+    "week52_low": 128,
+    "week52_high": 269,
+    "pe": 0,
+    "eps": 0,
+    "nav": 22.64,
+    "dividend_yield": 1.02,
+    "volume": 90933,
+    "trades": 587
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "dividendPct": "15.00, 15% B",
+      "dividendYield": 1.31
+    },
+    {
+      "year": 2019,
+      "dividendPct": "20.00",
+      "dividendYield": 1.58
+    },
+    {
+      "year": 2020,
+      "dividendPct": "12.00",
+      "dividendYield": 1.36
+    },
+    {
+      "year": 2021,
+      "dividendPct": "11.00,6%B",
+      "dividendYield": 1.23
+    },
+    {
+      "year": 2022,
+      "dividendPct": "12.00",
+      "dividendYield": 0.99
+    },
+    {
+      "year": 2023,
+      "dividendPct": "14.00",
+      "dividendYield": 1.37
+    },
+    {
+      "year": 2024,
+      "dividendPct": "15.00",
+      "dividendYield": 1.15
+    },
+    {
+      "year": 2025,
+      "nav": 22.64,
+      "navOriginal": 22.64,
+      "dividendPct": "15.00, 10%B",
+      "dividendYield": 1.02
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 11,
+      "stock_pct": 6,
+      "yield_pct": 1.23,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 12,
+      "stock_pct": 0,
+      "yield_pct": 0.99,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 14,
+      "stock_pct": 0,
+      "yield_pct": 1.37,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 15,
+      "stock_pct": 0,
+      "yield_pct": 1.15,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 15,
+      "stock_pct": 10,
+      "yield_pct": 1.02,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 40.62,
+        "government": 0,
+        "institution": 19.1,
+        "foreign": 0,
+        "public": 40.28
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 38.62,
+        "government": 0,
+        "institution": 15.62,
+        "foreign": 0,
+        "public": 45.76
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 38.62,
+        "government": 0,
+        "institution": 15.4,
+        "foreign": 0,
+        "public": 45.98
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 136.3,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 35799816,
+      "week52_low": 128,
+      "week52_high": 269
+    },
+    "annual_eps": [],
+    "annual_nav": [
+      {
+        "year": 2025,
+        "nav": 22.64
+      }
+    ],
+    "annual_profit_mn": [],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 11,
+        "stock_pct": 6,
+        "yield_pct": 1.23,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 12,
+        "stock_pct": 0,
+        "yield_pct": 0.99,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 14,
+        "stock_pct": 0,
+        "yield_pct": 1.37,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 15,
+        "stock_pct": 0,
+        "yield_pct": 1.15,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 15,
+        "stock_pct": 10,
+        "yield_pct": 1.02,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/PRAGATILIF",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

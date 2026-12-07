@@ -1,0 +1,355 @@
+{
+  "code": "NATLIFEINS",
+  "name": "National Life Insurance PLC",
+  "sector": "Insurance",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1995,
+  "isin": "BD0712NALI07",
+  "scrip_code": 25712,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1085219810,
+  "authorized_capital": 2000,
+  "shares_outstanding": 108521981,
+  "market_cap": 9625899714.7,
+  "free_float_pct": 38.914699686509,
+  "year_end": "December",
+  "agm_date": "30-06-2026",
+  "website": "www.nlibd.com",
+  "financial_statements_url": "National Life Insurance Co. Ltd.|| Balance Sheet",
+  "market_snapshot": {
+    "price": 88.6,
+    "prev_close": 88.7,
+    "open": 88.8,
+    "high": 90,
+    "low": 88.5,
+    "as_of_date": "2026-12-06",
+    "week52_low": 84,
+    "week52_high": 114.8,
+    "pe": 23.945945945945944,
+    "eps": 3.7,
+    "nav": 59.87,
+    "dividend_yield": 3.96,
+    "volume": 18788,
+    "trades": 108
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "dividendPct": "30.00",
+      "dividendYield": 1.39
+    },
+    {
+      "year": 2019,
+      "dividendPct": "28.00",
+      "dividendYield": 1
+    },
+    {
+      "year": 2020,
+      "epsBasic": 3.76,
+      "nav": 48.27,
+      "profit": 408.1,
+      "pe": 67.68,
+      "comprehensive": 408.1,
+      "oci": 0,
+      "epsContBasicOriginal": 3.76,
+      "navOriginal": 48.27,
+      "pco": 408.1,
+      "profitForYear": 408.1,
+      "peContBasicOriginal": 67.68,
+      "dividendPct": "32.00",
+      "dividendYield": 1.26
+    },
+    {
+      "year": 2021,
+      "epsBasic": 3.84,
+      "nav": 52.65,
+      "profit": 416.33,
+      "pe": 57.45,
+      "comprehensive": 416.33,
+      "oci": 0,
+      "epsContBasicOriginal": 3.84,
+      "navOriginal": 52.65,
+      "pco": 416.33,
+      "profitForYear": 416.33,
+      "peContBasicOriginal": 57.45,
+      "dividendPct": "35.00",
+      "dividendYield": 1.59
+    },
+    {
+      "year": 2022,
+      "epsBasic": 5.78,
+      "nav": 68.22,
+      "profit": 627.48,
+      "pe": 30.97,
+      "comprehensive": 627.48,
+      "oci": 0,
+      "epsContBasicOriginal": 5.78,
+      "navOriginal": 68.22,
+      "pco": 627.48,
+      "profitForYear": 627.48,
+      "peContBasicOriginal": 30.97,
+      "dividendPct": "38.00",
+      "dividendYield": 2.12
+    },
+    {
+      "year": 2023,
+      "epsBasic": 4.23,
+      "nav": 51.02,
+      "profit": 458.61,
+      "pe": 42.32,
+      "comprehensive": 458.61,
+      "oci": 0,
+      "epsContBasicOriginal": 4.23,
+      "navOriginal": 51.02,
+      "pco": 458.61,
+      "profitForYear": 458.61,
+      "peContBasicOriginal": 42.32,
+      "dividendPct": "38.00",
+      "dividendYield": 2.12
+    },
+    {
+      "year": 2024,
+      "epsBasic": 3.91,
+      "nav": 58.43,
+      "profit": 424.32,
+      "pe": 27.16,
+      "comprehensive": 424.32,
+      "oci": 0,
+      "epsContBasicOriginal": 3.91,
+      "navOriginal": 58.43,
+      "pco": 424.32,
+      "profitForYear": 424.32,
+      "peContBasicOriginal": 27.16,
+      "dividendPct": "35.00",
+      "dividendYield": 3.3
+    },
+    {
+      "year": 2025,
+      "epsBasic": 3.7,
+      "nav": 59.87,
+      "profit": 401.9,
+      "pe": 25.22,
+      "comprehensive": 401.9,
+      "oci": 0,
+      "epsContBasicOriginal": 3.7,
+      "navOriginal": 59.87,
+      "pco": 401.9,
+      "profitForYear": 401.9,
+      "peContBasicOriginal": 25.22,
+      "dividendPct": "37.00",
+      "dividendYield": 3.96
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 35,
+      "stock_pct": 0,
+      "yield_pct": 1.59,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 38,
+      "stock_pct": 0,
+      "yield_pct": 2.12,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 38,
+      "stock_pct": 0,
+      "yield_pct": 2.12,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 35,
+      "stock_pct": 0,
+      "yield_pct": 3.3,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 37,
+      "stock_pct": 0,
+      "yield_pct": 3.96,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 59.06,
+        "government": 0,
+        "institution": 17.57,
+        "foreign": 0,
+        "public": 23.37
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 61.11,
+        "government": 0,
+        "institution": 16.26,
+        "foreign": 0,
+        "public": 22.63
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 61.09,
+        "government": 0,
+        "institution": 16.26,
+        "foreign": 0,
+        "public": 22.65
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 88.6,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 108521981,
+      "week52_low": 84,
+      "week52_high": 114.8
+    },
+    "annual_eps": [
+      {
+        "year": 2020,
+        "eps": 3.76
+      },
+      {
+        "year": 2021,
+        "eps": 3.84
+      },
+      {
+        "year": 2022,
+        "eps": 5.78
+      },
+      {
+        "year": 2023,
+        "eps": 4.23
+      },
+      {
+        "year": 2024,
+        "eps": 3.91
+      },
+      {
+        "year": 2025,
+        "eps": 3.7
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2020,
+        "nav": 48.27
+      },
+      {
+        "year": 2021,
+        "nav": 52.65
+      },
+      {
+        "year": 2022,
+        "nav": 68.22
+      },
+      {
+        "year": 2023,
+        "nav": 51.02
+      },
+      {
+        "year": 2024,
+        "nav": 58.43
+      },
+      {
+        "year": 2025,
+        "nav": 59.87
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2020,
+        "profit_mn": 408.1
+      },
+      {
+        "year": 2021,
+        "profit_mn": 416.33
+      },
+      {
+        "year": 2022,
+        "profit_mn": 627.48
+      },
+      {
+        "year": 2023,
+        "profit_mn": 458.61
+      },
+      {
+        "year": 2024,
+        "profit_mn": 424.32
+      },
+      {
+        "year": 2025,
+        "profit_mn": 401.9
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 35,
+        "stock_pct": 0,
+        "yield_pct": 1.59,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 38,
+        "stock_pct": 0,
+        "yield_pct": 2.12,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 38,
+        "stock_pct": 0,
+        "yield_pct": 2.12,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 35,
+        "stock_pct": 0,
+        "yield_pct": 3.3,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 37,
+        "stock_pct": 0,
+        "yield_pct": 3.96,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/NATLIFEINS",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

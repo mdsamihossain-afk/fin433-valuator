@@ -1,0 +1,402 @@
+{
+  "code": "FUWANGCER",
+  "name": "Fu-Wang Ceramic Industries Ltd.",
+  "sector": "Ceramic",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1998,
+  "isin": "BD0632FWCR08",
+  "scrip_code": 24632,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1362690930,
+  "authorized_capital": 5000,
+  "shares_outstanding": 136269093,
+  "market_cap": 1567094569.5,
+  "free_float_pct": 70.003068854359,
+  "year_end": "June",
+  "agm_date": "30-12-2025",
+  "website": "www.fuwangceramic.com",
+  "financial_statements_url": "https://fuwangceramic.com/financial-statements/",
+  "market_snapshot": {
+    "price": 11.3,
+    "prev_close": 11.5,
+    "open": 11.5,
+    "high": 11.6,
+    "low": 11.2,
+    "as_of_date": "2026-12-06",
+    "week52_low": 10.4,
+    "week52_high": 17.8,
+    "pe": 102.72727272727273,
+    "eps": 0.11,
+    "nav": 12,
+    "dividend_yield": 0.79,
+    "volume": 1200338,
+    "trades": 555
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 0.68,
+      "nav": 11.61,
+      "profit": 84.08,
+      "pe": 22.4,
+      "comprehensive": 84.08,
+      "oci": 0,
+      "epsContBasicOriginal": 0.68,
+      "epsContBasicRestated": 0.62,
+      "navOriginal": 11.61,
+      "pco": 84.08,
+      "profitForYear": 84.08,
+      "peContBasicOriginal": 22.4,
+      "peContBasicRestated": 24.63,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": 0.59,
+      "nav": 11.15,
+      "profit": 80.78,
+      "pe": 20.75,
+      "comprehensive": 80.78,
+      "oci": 0,
+      "epsContBasicOriginal": 0.59,
+      "navOriginal": 11.15,
+      "pco": 80.78,
+      "profitForYear": 80.78,
+      "peContBasicOriginal": 20.75,
+      "dividendPct": "1%",
+      "dividendYield": 0.81
+    },
+    {
+      "year": 2020,
+      "epsBasic": 0.47,
+      "nav": 11.5,
+      "profit": 63.65,
+      "pe": 14.34,
+      "comprehensive": 63.65,
+      "oci": 0,
+      "epsContBasicOriginal": 0.47,
+      "navOriginal": 11.5,
+      "pco": 63.65,
+      "profitForYear": 63.65,
+      "peContBasicOriginal": 14.34,
+      "dividendPct": "1.40",
+      "dividendYield": 2.09
+    },
+    {
+      "year": 2021,
+      "epsBasic": 0.34,
+      "nav": 11.7,
+      "profit": 46.36,
+      "pe": 44.67,
+      "comprehensive": 46.36,
+      "oci": 0,
+      "epsContBasicOriginal": 0.34,
+      "navOriginal": 11.7,
+      "pco": 46.36,
+      "profitForYear": 46.36,
+      "peContBasicOriginal": 44.67,
+      "dividendPct": "2.00",
+      "dividendYield": 1.32
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.23,
+      "nav": 11.78,
+      "profit": 31.47,
+      "pe": 83.58,
+      "comprehensive": 31.47,
+      "oci": 0,
+      "epsContBasicOriginal": 0.23,
+      "navOriginal": 11.78,
+      "pco": 31.47,
+      "profitForYear": 31.47,
+      "peContBasicOriginal": 83.58,
+      "dividendPct": "2.00",
+      "dividendYield": 1.04
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.26,
+      "nav": 11.91,
+      "profit": 36,
+      "pe": 65.86,
+      "comprehensive": 36,
+      "oci": 0,
+      "epsContBasicOriginal": 0.26,
+      "navOriginal": 11.91,
+      "pco": 36,
+      "profitForYear": 36,
+      "peContBasicOriginal": 65.86,
+      "dividendPct": "2.00",
+      "dividendYield": 1.15
+    },
+    {
+      "year": 2024,
+      "epsBasic": 0.2,
+      "nav": 11.97,
+      "profit": 27.09,
+      "pe": 90.04,
+      "comprehensive": 27.09,
+      "oci": 0,
+      "epsContBasicOriginal": 0.2,
+      "navOriginal": 11.97,
+      "pco": 27.09,
+      "profitForYear": 27.09,
+      "peContBasicOriginal": 90.04,
+      "dividendPct": "2.00",
+      "dividendYield": 1.12
+    },
+    {
+      "year": 2025,
+      "epsBasic": 0.11,
+      "nav": 12,
+      "profit": 14.33,
+      "pe": 120.75,
+      "comprehensive": 14.33,
+      "oci": 0,
+      "epsContBasicOriginal": 0.11,
+      "navOriginal": 12,
+      "pco": 14.33,
+      "profitForYear": 14.33,
+      "peContBasicOriginal": 120.75,
+      "dividendPct": "1.00",
+      "dividendYield": 0.79
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 1.32,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 1.04,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 1.15,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 1.12,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 0.79,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 30,
+        "government": 0,
+        "institution": 5.22,
+        "foreign": 0.4,
+        "public": 64.38
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 30,
+        "government": 0,
+        "institution": 4.84,
+        "foreign": 0.4,
+        "public": 64.76
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 30,
+        "government": 0,
+        "institution": 4.92,
+        "foreign": 0.4,
+        "public": 64.68
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 11.3,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 136269093,
+      "week52_low": 10.4,
+      "week52_high": 17.8
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 0.68
+      },
+      {
+        "year": 2019,
+        "eps": 0.59
+      },
+      {
+        "year": 2020,
+        "eps": 0.47
+      },
+      {
+        "year": 2021,
+        "eps": 0.34
+      },
+      {
+        "year": 2022,
+        "eps": 0.23
+      },
+      {
+        "year": 2023,
+        "eps": 0.26
+      },
+      {
+        "year": 2024,
+        "eps": 0.2
+      },
+      {
+        "year": 2025,
+        "eps": 0.11
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 11.61
+      },
+      {
+        "year": 2019,
+        "nav": 11.15
+      },
+      {
+        "year": 2020,
+        "nav": 11.5
+      },
+      {
+        "year": 2021,
+        "nav": 11.7
+      },
+      {
+        "year": 2022,
+        "nav": 11.78
+      },
+      {
+        "year": 2023,
+        "nav": 11.91
+      },
+      {
+        "year": 2024,
+        "nav": 11.97
+      },
+      {
+        "year": 2025,
+        "nav": 12
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 84.08
+      },
+      {
+        "year": 2019,
+        "profit_mn": 80.78
+      },
+      {
+        "year": 2020,
+        "profit_mn": 63.65
+      },
+      {
+        "year": 2021,
+        "profit_mn": 46.36
+      },
+      {
+        "year": 2022,
+        "profit_mn": 31.47
+      },
+      {
+        "year": 2023,
+        "profit_mn": 36
+      },
+      {
+        "year": 2024,
+        "profit_mn": 27.09
+      },
+      {
+        "year": 2025,
+        "profit_mn": 14.33
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 1.32,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 1.04,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 1.15,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 1.12,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 0.79,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/FUWANGCER",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

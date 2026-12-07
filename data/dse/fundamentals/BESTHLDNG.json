@@ -1,0 +1,188 @@
+{
+  "code": "BESTHLDNG",
+  "name": "Best Holdings PLC.",
+  "sector": "TravelLeisur",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2024,
+  "isin": "BD0005BHL006",
+  "scrip_code": 29005,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 10592303650,
+  "authorized_capital": 15000,
+  "shares_outstanding": 1059230365,
+  "market_cap": 16629916730.5,
+  "free_float_pct": 12.617974561181,
+  "year_end": "June",
+  "agm_date": "30-12-2024",
+  "website": "http://www.bhlbd.com",
+  "financial_statements_url": "https://bhlbd.com/info/financial-statement",
+  "market_snapshot": {
+    "price": 15.7,
+    "prev_close": 15.7,
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "as_of_date": "2026-12-06",
+    "week52_low": 10.9,
+    "week52_high": 16.7,
+    "pe": 10.979020979020978,
+    "eps": 1.43,
+    "nav": 57.82,
+    "dividend_yield": 3.56,
+    "volume": 0,
+    "trades": 0
+  },
+  "annual_financials": [
+    {
+      "year": 2023,
+      "epsBasic": 1.24,
+      "nav": 56.34,
+      "profit": 1143.24,
+      "comprehensive": 1143.24,
+      "oci": 0,
+      "epsContBasicOriginal": 1.24,
+      "epsContDiluted": 1.08,
+      "navOriginal": 56.34,
+      "pco": 1143.24,
+      "profitForYear": 1143.24
+    },
+    {
+      "year": 2024,
+      "epsBasic": 1.43,
+      "nav": 57.82,
+      "profit": 1412.27,
+      "pe": 19.61,
+      "comprehensive": 1411.98,
+      "oci": -0.29,
+      "epsContBasicOriginal": 1.43,
+      "navOriginal": 57.82,
+      "pco": 1412.27,
+      "profitForYear": 1412.27,
+      "peContBasicOriginal": 19.61,
+      "dividendPct": "10.00",
+      "dividendYield": 3.56
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 3.56,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2024 (year ended)",
+      "pattern": {
+        "sponsor": 65.34,
+        "government": 0,
+        "institution": 21.27,
+        "foreign": 0,
+        "public": 13.39
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 65.34,
+        "government": 0,
+        "institution": 20.66,
+        "foreign": 0,
+        "public": 14
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 65.34,
+        "government": 0,
+        "institution": 20.19,
+        "foreign": 0,
+        "public": 14.47
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 15.7,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 1059230365,
+      "week52_low": 10.9,
+      "week52_high": 16.7
+    },
+    "annual_eps": [
+      {
+        "year": 2023,
+        "eps": 1.24
+      },
+      {
+        "year": 2024,
+        "eps": 1.43
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2023,
+        "nav": 56.34
+      },
+      {
+        "year": 2024,
+        "nav": 57.82
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2023,
+        "profit_mn": 1143.24
+      },
+      {
+        "year": 2024,
+        "profit_mn": 1412.27
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 3.56,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/BESTHLDNG",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

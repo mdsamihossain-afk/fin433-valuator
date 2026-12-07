@@ -1,0 +1,205 @@
+{
+  "code": "PROGRESLIF",
+  "name": "Progressive Life Insurance Co. Ltd.",
+  "sector": "Insurance",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2006,
+  "isin": "BD0730PROLI0",
+  "scrip_code": 25728,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 166431660,
+  "authorized_capital": 750,
+  "shares_outstanding": 16643166,
+  "market_cap": 545895844.8,
+  "free_float_pct": 61.180649162545,
+  "year_end": "December",
+  "agm_date": "29-06-2025",
+  "website": "www.progressivelife.com.bd",
+  "financial_statements_url": "https://www.progressivelife.com.bd/finalcial_report",
+  "market_snapshot": {
+    "price": 33.1,
+    "prev_close": 32.8,
+    "open": 33.1,
+    "high": 33.5,
+    "low": 32.9,
+    "as_of_date": "2026-12-06",
+    "week52_low": 32.7,
+    "week52_high": 50.4,
+    "pe": 0,
+    "eps": 0,
+    "nav": 0,
+    "dividend_yield": 0,
+    "volume": 22782,
+    "trades": 73
+  },
+  "annual_financials": [
+    {
+      "year": 2012,
+      "dividendPct": "18%B"
+    },
+    {
+      "year": 2015,
+      "dividendPct": "5.00, 5%B",
+      "dividendYield": 0.88
+    },
+    {
+      "year": 2018,
+      "dividendPct": "12%B"
+    },
+    {
+      "year": 2019,
+      "dividendPct": "10% B"
+    },
+    {
+      "year": 2020,
+      "dividendPct": "2.50",
+      "dividendYield": 0.24
+    },
+    {
+      "year": 2021
+    },
+    {
+      "year": 2022
+    },
+    {
+      "year": 2023
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2019,
+      "cash_pct": 0,
+      "stock_pct": 10,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2020,
+      "cash_pct": 2.5,
+      "stock_pct": 0,
+      "yield_pct": 0.24,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2023 (year ended)",
+      "pattern": {
+        "sponsor": 38.82,
+        "government": 0,
+        "institution": 10.75,
+        "foreign": 0,
+        "public": 50.43
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 38.82,
+        "government": 0,
+        "institution": 9.72,
+        "foreign": 0,
+        "public": 51.46
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 38.82,
+        "government": 0,
+        "institution": 9.84,
+        "foreign": 0,
+        "public": 51.34
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 33.1,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 16643166,
+      "week52_low": 32.7,
+      "week52_high": 50.4
+    },
+    "annual_eps": [],
+    "annual_nav": [],
+    "annual_profit_mn": [],
+    "dividends": [
+      {
+        "year": 2019,
+        "cash_pct": 0,
+        "stock_pct": 10,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2020,
+        "cash_pct": 2.5,
+        "stock_pct": 0,
+        "yield_pct": 0.24,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/PROGRESLIF",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

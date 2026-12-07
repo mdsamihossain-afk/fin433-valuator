@@ -1,0 +1,389 @@
+{
+  "code": "MAKSONSPIN",
+  "name": "Maksons Spinning Mills PLC.",
+  "sector": "Textile",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2009,
+  "isin": "BD0488MAKSP6",
+  "scrip_code": 17448,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 2382325380,
+  "authorized_capital": 5000,
+  "shares_outstanding": 238232538,
+  "market_cap": 1095869674.8,
+  "free_float_pct": 69.997115171564,
+  "year_end": "June",
+  "agm_date": "17-02-2025",
+  "website": "www.maksonsgroup.com.bd",
+  "financial_statements_url": "https://www.maksonsgroup.com.bd/quarterly-reports",
+  "market_snapshot": {
+    "price": 4.6,
+    "prev_close": 4.6,
+    "open": 4.6,
+    "high": 4.8,
+    "low": 4.5,
+    "as_of_date": "2026-12-06",
+    "week52_low": 4.3,
+    "week52_high": 7,
+    "pe": 0,
+    "eps": -3.69,
+    "nav": 12.29,
+    "dividend_yield": 0,
+    "volume": 222880,
+    "trades": 98
+  },
+  "annual_financials": [
+    {
+      "year": 2017,
+      "epsBasic": 0.33,
+      "nav": 19.55,
+      "profit": 74.29,
+      "pe": 31.46,
+      "comprehensive": 75.75,
+      "oci": 1.46,
+      "epsContBasicOriginal": 0.33,
+      "navOriginal": 19.55,
+      "pco": 74.29,
+      "profitForYear": 74.29,
+      "peContBasicOriginal": 31.46,
+      "dividendPct": "5%B"
+    },
+    {
+      "year": 2018,
+      "epsBasic": 0.49,
+      "nav": 19.1,
+      "profit": 116.43,
+      "comprehensive": 115.28,
+      "oci": -1.15,
+      "epsContBasicOriginal": 0.49,
+      "navOriginal": 19.1,
+      "pco": 116.43,
+      "profitForYear": 116.43,
+      "peBasicOriginal": 17.6,
+      "dividendPct": "5.00",
+      "dividendYield": 5.81
+    },
+    {
+      "year": 2019,
+      "epsBasic": 0.12,
+      "nav": 18.72,
+      "profit": 29.25,
+      "pe": 52.93,
+      "comprehensive": 28.45,
+      "oci": -0.8,
+      "epsContBasicOriginal": 0.12,
+      "navOriginal": 18.72,
+      "pco": 29.25,
+      "profitForYear": 29.25,
+      "peContBasicOriginal": 52.93,
+      "dividendPct": "2.00",
+      "dividendYield": 3.08
+    },
+    {
+      "year": 2020,
+      "epsBasic": -0.37,
+      "nav": 18.2,
+      "profit": -88.18,
+      "comprehensive": -89.36,
+      "oci": -1.18,
+      "epsContBasicOriginal": -0.37,
+      "navOriginal": 18.2,
+      "pco": -88.18,
+      "profitForYear": -88.18,
+      "dividendPct": "2.00",
+      "dividendYield": 3.92
+    },
+    {
+      "year": 2021,
+      "epsBasic": 2.07,
+      "nav": 20.09,
+      "profit": 494.32,
+      "pe": 9.45,
+      "comprehensive": 499.01,
+      "oci": 4.69,
+      "epsContBasicOriginal": 2.07,
+      "navOriginal": 20.09,
+      "pco": 494.32,
+      "profitForYear": 494.32,
+      "peContBasicOriginal": 9.45,
+      "dividendPct": "11.00",
+      "dividendYield": 5.61
+    },
+    {
+      "year": 2022,
+      "epsBasic": 2.11,
+      "nav": 21.05,
+      "profit": 503.29,
+      "pe": 11.41,
+      "comprehensive": 489.04,
+      "oci": -14.25,
+      "epsContBasicOriginal": 2.11,
+      "navOriginal": 21.05,
+      "pco": 503.29,
+      "profitForYear": 503.29,
+      "peContBasicOriginal": 11.41,
+      "dividendPct": "10.00",
+      "dividendYield": 4.15
+    },
+    {
+      "year": 2023,
+      "epsBasic": -3.93,
+      "nav": 16.11,
+      "profit": -937.24,
+      "comprehensive": -937.58,
+      "oci": -0.34,
+      "epsContBasicOriginal": -3.93,
+      "navOriginal": 16.11,
+      "pco": -937.24,
+      "profitForYear": -937.24
+    },
+    {
+      "year": 2024,
+      "epsBasic": -3.69,
+      "nav": 12.29,
+      "profit": -879.12,
+      "comprehensive": -909.79,
+      "oci": -30.67,
+      "epsContBasicOriginal": -3.69,
+      "navOriginal": 12.29,
+      "pco": -879.12,
+      "profitForYear": -879.12
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2020,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 3.92,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 11,
+      "stock_pct": 0,
+      "yield_pct": 5.61,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 4.15,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2024 (year ended)",
+      "pattern": {
+        "sponsor": 30,
+        "government": 0,
+        "institution": 6.23,
+        "foreign": 0,
+        "public": 63.77
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 30,
+        "government": 0,
+        "institution": 6.21,
+        "foreign": 0,
+        "public": 63.79
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 30,
+        "government": 0,
+        "institution": 6.29,
+        "foreign": 0,
+        "public": 63.71
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 4.6,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 238232538,
+      "week52_low": 4.3,
+      "week52_high": 7
+    },
+    "annual_eps": [
+      {
+        "year": 2017,
+        "eps": 0.33
+      },
+      {
+        "year": 2018,
+        "eps": 0.49
+      },
+      {
+        "year": 2019,
+        "eps": 0.12
+      },
+      {
+        "year": 2020,
+        "eps": -0.37
+      },
+      {
+        "year": 2021,
+        "eps": 2.07
+      },
+      {
+        "year": 2022,
+        "eps": 2.11
+      },
+      {
+        "year": 2023,
+        "eps": -3.93
+      },
+      {
+        "year": 2024,
+        "eps": -3.69
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2017,
+        "nav": 19.55
+      },
+      {
+        "year": 2018,
+        "nav": 19.1
+      },
+      {
+        "year": 2019,
+        "nav": 18.72
+      },
+      {
+        "year": 2020,
+        "nav": 18.2
+      },
+      {
+        "year": 2021,
+        "nav": 20.09
+      },
+      {
+        "year": 2022,
+        "nav": 21.05
+      },
+      {
+        "year": 2023,
+        "nav": 16.11
+      },
+      {
+        "year": 2024,
+        "nav": 12.29
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2017,
+        "profit_mn": 74.29
+      },
+      {
+        "year": 2018,
+        "profit_mn": 116.43
+      },
+      {
+        "year": 2019,
+        "profit_mn": 29.25
+      },
+      {
+        "year": 2020,
+        "profit_mn": -88.18
+      },
+      {
+        "year": 2021,
+        "profit_mn": 494.32
+      },
+      {
+        "year": 2022,
+        "profit_mn": 503.29
+      },
+      {
+        "year": 2023,
+        "profit_mn": -937.24
+      },
+      {
+        "year": 2024,
+        "profit_mn": -879.12
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2020,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 3.92,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 11,
+        "stock_pct": 0,
+        "yield_pct": 5.61,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 4.15,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/MAKSONSPIN",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}
