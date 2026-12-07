@@ -1,0 +1,401 @@
+{
+  "code": "KAY&QUE",
+  "name": "Kay & Que (Bangladesh) Ltd.",
+  "sector": "Engineering",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1996,
+  "isin": "BD0222KQ0000",
+  "scrip_code": 13222,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 69930490,
+  "authorized_capital": 1000,
+  "shares_outstanding": 6993049,
+  "market_cap": 2734282159,
+  "free_float_pct": 58.80434986227,
+  "year_end": "June",
+  "agm_date": "11-12-2025",
+  "website": "www.kayandque.com",
+  "financial_statements_url": "https://kayandque.com/quarterly-financial-statements",
+  "market_snapshot": {
+    "price": 400,
+    "prev_close": 391,
+    "open": 395.9,
+    "high": 412,
+    "low": 391.7,
+    "as_of_date": "2026-12-06",
+    "week52_low": 338.2,
+    "week52_high": 540,
+    "pe": 42.14963119072708,
+    "eps": 9.49,
+    "nav": 101.72,
+    "dividend_yield": 0.2,
+    "volume": 99625,
+    "trades": 1475
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 0.91,
+      "nav": 76.55,
+      "profit": 4.44,
+      "pe": 231.9,
+      "comprehensive": 4.44,
+      "oci": 0,
+      "epsContBasicOriginal": 0.91,
+      "navOriginal": 76.55,
+      "pco": 4.44,
+      "profitForYear": 4.44,
+      "peContBasicOriginal": 231.9,
+      "dividendPct": "5.00",
+      "dividendYield": 0.24
+    },
+    {
+      "year": 2019,
+      "epsBasic": 0.89,
+      "nav": 76.94,
+      "profit": 4.35,
+      "pe": 238.36,
+      "comprehensive": 4.35,
+      "oci": 0,
+      "epsContBasicOriginal": 0.89,
+      "navOriginal": 76.94,
+      "pco": 4.35,
+      "profitForYear": 4.35,
+      "peContBasicOriginal": 238.36,
+      "dividendPct": "7.50",
+      "dividendYield": 0.35
+    },
+    {
+      "year": 2020,
+      "epsBasic": 0.44,
+      "nav": 76.79,
+      "profit": 2.17,
+      "pe": 467.72,
+      "comprehensive": 2.17,
+      "oci": 0,
+      "epsContBasicOriginal": 0.44,
+      "navOriginal": 76.79,
+      "pco": 2.17,
+      "profitForYear": 2.17,
+      "peContBasicOriginal": 467.72,
+      "dividendPct": "4.00",
+      "dividendYield": 0.19
+    },
+    {
+      "year": 2021,
+      "epsBasic": 0.92,
+      "nav": 76.74,
+      "profit": 4.52,
+      "pe": 243.86,
+      "comprehensive": 4.52,
+      "oci": 0,
+      "epsContBasicOriginal": 0.92,
+      "navOriginal": 76.74,
+      "pco": 4.52,
+      "profitForYear": 4.52,
+      "peContBasicOriginal": 243.86,
+      "dividendPct": "5% B"
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.59,
+      "nav": 75.64,
+      "profit": 2.99,
+      "pe": 424.26,
+      "comprehensive": 2.99,
+      "oci": 0,
+      "epsContBasicOriginal": 0.59,
+      "navOriginal": 75.64,
+      "pco": 2.99,
+      "profitForYear": 2.99,
+      "peContBasicOriginal": 424.26,
+      "dividendPct": "5.00"
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.32,
+      "nav": 76.43,
+      "profit": 1.66,
+      "pe": 741.82,
+      "comprehensive": 1.66,
+      "oci": 0,
+      "epsContBasicOriginal": 0.32,
+      "navOriginal": 76.43,
+      "pco": 1.66,
+      "profitForYear": 1.66,
+      "peContBasicOriginal": 741.82,
+      "dividendPct": "3.00",
+      "dividendYield": 0.13
+    },
+    {
+      "year": 2024,
+      "epsBasic": 0.67,
+      "nav": 96.17,
+      "profit": 4.57,
+      "pe": 333.77,
+      "comprehensive": 4.51,
+      "oci": -0.06,
+      "epsContBasicOriginal": 0.67,
+      "epsContBasicRestated": 0.65,
+      "navOriginal": 96.17,
+      "navRestated": 92.33,
+      "pco": 4.57,
+      "profitForYear": 4.57,
+      "peContBasicOriginal": 333.77,
+      "dividendPct": "3.00, 2% B",
+      "dividendYield": 0.13
+    },
+    {
+      "year": 2025,
+      "epsBasic": 9.49,
+      "nav": 101.72,
+      "profit": 66.37,
+      "pe": 21.47,
+      "comprehensive": 66.37,
+      "oci": 0,
+      "epsContBasicOriginal": 9.49,
+      "navOriginal": 101.72,
+      "pco": 66.37,
+      "profitForYear": 66.37,
+      "peContBasicOriginal": 21.47,
+      "dividendPct": "4.00",
+      "dividendYield": 0.2
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 5,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 3,
+      "stock_pct": 0,
+      "yield_pct": 0.13,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 3,
+      "stock_pct": 2,
+      "yield_pct": 0.13,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 4,
+      "stock_pct": 0,
+      "yield_pct": 0.2,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 35.24,
+        "government": 0,
+        "institution": 15.28,
+        "foreign": 0,
+        "public": 49.48
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 35.24,
+        "government": 0,
+        "institution": 15.18,
+        "foreign": 0,
+        "public": 49.58
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 35.24,
+        "government": 0,
+        "institution": 15.17,
+        "foreign": 0,
+        "public": 49.59
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 400,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 6993049,
+      "week52_low": 338.2,
+      "week52_high": 540
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 0.91
+      },
+      {
+        "year": 2019,
+        "eps": 0.89
+      },
+      {
+        "year": 2020,
+        "eps": 0.44
+      },
+      {
+        "year": 2021,
+        "eps": 0.92
+      },
+      {
+        "year": 2022,
+        "eps": 0.59
+      },
+      {
+        "year": 2023,
+        "eps": 0.32
+      },
+      {
+        "year": 2024,
+        "eps": 0.67
+      },
+      {
+        "year": 2025,
+        "eps": 9.49
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 76.55
+      },
+      {
+        "year": 2019,
+        "nav": 76.94
+      },
+      {
+        "year": 2020,
+        "nav": 76.79
+      },
+      {
+        "year": 2021,
+        "nav": 76.74
+      },
+      {
+        "year": 2022,
+        "nav": 75.64
+      },
+      {
+        "year": 2023,
+        "nav": 76.43
+      },
+      {
+        "year": 2024,
+        "nav": 96.17
+      },
+      {
+        "year": 2025,
+        "nav": 101.72
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 4.44
+      },
+      {
+        "year": 2019,
+        "profit_mn": 4.35
+      },
+      {
+        "year": 2020,
+        "profit_mn": 2.17
+      },
+      {
+        "year": 2021,
+        "profit_mn": 4.52
+      },
+      {
+        "year": 2022,
+        "profit_mn": 2.99
+      },
+      {
+        "year": 2023,
+        "profit_mn": 1.66
+      },
+      {
+        "year": 2024,
+        "profit_mn": 4.57
+      },
+      {
+        "year": 2025,
+        "profit_mn": 66.37
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 5,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 3,
+        "stock_pct": 0,
+        "yield_pct": 0.13,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 3,
+        "stock_pct": 2,
+        "yield_pct": 0.13,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 4,
+        "stock_pct": 0,
+        "yield_pct": 0.2,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/KAY%26QUE",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

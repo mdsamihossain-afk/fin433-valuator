@@ -1,0 +1,375 @@
+{
+  "code": "RENWICKJA",
+  "name": "Renwick Jajneswar & Co (Bd) Ltd.",
+  "sector": "Engineering",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1989,
+  "isin": "BD0215RNWIC9",
+  "scrip_code": 13215,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 20000000,
+  "authorized_capital": 200,
+  "shares_outstanding": 2000000,
+  "market_cap": 1582600000,
+  "free_float_pct": 21.88665,
+  "year_end": "June",
+  "agm_date": "15-12-2025",
+  "website": "rjc.bsfic.gov.bd",
+  "financial_statements_url": "rjc.bsfic.gov.bd",
+  "market_snapshot": {
+    "price": 790.2,
+    "prev_close": 791.3,
+    "open": 822,
+    "high": 824.8,
+    "low": 780.1,
+    "as_of_date": "2026-12-06",
+    "week52_low": 422.5,
+    "week52_high": 1075,
+    "pe": 0,
+    "eps": -7.76,
+    "nav": -105.59,
+    "dividend_yield": 0,
+    "volume": 1857,
+    "trades": 181
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 5.31,
+      "nav": -22.7,
+      "profit": 10.61,
+      "pe": 160.41,
+      "comprehensive": 10.61,
+      "oci": 0,
+      "epsContBasicOriginal": 5.31,
+      "navOriginal": -22.7,
+      "pco": 10.61,
+      "profitForYear": 10.61,
+      "peContBasicOriginal": 160.41,
+      "dividendPct": "12.00",
+      "dividendYield": 0.14
+    },
+    {
+      "year": 2019,
+      "epsBasic": 4.21,
+      "nav": 30.66,
+      "profit": 8.43,
+      "pe": 355.05,
+      "comprehensive": 8.43,
+      "oci": 0,
+      "epsContBasicOriginal": 4.21,
+      "navOriginal": 30.66,
+      "pco": 8.43,
+      "profitForYear": 8.43,
+      "peContBasicOriginal": 355.05
+    },
+    {
+      "year": 2020,
+      "epsBasic": -32.35,
+      "nav": 0.08,
+      "profit": -64.7,
+      "comprehensive": -64.7,
+      "oci": 0,
+      "epsContBasicOriginal": -32.35,
+      "navOriginal": 0.08,
+      "pco": -64.7,
+      "profitForYear": -64.7
+    },
+    {
+      "year": 2021,
+      "epsBasic": -23.32,
+      "nav": -23.25,
+      "profit": -46.65,
+      "comprehensive": -46.65,
+      "oci": 0,
+      "epsContBasicOriginal": -23.32,
+      "navOriginal": -23.25,
+      "pco": -46.65,
+      "profitForYear": -46.65
+    },
+    {
+      "year": 2022,
+      "epsBasic": -43.24,
+      "nav": -66.48,
+      "profit": -86.48,
+      "comprehensive": -86.48,
+      "oci": 0,
+      "epsContBasicOriginal": -43.24,
+      "navOriginal": -66.48,
+      "pco": -86.48,
+      "profitForYear": -86.48
+    },
+    {
+      "year": 2023,
+      "epsBasic": -20.33,
+      "nav": -87.88,
+      "profit": -40.66,
+      "comprehensive": -40.66,
+      "oci": 0,
+      "epsContBasicOriginal": -20.33,
+      "navOriginal": -87.88,
+      "pco": -40.66,
+      "profitForYear": -40.66
+    },
+    {
+      "year": 2024,
+      "epsBasic": -19.13,
+      "nav": -102.83,
+      "profit": -38.27,
+      "comprehensive": -38.27,
+      "oci": 0,
+      "epsContBasicOriginal": -19.13,
+      "navOriginal": -102.83,
+      "pco": -38.27,
+      "profitForYear": -38.27
+    },
+    {
+      "year": 2025,
+      "epsBasic": -7.76,
+      "nav": -105.59,
+      "profit": -15.52,
+      "comprehensive": -15.52,
+      "oci": 0,
+      "epsContBasicOriginal": -7.76,
+      "navOriginal": -105.59,
+      "pco": -15.52,
+      "profitForYear": -15.52
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 0,
+        "government": 51,
+        "institution": 13.87,
+        "foreign": 0,
+        "public": 35.13
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 0,
+        "government": 51,
+        "institution": 13.83,
+        "foreign": 0,
+        "public": 35.17
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 0,
+        "government": 51,
+        "institution": 15.02,
+        "foreign": 0,
+        "public": 33.98
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 790.2,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 2000000,
+      "week52_low": 422.5,
+      "week52_high": 1075
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 5.31
+      },
+      {
+        "year": 2019,
+        "eps": 4.21
+      },
+      {
+        "year": 2020,
+        "eps": -32.35
+      },
+      {
+        "year": 2021,
+        "eps": -23.32
+      },
+      {
+        "year": 2022,
+        "eps": -43.24
+      },
+      {
+        "year": 2023,
+        "eps": -20.33
+      },
+      {
+        "year": 2024,
+        "eps": -19.13
+      },
+      {
+        "year": 2025,
+        "eps": -7.76
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": -22.7
+      },
+      {
+        "year": 2019,
+        "nav": 30.66
+      },
+      {
+        "year": 2020,
+        "nav": 0.08
+      },
+      {
+        "year": 2021,
+        "nav": -23.25
+      },
+      {
+        "year": 2022,
+        "nav": -66.48
+      },
+      {
+        "year": 2023,
+        "nav": -87.88
+      },
+      {
+        "year": 2024,
+        "nav": -102.83
+      },
+      {
+        "year": 2025,
+        "nav": -105.59
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 10.61
+      },
+      {
+        "year": 2019,
+        "profit_mn": 8.43
+      },
+      {
+        "year": 2020,
+        "profit_mn": -64.7
+      },
+      {
+        "year": 2021,
+        "profit_mn": -46.65
+      },
+      {
+        "year": 2022,
+        "profit_mn": -86.48
+      },
+      {
+        "year": 2023,
+        "profit_mn": -40.66
+      },
+      {
+        "year": 2024,
+        "profit_mn": -38.27
+      },
+      {
+        "year": 2025,
+        "profit_mn": -15.52
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/RENWICKJA",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

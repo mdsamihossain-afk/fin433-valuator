@@ -1,0 +1,367 @@
+{
+  "code": "INDEXAGRO",
+  "name": "Index Agro Industries Limited",
+  "sector": "Misc",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2021,
+  "isin": "BD0643IAIL08",
+  "scrip_code": 99643,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 496163310,
+  "authorized_capital": 1000,
+  "shares_outstanding": 49616331,
+  "market_cap": 3329255810.1,
+  "free_float_pct": 25.720021498567,
+  "year_end": "June",
+  "agm_date": "15-12-2025",
+  "website": "www.index-agro.com",
+  "financial_statements_url": "https://www.index-agro.com/pages/financial-report",
+  "market_snapshot": {
+    "price": 66.8,
+    "prev_close": 67.1,
+    "open": 67.5,
+    "high": 69,
+    "low": 66.5,
+    "as_of_date": "2026-12-06",
+    "week52_low": 60.7,
+    "week52_high": 80.9,
+    "pe": 12.101449275362318,
+    "eps": 5.52,
+    "nav": 85.74,
+    "dividend_yield": 1.92,
+    "volume": 102357,
+    "trades": 352
+  },
+  "annual_financials": [
+    {
+      "year": 2019,
+      "epsBasic": 7.07,
+      "nav": 45.03,
+      "profit": 275.74,
+      "comprehensive": 275.74,
+      "oci": 0,
+      "epsContBasicOriginal": 7.07,
+      "navOriginal": 45.03,
+      "pco": 275.74,
+      "profitForYear": 275.74
+    },
+    {
+      "year": 2020,
+      "epsBasic": 6.78,
+      "nav": 51.81,
+      "profit": 264.45,
+      "comprehensive": 264.45,
+      "oci": 0,
+      "epsContBasicOriginal": 6.78,
+      "epsContDiluted": 5.6,
+      "navOriginal": 51.81,
+      "navDiluted": 53.34,
+      "pco": 264.45,
+      "profitForYear": 264.45
+    },
+    {
+      "year": 2021,
+      "epsBasic": 5.63,
+      "nav": 58.27,
+      "profit": 232.58,
+      "pe": 19.28,
+      "comprehensive": 232.58,
+      "oci": 0,
+      "epsContBasicOriginal": 5.63,
+      "navOriginal": 58.27,
+      "pco": 232.58,
+      "profitForYear": 232.58,
+      "peContBasicOriginal": 19.28,
+      "dividendPct": "25.00",
+      "dividendYield": 2.3
+    },
+    {
+      "year": 2022,
+      "epsBasic": 5.09,
+      "nav": 62.93,
+      "profit": 240.59,
+      "pe": 20.05,
+      "comprehensive": 240.59,
+      "oci": 0,
+      "epsContBasicOriginal": 5.09,
+      "navOriginal": 62.93,
+      "pco": 240.59,
+      "profitForYear": 240.59,
+      "peContBasicOriginal": 20.05,
+      "dividendPct": "10.00",
+      "dividendYield": 0.98
+    },
+    {
+      "year": 2023,
+      "epsBasic": 5.22,
+      "nav": 77,
+      "profit": 246.65,
+      "pe": 19.85,
+      "comprehensive": 246.65,
+      "oci": 0,
+      "epsContBasicOriginal": 5.22,
+      "navOriginal": 77,
+      "pco": 246.65,
+      "profitForYear": 246.65,
+      "peContBasicOriginal": 19.85,
+      "dividendPct": "20.00",
+      "dividendYield": 1.93
+    },
+    {
+      "year": 2024,
+      "epsBasic": 5.48,
+      "nav": 82.14,
+      "profit": 259.17,
+      "pe": 11.72,
+      "comprehensive": 259.17,
+      "oci": 0,
+      "epsContBasicOriginal": 5.48,
+      "navOriginal": 82.14,
+      "pco": 259.17,
+      "profitForYear": 259.17,
+      "peContBasicOriginal": 11.72,
+      "dividendPct": "25.00",
+      "dividendYield": 3.89
+    },
+    {
+      "year": 2025,
+      "epsBasic": 5.52,
+      "nav": 85.74,
+      "profit": 261.05,
+      "pe": 11.3,
+      "comprehensive": 261.05,
+      "oci": 0,
+      "epsContBasicOriginal": 5.52,
+      "navOriginal": 85.74,
+      "pco": 261.05,
+      "profitForYear": 261.05,
+      "peContBasicOriginal": 11.3,
+      "dividendPct": "12.00, 5% B",
+      "dividendYield": 1.92
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 25,
+      "stock_pct": 0,
+      "yield_pct": 2.3,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 0.98,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 20,
+      "stock_pct": 0,
+      "yield_pct": 1.93,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 25,
+      "stock_pct": 0,
+      "yield_pct": 3.89,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 12,
+      "stock_pct": 5,
+      "yield_pct": 1.92,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 57.77,
+        "government": 0,
+        "institution": 21.58,
+        "foreign": 0,
+        "public": 20.65
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 57.77,
+        "government": 0,
+        "institution": 23.11,
+        "foreign": 0,
+        "public": 19.12
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 57.77,
+        "government": 0,
+        "institution": 23.32,
+        "foreign": 0,
+        "public": 18.91
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 66.8,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 49616331,
+      "week52_low": 60.7,
+      "week52_high": 80.9
+    },
+    "annual_eps": [
+      {
+        "year": 2019,
+        "eps": 7.07
+      },
+      {
+        "year": 2020,
+        "eps": 6.78
+      },
+      {
+        "year": 2021,
+        "eps": 5.63
+      },
+      {
+        "year": 2022,
+        "eps": 5.09
+      },
+      {
+        "year": 2023,
+        "eps": 5.22
+      },
+      {
+        "year": 2024,
+        "eps": 5.48
+      },
+      {
+        "year": 2025,
+        "eps": 5.52
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2019,
+        "nav": 45.03
+      },
+      {
+        "year": 2020,
+        "nav": 51.81
+      },
+      {
+        "year": 2021,
+        "nav": 58.27
+      },
+      {
+        "year": 2022,
+        "nav": 62.93
+      },
+      {
+        "year": 2023,
+        "nav": 77
+      },
+      {
+        "year": 2024,
+        "nav": 82.14
+      },
+      {
+        "year": 2025,
+        "nav": 85.74
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2019,
+        "profit_mn": 275.74
+      },
+      {
+        "year": 2020,
+        "profit_mn": 264.45
+      },
+      {
+        "year": 2021,
+        "profit_mn": 232.58
+      },
+      {
+        "year": 2022,
+        "profit_mn": 240.59
+      },
+      {
+        "year": 2023,
+        "profit_mn": 246.65
+      },
+      {
+        "year": 2024,
+        "profit_mn": 259.17
+      },
+      {
+        "year": 2025,
+        "profit_mn": 261.05
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 25,
+        "stock_pct": 0,
+        "yield_pct": 2.3,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 0.98,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 20,
+        "stock_pct": 0,
+        "yield_pct": 1.93,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 25,
+        "stock_pct": 0,
+        "yield_pct": 3.89,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 12,
+        "stock_pct": 5,
+        "yield_pct": 1.92,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/INDEXAGRO",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

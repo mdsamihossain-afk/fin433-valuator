@@ -1,0 +1,206 @@
+{
+  "code": "IBBLPBOND",
+  "name": "IBBL Mudaraba Perpetual Bond",
+  "sector": "CorpBond",
+  "category": "A",
+  "board": "DEBT",
+  "instrument_type": "Debt",
+  "listing_year": 2007,
+  "isin": "BD2001IBMPB3",
+  "scrip_code": 26001,
+  "face_value": 1000,
+  "market_lot": 1,
+  "paid_up_capital": 3000000000,
+  "authorized_capital": null,
+  "shares_outstanding": 3000000,
+  "market_cap": 1857000000,
+  "free_float_pct": 79.3912,
+  "year_end": "December",
+  "agm_date": "20/08/2020",
+  "website": "www.islamibankbd.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 619,
+    "prev_close": 619,
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "as_of_date": "2026-12-06",
+    "week52_low": 555,
+    "week52_high": 760,
+    "pe": 0,
+    "eps": 0,
+    "nav": 0,
+    "dividend_yield": 0,
+    "volume": 0,
+    "trades": 0
+  },
+  "annual_financials": [
+    {
+      "year": 2012,
+      "dividendPct": "13.58 (Profit Rate)"
+    },
+    {
+      "year": 2013,
+      "dividendPct": "12.80 (Profit Rate)"
+    },
+    {
+      "year": 2014,
+      "dividendPct": "11.18% (Profit Rate)"
+    },
+    {
+      "year": 2015,
+      "dividendPct": "10.34% (Profit Rate)"
+    },
+    {
+      "year": 2016,
+      "dividendPct": "8.94%(Profit Rate)"
+    },
+    {
+      "year": 2017,
+      "dividendPct": "8.66% (profit rate)"
+    },
+    {
+      "year": 2018,
+      "dividendPct": "9.02%(profit rate)"
+    },
+    {
+      "year": 2019,
+      "dividendPct": "9.38% (Profit Rate)"
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2015,
+      "cash_pct": 10.34,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2016,
+      "cash_pct": 8.94,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2017,
+      "cash_pct": 8.66,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2018,
+      "cash_pct": 9.02,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2019,
+      "cash_pct": 9.38,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2019 (year ended)",
+      "pattern": {
+        "sponsor": 6.709,
+        "government": 0,
+        "institution": 78.606,
+        "foreign": 0.487,
+        "public": 14.198
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 0,
+        "government": 0,
+        "institution": 78.73,
+        "foreign": 0.66,
+        "public": 20.61
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 0,
+        "government": 0,
+        "institution": 79.51,
+        "foreign": 0.67,
+        "public": 19.82
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 619,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 3000000,
+      "week52_low": 555,
+      "week52_high": 760
+    },
+    "annual_eps": [],
+    "annual_nav": [],
+    "annual_profit_mn": [],
+    "dividends": [
+      {
+        "year": 2015,
+        "cash_pct": 10.34,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2016,
+        "cash_pct": 8.94,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2017,
+        "cash_pct": 8.66,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2018,
+        "cash_pct": 9.02,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2019,
+        "cash_pct": 9.38,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/IBBLPBOND",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

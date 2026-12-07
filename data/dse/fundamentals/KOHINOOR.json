@@ -1,0 +1,413 @@
+{
+  "code": "KOHINOOR",
+  "name": "Kohinoor Chemical Company (Bangladesh) PLC.",
+  "sector": "PharmaChem",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1988,
+  "isin": "BD0463KOHCH1",
+  "scrip_code": 18463,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 458751290,
+  "authorized_capital": 500,
+  "shares_outstanding": 45875129,
+  "market_cap": 20854833643.4,
+  "free_float_pct": 49.43367230867,
+  "year_end": "June",
+  "agm_date": "07-12-2025",
+  "website": "www.kohinoor-bd.com",
+  "financial_statements_url": "www.kohinoor-bd.com/finance/",
+  "market_snapshot": {
+    "price": 454.3,
+    "prev_close": 454.6,
+    "open": 454.6,
+    "high": 459.3,
+    "low": 453.4,
+    "as_of_date": "2026-12-06",
+    "week52_low": 450,
+    "week52_high": 565.9,
+    "pe": 26.64516129032258,
+    "eps": 17.05,
+    "nav": 65.16,
+    "dividend_yield": 1.3,
+    "volume": 7103,
+    "trades": 148
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 11.02,
+      "nav": 51.93,
+      "profit": 154.5,
+      "pe": 40.1,
+      "comprehensive": 192.09,
+      "oci": 37.59,
+      "epsContBasicOriginal": 11.02,
+      "epsContBasicRestated": 9.19,
+      "navOriginal": 51.93,
+      "navRestated": 43.28,
+      "pco": 154.5,
+      "profitForYear": 154.5,
+      "peContBasicOriginal": 40.1,
+      "dividendPct": "10.00, 20%B",
+      "dividendYield": 0.23
+    },
+    {
+      "year": 2019,
+      "epsBasic": 10.37,
+      "nav": 52.42,
+      "profit": 174.35,
+      "pe": 37.1,
+      "comprehensive": 167.78,
+      "oci": -6.57,
+      "epsContBasicOriginal": 10.37,
+      "epsContBasicRestated": 8.64,
+      "navOriginal": 52.42,
+      "navRestated": 43.68,
+      "pco": 174.35,
+      "profitForYear": 174.35,
+      "peContBasicOriginal": 37.1,
+      "dividendPct": "20.00, 20%B",
+      "dividendYield": 0.52
+    },
+    {
+      "year": 2020,
+      "epsBasic": 8.32,
+      "nav": 49.34,
+      "profit": 167.96,
+      "pe": 56.81,
+      "comprehensive": 149,
+      "oci": -18.96,
+      "epsContBasicOriginal": 8.32,
+      "epsContBasicRestated": 7.57,
+      "navOriginal": 49.34,
+      "navRestated": 44.85,
+      "pco": 167.96,
+      "profitForYear": 167.96,
+      "peContBasicOriginal": 56.81,
+      "dividendPct": "35.00, 10% B",
+      "dividendYield": 0.74
+    },
+    {
+      "year": 2021,
+      "epsBasic": 10.54,
+      "nav": 55.58,
+      "profit": 234,
+      "pe": 38.08,
+      "comprehensive": 317.08,
+      "oci": 83.08,
+      "epsContBasicOriginal": 10.54,
+      "epsContBasicRestated": 9.17,
+      "navOriginal": 55.58,
+      "navRestated": 48.33,
+      "pco": 234,
+      "profitForYear": 234,
+      "peContBasicOriginal": 38.08,
+      "dividendPct": "35.00, 15%B",
+      "dividendYield": 0.87
+    },
+    {
+      "year": 2022,
+      "epsBasic": 12.41,
+      "nav": 58.49,
+      "profit": 316.76,
+      "pe": 29.96,
+      "comprehensive": 339.23,
+      "oci": 22.47,
+      "epsContBasicOriginal": 12.41,
+      "epsContBasicRestated": 10.34,
+      "navOriginal": 58.49,
+      "navRestated": 48.74,
+      "pco": 316.76,
+      "profitForYear": 316.76,
+      "peContBasicOriginal": 29.96,
+      "dividendPct": "20.00, 20% B",
+      "dividendYield": 0.54
+    },
+    {
+      "year": 2023,
+      "epsBasic": 12.31,
+      "nav": 59.46,
+      "profit": 377.26,
+      "pe": 37.26,
+      "comprehensive": 379.82,
+      "oci": 2.56,
+      "epsContBasicOriginal": 12.31,
+      "navOriginal": 59.46,
+      "pco": 377.26,
+      "profitForYear": 377.26,
+      "peContBasicOriginal": 37.26,
+      "dividendPct": "40.00, 10%B",
+      "dividendYield": 0.87
+    },
+    {
+      "year": 2024,
+      "epsBasic": 15.12,
+      "nav": 60.35,
+      "profit": 509.53,
+      "pe": 40.03,
+      "comprehensive": 315.31,
+      "oci": -194.22,
+      "epsContBasicOriginal": 15.12,
+      "epsContBasicRestated": 13.74,
+      "navOriginal": 60.35,
+      "navRestated": 54.86,
+      "pco": 509.53,
+      "profitForYear": 509.53,
+      "peContBasicOriginal": 40.03,
+      "dividendPct": "50.00,  10%B",
+      "dividendYield": 0.83
+    },
+    {
+      "year": 2025,
+      "epsBasic": 17.05,
+      "nav": 65.16,
+      "profit": 632.02,
+      "pe": 29.33,
+      "comprehensive": 632.02,
+      "oci": 0,
+      "epsContBasicOriginal": 17.05,
+      "navOriginal": 65.16,
+      "pco": 632.02,
+      "profitForYear": 632.02,
+      "peContBasicOriginal": 29.33,
+      "dividendPct": "65.00, 10%B",
+      "dividendYield": 1.3
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 35,
+      "stock_pct": 15,
+      "yield_pct": 0.87,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 20,
+      "stock_pct": 20,
+      "yield_pct": 0.54,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 40,
+      "stock_pct": 10,
+      "yield_pct": 0.87,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 50,
+      "stock_pct": 10,
+      "yield_pct": 0.83,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 65,
+      "stock_pct": 10,
+      "yield_pct": 1.3,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 50.57,
+        "government": 0,
+        "institution": 13.79,
+        "foreign": 0.04,
+        "public": 35.6
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 50.57,
+        "government": 0,
+        "institution": 14.73,
+        "foreign": 0.01,
+        "public": 34.69
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 50.57,
+        "government": 0,
+        "institution": 14.7,
+        "foreign": 0.01,
+        "public": 34.72
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 454.3,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 45875129,
+      "week52_low": 450,
+      "week52_high": 565.9
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 11.02
+      },
+      {
+        "year": 2019,
+        "eps": 10.37
+      },
+      {
+        "year": 2020,
+        "eps": 8.32
+      },
+      {
+        "year": 2021,
+        "eps": 10.54
+      },
+      {
+        "year": 2022,
+        "eps": 12.41
+      },
+      {
+        "year": 2023,
+        "eps": 12.31
+      },
+      {
+        "year": 2024,
+        "eps": 15.12
+      },
+      {
+        "year": 2025,
+        "eps": 17.05
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 51.93
+      },
+      {
+        "year": 2019,
+        "nav": 52.42
+      },
+      {
+        "year": 2020,
+        "nav": 49.34
+      },
+      {
+        "year": 2021,
+        "nav": 55.58
+      },
+      {
+        "year": 2022,
+        "nav": 58.49
+      },
+      {
+        "year": 2023,
+        "nav": 59.46
+      },
+      {
+        "year": 2024,
+        "nav": 60.35
+      },
+      {
+        "year": 2025,
+        "nav": 65.16
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 154.5
+      },
+      {
+        "year": 2019,
+        "profit_mn": 174.35
+      },
+      {
+        "year": 2020,
+        "profit_mn": 167.96
+      },
+      {
+        "year": 2021,
+        "profit_mn": 234
+      },
+      {
+        "year": 2022,
+        "profit_mn": 316.76
+      },
+      {
+        "year": 2023,
+        "profit_mn": 377.26
+      },
+      {
+        "year": 2024,
+        "profit_mn": 509.53
+      },
+      {
+        "year": 2025,
+        "profit_mn": 632.02
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 35,
+        "stock_pct": 15,
+        "yield_pct": 0.87,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 20,
+        "stock_pct": 20,
+        "yield_pct": 0.54,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 40,
+        "stock_pct": 10,
+        "yield_pct": 0.87,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 50,
+        "stock_pct": 10,
+        "yield_pct": 0.83,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 65,
+        "stock_pct": 10,
+        "yield_pct": 1.3,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/KOHINOOR",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

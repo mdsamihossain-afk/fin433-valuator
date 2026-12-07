@@ -1,0 +1,411 @@
+{
+  "code": "REPUBLIC",
+  "name": "Republic Insurance PLC.",
+  "sector": "Insurance",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2009,
+  "isin": "BD0739REPIC1",
+  "scrip_code": 25739,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 547041560,
+  "authorized_capital": 1000,
+  "shares_outstanding": 54704156,
+  "market_cap": 2084228343.6000001,
+  "free_float_pct": 49.747251378853,
+  "year_end": "December",
+  "agm_date": "29-06-2026",
+  "website": "www.riplcbd.com",
+  "financial_statements_url": "https://www.riplcbd.com/page/audited_financial_statement",
+  "market_snapshot": {
+    "price": 39.4,
+    "prev_close": 38.1,
+    "open": 38.2,
+    "high": 39.8,
+    "low": 38.2,
+    "as_of_date": "2026-12-06",
+    "week52_low": 25.8,
+    "week52_high": 46,
+    "pe": 20.95744680851064,
+    "eps": 1.88,
+    "nav": 19.7,
+    "dividend_yield": 3.77,
+    "volume": 324562,
+    "trades": 545
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 1.55,
+      "nav": 14.82,
+      "profit": 61.18,
+      "pe": 16.23,
+      "comprehensive": 61.18,
+      "oci": 0,
+      "epsContBasicOriginal": 1.55,
+      "epsContBasicRestated": 1.41,
+      "navOriginal": 14.82,
+      "navRestated": 13.47,
+      "pco": 61.18,
+      "profitForYear": 61.18,
+      "peContBasicOriginal": 16.23,
+      "peContBasicRestated": 17.85,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": 2.02,
+      "nav": 15.49,
+      "profit": 87.45,
+      "pe": 12.49,
+      "comprehensive": 87.45,
+      "oci": 0,
+      "epsContBasicOriginal": 2.02,
+      "epsContBasicRestated": 1.89,
+      "navOriginal": 15.49,
+      "navRestated": 14.48,
+      "pco": 87.45,
+      "profitForYear": 87.45,
+      "peContBasicOriginal": 12.49,
+      "dividendPct": "7.00, 7%B",
+      "dividendYield": 2.78
+    },
+    {
+      "year": 2020,
+      "epsBasic": 2.36,
+      "nav": 16.18,
+      "profit": 109.46,
+      "pe": 23.55,
+      "comprehensive": 109.46,
+      "oci": 0,
+      "epsContBasicOriginal": 2.36,
+      "epsContBasicRestated": 2.21,
+      "navOriginal": 16.18,
+      "navRestated": 15.12,
+      "pco": 109.46,
+      "profitForYear": 109.46,
+      "peContBasicOriginal": 23.55,
+      "dividendPct": "7.00, 7% B",
+      "dividendYield": 1.26
+    },
+    {
+      "year": 2021,
+      "epsBasic": 2.38,
+      "nav": 16.85,
+      "profit": 118.24,
+      "pe": 22.24,
+      "comprehensive": 118.24,
+      "oci": 0,
+      "epsContBasicOriginal": 2.38,
+      "epsContBasicRestated": 2.27,
+      "navOriginal": 16.85,
+      "navRestated": 16.05,
+      "pco": 118.24,
+      "profitForYear": 118.24,
+      "peContBasicOriginal": 22.24,
+      "dividendPct": "10.00, 5%B",
+      "dividendYield": 1.89
+    },
+    {
+      "year": 2022,
+      "epsBasic": 1.96,
+      "nav": 17.06,
+      "profit": 102.09,
+      "pe": 17.04,
+      "comprehensive": 102.09,
+      "oci": 0,
+      "epsContBasicOriginal": 1.96,
+      "navOriginal": 17.06,
+      "pco": 102.09,
+      "profitForYear": 102.09,
+      "peContBasicOriginal": 17.04,
+      "dividendPct": "10.50",
+      "dividendYield": 3.14
+    },
+    {
+      "year": 2023,
+      "epsBasic": 2.31,
+      "nav": 18.32,
+      "profit": 120.53,
+      "pe": 17.38,
+      "comprehensive": 120.53,
+      "oci": 0,
+      "epsContBasicOriginal": 2.31,
+      "navOriginal": 18.32,
+      "pco": 120.53,
+      "profitForYear": 120.53,
+      "peContBasicOriginal": 17.38,
+      "dividendPct": "11.00",
+      "dividendYield": 2.74
+    },
+    {
+      "year": 2024,
+      "epsBasic": 2.09,
+      "nav": 19.31,
+      "profit": 108.85,
+      "pe": 14.07,
+      "comprehensive": 108.85,
+      "oci": 0,
+      "epsContBasicOriginal": 2.09,
+      "epsContBasicRestated": 1.99,
+      "navOriginal": 19.31,
+      "navRestated": 18.39,
+      "pco": 108.85,
+      "profitForYear": 108.85,
+      "peContBasicOriginal": 14.07,
+      "dividendPct": "6.00, 5%B",
+      "dividendYield": 2.04
+    },
+    {
+      "year": 2025,
+      "epsBasic": 1.88,
+      "nav": 19.7,
+      "profit": 102.81,
+      "pe": 14.47,
+      "comprehensive": 102.81,
+      "oci": 0,
+      "epsContBasicOriginal": 1.88,
+      "navOriginal": 19.7,
+      "pco": 102.81,
+      "profitForYear": 102.81,
+      "peContBasicOriginal": 14.47,
+      "dividendPct": "10.25",
+      "dividendYield": 3.77
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 10,
+      "stock_pct": 5,
+      "yield_pct": 1.89,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 10.5,
+      "stock_pct": 0,
+      "yield_pct": 3.14,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 11,
+      "stock_pct": 0,
+      "yield_pct": 2.74,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 6,
+      "stock_pct": 5,
+      "yield_pct": 2.04,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 10.25,
+      "stock_pct": 0,
+      "yield_pct": 3.77,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 41.67,
+        "government": 0,
+        "institution": 17.94,
+        "foreign": 0,
+        "public": 40.39
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 44.76,
+        "government": 0,
+        "institution": 19,
+        "foreign": 0,
+        "public": 36.24
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 44.76,
+        "government": 0,
+        "institution": 19.26,
+        "foreign": 0,
+        "public": 35.98
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 39.4,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 54704156,
+      "week52_low": 25.8,
+      "week52_high": 46
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 1.55
+      },
+      {
+        "year": 2019,
+        "eps": 2.02
+      },
+      {
+        "year": 2020,
+        "eps": 2.36
+      },
+      {
+        "year": 2021,
+        "eps": 2.38
+      },
+      {
+        "year": 2022,
+        "eps": 1.96
+      },
+      {
+        "year": 2023,
+        "eps": 2.31
+      },
+      {
+        "year": 2024,
+        "eps": 2.09
+      },
+      {
+        "year": 2025,
+        "eps": 1.88
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 14.82
+      },
+      {
+        "year": 2019,
+        "nav": 15.49
+      },
+      {
+        "year": 2020,
+        "nav": 16.18
+      },
+      {
+        "year": 2021,
+        "nav": 16.85
+      },
+      {
+        "year": 2022,
+        "nav": 17.06
+      },
+      {
+        "year": 2023,
+        "nav": 18.32
+      },
+      {
+        "year": 2024,
+        "nav": 19.31
+      },
+      {
+        "year": 2025,
+        "nav": 19.7
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 61.18
+      },
+      {
+        "year": 2019,
+        "profit_mn": 87.45
+      },
+      {
+        "year": 2020,
+        "profit_mn": 109.46
+      },
+      {
+        "year": 2021,
+        "profit_mn": 118.24
+      },
+      {
+        "year": 2022,
+        "profit_mn": 102.09
+      },
+      {
+        "year": 2023,
+        "profit_mn": 120.53
+      },
+      {
+        "year": 2024,
+        "profit_mn": 108.85
+      },
+      {
+        "year": 2025,
+        "profit_mn": 102.81
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 10,
+        "stock_pct": 5,
+        "yield_pct": 1.89,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 10.5,
+        "stock_pct": 0,
+        "yield_pct": 3.14,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 11,
+        "stock_pct": 0,
+        "yield_pct": 2.74,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 6,
+        "stock_pct": 5,
+        "yield_pct": 2.04,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 10.25,
+        "stock_pct": 0,
+        "yield_pct": 3.77,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/REPUBLIC",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

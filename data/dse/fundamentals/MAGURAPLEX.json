@@ -1,0 +1,397 @@
+{
+  "code": "MAGURAPLEX",
+  "name": "Magura Multiplex PLC.",
+  "sector": "PaperPrint",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1990,
+  "isin": "BD0506PAPPL2",
+  "scrip_code": 19506,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 370042220,
+  "authorized_capital": 600,
+  "shares_outstanding": 37004222,
+  "market_cap": 2656903139.6,
+  "free_float_pct": 46.098837098928,
+  "year_end": "June",
+  "agm_date": "29-12-2025",
+  "website": "https://maguramultiplex.com.bd/",
+  "financial_statements_url": "https://maguramultiplex.com.bd/index.php?page=InvestorRelations",
+  "market_snapshot": {
+    "price": 72.1,
+    "prev_close": 71.8,
+    "open": 73,
+    "high": 73.5,
+    "low": 71,
+    "as_of_date": "2026-12-06",
+    "week52_low": 71,
+    "week52_high": 98.6,
+    "pe": 20.027777777777775,
+    "eps": 3.6,
+    "nav": 74.79,
+    "dividend_yield": 1.34,
+    "volume": 239987,
+    "trades": 902
+  },
+  "annual_financials": [
+    {
+      "year": 2008,
+      "epsBasic": -6.25,
+      "nav": 84.74,
+      "profit": -1.87,
+      "epsContBasicOriginal": -6.25,
+      "navOriginal": 84.74,
+      "pco": -1.87,
+      "profitForYear": -1.87
+    },
+    {
+      "year": 2019,
+      "epsBasic": 15.15,
+      "nav": 76.85,
+      "profit": 50.9,
+      "pe": 0.79,
+      "comprehensive": 50.9,
+      "oci": 0,
+      "epsContBasicOriginal": 15.15,
+      "navOriginal": 76.85,
+      "pco": 50.9,
+      "profitForYear": 50.9,
+      "peContBasicOriginal": 0.79
+    },
+    {
+      "year": 2020,
+      "epsBasic": 7.1,
+      "nav": 83.95,
+      "profit": 23.84,
+      "pe": 1.69,
+      "comprehensive": 23.84,
+      "oci": 0,
+      "epsContBasicOriginal": 7.1,
+      "epsContBasicRestated": 6.39,
+      "navOriginal": 83.95,
+      "navRestated": 75.63,
+      "pco": 23.84,
+      "profitForYear": 23.84,
+      "peContBasicOriginal": 1.69,
+      "dividendPct": "11.00, 11% B",
+      "dividendYield": 9.17
+    },
+    {
+      "year": 2021,
+      "epsBasic": 1.34,
+      "nav": 27.97,
+      "profit": 14,
+      "pe": 44.48,
+      "comprehensive": 14,
+      "oci": 0,
+      "epsContBasicOriginal": 1.34,
+      "navOriginal": 27.97,
+      "pco": 14,
+      "profitForYear": 14,
+      "peContBasicOriginal": 44.48,
+      "dividendPct": "10.00",
+      "dividendYield": 1.68
+    },
+    {
+      "year": 2022,
+      "epsBasic": 4.62,
+      "nav": 31.59,
+      "profit": 48.23,
+      "pe": 39.21,
+      "comprehensive": 48.23,
+      "oci": 0,
+      "epsContBasicOriginal": 4.62,
+      "navOriginal": 31.59,
+      "pco": 48.23,
+      "profitForYear": 48.23,
+      "peContBasicOriginal": 39.21,
+      "dividendPct": "8.00",
+      "dividendYield": 0.44
+    },
+    {
+      "year": 2023,
+      "epsBasic": 4.71,
+      "nav": 35.5,
+      "profit": 49.23,
+      "pe": 58.37,
+      "comprehensive": 49.23,
+      "oci": 0,
+      "epsContBasicOriginal": 4.71,
+      "epsContBasicRestated": 4.36,
+      "navOriginal": 35.5,
+      "navRestated": 32.87,
+      "pco": 49.23,
+      "profitForYear": 49.23,
+      "peContBasicOriginal": 58.37,
+      "dividendPct": "12.00, 8%B",
+      "dividendYield": 0.44
+    },
+    {
+      "year": 2024,
+      "epsBasic": 2.52,
+      "nav": 72.59,
+      "profit": 74.57,
+      "pe": 61.41,
+      "comprehensive": 74.57,
+      "oci": 0,
+      "epsContBasicOriginal": 2.52,
+      "navOriginal": 72.59,
+      "pco": 74.57,
+      "profitForYear": 74.57,
+      "peContBasicOriginal": 61.41,
+      "dividendPct": "14.00",
+      "dividendYield": 0.9
+    },
+    {
+      "year": 2025,
+      "epsBasic": 3.6,
+      "nav": 74.79,
+      "profit": 106.63,
+      "pe": 22.74,
+      "comprehensive": 106.63,
+      "oci": 0,
+      "epsContBasicOriginal": 3.6,
+      "navOriginal": 74.79,
+      "pco": 106.63,
+      "profitForYear": 106.63,
+      "peContBasicOriginal": 22.74,
+      "dividendPct": "11.00",
+      "dividendYield": 1.34
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 1.68,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 8,
+      "stock_pct": 0,
+      "yield_pct": 0.44,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 12,
+      "stock_pct": 8,
+      "yield_pct": 0.44,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 14,
+      "stock_pct": 0,
+      "yield_pct": 0.9,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 11,
+      "stock_pct": 0,
+      "yield_pct": 1.34,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 45.81,
+        "government": 0,
+        "institution": 9.45,
+        "foreign": 0,
+        "public": 44.74
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 45.81,
+        "government": 0,
+        "institution": 5.68,
+        "foreign": 0,
+        "public": 48.51
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 45.81,
+        "government": 0,
+        "institution": 6.76,
+        "foreign": 0,
+        "public": 47.43
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 72.1,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 37004222,
+      "week52_low": 71,
+      "week52_high": 98.6
+    },
+    "annual_eps": [
+      {
+        "year": 2008,
+        "eps": -6.25
+      },
+      {
+        "year": 2019,
+        "eps": 15.15
+      },
+      {
+        "year": 2020,
+        "eps": 7.1
+      },
+      {
+        "year": 2021,
+        "eps": 1.34
+      },
+      {
+        "year": 2022,
+        "eps": 4.62
+      },
+      {
+        "year": 2023,
+        "eps": 4.71
+      },
+      {
+        "year": 2024,
+        "eps": 2.52
+      },
+      {
+        "year": 2025,
+        "eps": 3.6
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2008,
+        "nav": 84.74
+      },
+      {
+        "year": 2019,
+        "nav": 76.85
+      },
+      {
+        "year": 2020,
+        "nav": 83.95
+      },
+      {
+        "year": 2021,
+        "nav": 27.97
+      },
+      {
+        "year": 2022,
+        "nav": 31.59
+      },
+      {
+        "year": 2023,
+        "nav": 35.5
+      },
+      {
+        "year": 2024,
+        "nav": 72.59
+      },
+      {
+        "year": 2025,
+        "nav": 74.79
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2008,
+        "profit_mn": -1.87
+      },
+      {
+        "year": 2019,
+        "profit_mn": 50.9
+      },
+      {
+        "year": 2020,
+        "profit_mn": 23.84
+      },
+      {
+        "year": 2021,
+        "profit_mn": 14
+      },
+      {
+        "year": 2022,
+        "profit_mn": 48.23
+      },
+      {
+        "year": 2023,
+        "profit_mn": 49.23
+      },
+      {
+        "year": 2024,
+        "profit_mn": 74.57
+      },
+      {
+        "year": 2025,
+        "profit_mn": 106.63
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 1.68,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 8,
+        "stock_pct": 0,
+        "yield_pct": 0.44,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 12,
+        "stock_pct": 8,
+        "yield_pct": 0.44,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 14,
+        "stock_pct": 0,
+        "yield_pct": 0.9,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 11,
+        "stock_pct": 0,
+        "yield_pct": 1.34,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/MAGURAPLEX",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

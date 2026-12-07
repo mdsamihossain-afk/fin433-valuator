@@ -1,0 +1,381 @@
+{
+  "code": "MIRACLEIND",
+  "name": "Miracle Industries Ltd.",
+  "sector": "Misc",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2000,
+  "isin": "BD0637MIRCL9",
+  "scrip_code": 99637,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 352180550,
+  "authorized_capital": 500,
+  "shares_outstanding": 35218055,
+  "market_cap": 1112890538,
+  "free_float_pct": 69.739021646709,
+  "year_end": "June",
+  "agm_date": "23-12-2025",
+  "website": "www.miracle.com.bd",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 31.2,
+    "prev_close": 31.6,
+    "open": 31.7,
+    "high": 32.3,
+    "low": 31.1,
+    "as_of_date": "2026-12-06",
+    "week52_low": 24.2,
+    "week52_high": 36.4,
+    "pe": 0,
+    "eps": -2.3,
+    "nav": 11.32,
+    "dividend_yield": 0,
+    "volume": 149171,
+    "trades": 299
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 1,
+      "nav": 41.71,
+      "profit": 31.44,
+      "pe": 42.58,
+      "comprehensive": 31.44,
+      "oci": 0,
+      "epsContBasicOriginal": 1,
+      "epsContBasicRestated": 0.93,
+      "navOriginal": 41.71,
+      "navRestated": 38.62,
+      "pco": 31.44,
+      "profitForYear": 31.44,
+      "peContBasicOriginal": 42.58,
+      "dividendPct": "8%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": 0.23,
+      "nav": 38.85,
+      "profit": 7.71,
+      "pe": 120.32,
+      "comprehensive": 7.71,
+      "oci": 0,
+      "epsContBasicOriginal": 0.23,
+      "epsContBasicRestated": 0.22,
+      "navOriginal": 38.85,
+      "navRestated": 37.36,
+      "pco": 7.71,
+      "profitForYear": 7.71,
+      "peContBasicOriginal": 120.32,
+      "dividendPct": "4%B"
+    },
+    {
+      "year": 2020,
+      "epsBasic": -3.62,
+      "nav": 31.93,
+      "profit": -127.36,
+      "comprehensive": -127.36,
+      "oci": 0,
+      "epsContBasicOriginal": -3.62,
+      "navOriginal": 31.93,
+      "pco": -127.36,
+      "profitForYear": -127.36,
+      "dividendPct": "1.00",
+      "dividendYield": 0.58
+    },
+    {
+      "year": 2021,
+      "epsBasic": -1.85,
+      "nav": 30.41,
+      "profit": -65.14,
+      "comprehensive": -65.14,
+      "oci": 0,
+      "epsContBasicOriginal": -1.85,
+      "navOriginal": 30.41,
+      "pco": -65.14,
+      "profitForYear": -65.14
+    },
+    {
+      "year": 2022,
+      "epsBasic": -3.79,
+      "nav": 19.94,
+      "profit": -133.5,
+      "comprehensive": -133.5,
+      "oci": 0,
+      "epsContBasicOriginal": -3.79,
+      "navOriginal": 19.94,
+      "pco": -133.5,
+      "profitForYear": -133.5
+    },
+    {
+      "year": 2023,
+      "epsBasic": -2.47,
+      "nav": 17.46,
+      "profit": -87.13,
+      "comprehensive": -87.13,
+      "oci": 0,
+      "epsContBasicOriginal": -2.47,
+      "navOriginal": 17.46,
+      "pco": -87.13,
+      "profitForYear": -87.13
+    },
+    {
+      "year": 2024,
+      "epsBasic": -2.86,
+      "nav": 13.62,
+      "profit": -100.66,
+      "comprehensive": -100.66,
+      "oci": 0,
+      "epsContBasicOriginal": -2.86,
+      "navOriginal": 13.62,
+      "pco": -100.66,
+      "profitForYear": -100.66
+    },
+    {
+      "year": 2025,
+      "epsBasic": -2.3,
+      "nav": 11.32,
+      "profit": -81.1,
+      "comprehensive": -81.1,
+      "oci": 0,
+      "epsContBasicOriginal": -2.3,
+      "navOriginal": 11.32,
+      "pco": -81.1,
+      "profitForYear": -81.1
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 30.26,
+        "government": 0,
+        "institution": 4.89,
+        "foreign": 0.2,
+        "public": 64.65
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 30.26,
+        "government": 0,
+        "institution": 4.89,
+        "foreign": 0.2,
+        "public": 64.65
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 30.26,
+        "government": 0,
+        "institution": 4.89,
+        "foreign": 0.2,
+        "public": 64.65
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 31.2,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 35218055,
+      "week52_low": 24.2,
+      "week52_high": 36.4
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 1
+      },
+      {
+        "year": 2019,
+        "eps": 0.23
+      },
+      {
+        "year": 2020,
+        "eps": -3.62
+      },
+      {
+        "year": 2021,
+        "eps": -1.85
+      },
+      {
+        "year": 2022,
+        "eps": -3.79
+      },
+      {
+        "year": 2023,
+        "eps": -2.47
+      },
+      {
+        "year": 2024,
+        "eps": -2.86
+      },
+      {
+        "year": 2025,
+        "eps": -2.3
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 41.71
+      },
+      {
+        "year": 2019,
+        "nav": 38.85
+      },
+      {
+        "year": 2020,
+        "nav": 31.93
+      },
+      {
+        "year": 2021,
+        "nav": 30.41
+      },
+      {
+        "year": 2022,
+        "nav": 19.94
+      },
+      {
+        "year": 2023,
+        "nav": 17.46
+      },
+      {
+        "year": 2024,
+        "nav": 13.62
+      },
+      {
+        "year": 2025,
+        "nav": 11.32
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 31.44
+      },
+      {
+        "year": 2019,
+        "profit_mn": 7.71
+      },
+      {
+        "year": 2020,
+        "profit_mn": -127.36
+      },
+      {
+        "year": 2021,
+        "profit_mn": -65.14
+      },
+      {
+        "year": 2022,
+        "profit_mn": -133.5
+      },
+      {
+        "year": 2023,
+        "profit_mn": -87.13
+      },
+      {
+        "year": 2024,
+        "profit_mn": -100.66
+      },
+      {
+        "year": 2025,
+        "profit_mn": -81.1
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/MIRACLEIND",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

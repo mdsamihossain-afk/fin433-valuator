@@ -1,0 +1,399 @@
+{
+  "code": "NFML",
+  "name": "National Feed Mill Limited",
+  "sector": "Misc",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2015,
+  "isin": "BD0640NFML03",
+  "scrip_code": 99640,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 933613240,
+  "authorized_capital": 2000,
+  "shares_outstanding": 93361324,
+  "market_cap": 1391083727.6000001,
+  "free_float_pct": 69.599920198218,
+  "year_end": "June",
+  "agm_date": "01-03-2026",
+  "website": "www.nationalgroup-bd.com",
+  "financial_statements_url": "https://www.nationalgroup-bd.com/investors",
+  "market_snapshot": {
+    "price": 14.5,
+    "prev_close": 14.9,
+    "open": 15,
+    "high": 15.1,
+    "low": 14.4,
+    "as_of_date": "2026-12-06",
+    "week52_low": 11.7,
+    "week52_high": 24.2,
+    "pe": 483.33333333333337,
+    "eps": 0.03,
+    "nav": 11.09,
+    "dividend_yield": 0.1,
+    "volume": 470830,
+    "trades": 525
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 0.56,
+      "nav": 13.19,
+      "profit": 45.31,
+      "pe": 23.33,
+      "comprehensive": 45.31,
+      "oci": 0,
+      "epsContBasicOriginal": 0.56,
+      "navOriginal": 13.19,
+      "pco": 45.31,
+      "profitForYear": 45.31,
+      "peContBasicOriginal": 23.33,
+      "dividendPct": "3%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": 0.15,
+      "nav": 12.71,
+      "profit": 12.56,
+      "pe": 71.53,
+      "comprehensive": 12.56,
+      "oci": 0,
+      "epsContBasicOriginal": 0.15,
+      "epsContBasicRestated": 0.53,
+      "navOriginal": 12.71,
+      "navRestated": 12.57,
+      "pco": 12.56,
+      "profitForYear": 12.56,
+      "peContBasicOriginal": 71.53,
+      "peContBasicRestated": 24.5,
+      "dividendPct": "1%B"
+    },
+    {
+      "year": 2020,
+      "epsBasic": 0.17,
+      "nav": 12.76,
+      "profit": 14.72,
+      "pe": 50.6,
+      "comprehensive": 14.72,
+      "oci": 0,
+      "epsContBasicOriginal": 0.17,
+      "epsContBasicRestated": 0.16,
+      "navOriginal": 12.76,
+      "navRestated": 11.81,
+      "pco": 14.72,
+      "profitForYear": 14.72,
+      "peContBasicOriginal": 50.6,
+      "dividendPct": "2.00, 8% B",
+      "dividendYield": 2.3
+    },
+    {
+      "year": 2021,
+      "epsBasic": 0.18,
+      "nav": 11.87,
+      "profit": 16.8,
+      "pe": 214.53,
+      "comprehensive": 16.8,
+      "oci": 0,
+      "epsContBasicOriginal": 0.18,
+      "epsContBasicRestated": 0.18,
+      "navOriginal": 11.87,
+      "navRestated": 11.75,
+      "pco": 16.8,
+      "profitForYear": 16.8,
+      "peContBasicOriginal": 214.53,
+      "dividendPct": "1%B"
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.08,
+      "nav": 11.75,
+      "profit": 7.66,
+      "pe": 223.14,
+      "comprehensive": 7.66,
+      "oci": 0,
+      "epsContBasicOriginal": 0.08,
+      "navOriginal": 11.75,
+      "pco": 7.66,
+      "profitForYear": 7.66,
+      "peContBasicOriginal": 223.14,
+      "dividendPct": "1.00",
+      "dividendYield": 0.55
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.02,
+      "nav": 11.78,
+      "profit": 1.87,
+      "pe": 891.38,
+      "comprehensive": 1.87,
+      "oci": 0,
+      "epsContBasicOriginal": 0.02,
+      "navOriginal": 11.78,
+      "pco": 1.87,
+      "profitForYear": 1.87,
+      "peContBasicOriginal": 891.38
+    },
+    {
+      "year": 2024,
+      "epsBasic": -0.71,
+      "nav": 11.07,
+      "profit": -66.56,
+      "comprehensive": -66.56,
+      "oci": 0,
+      "epsContBasicOriginal": -0.71,
+      "navOriginal": 11.07,
+      "pco": -66.56,
+      "profitForYear": -66.56
+    },
+    {
+      "year": 2025,
+      "epsBasic": 0.03,
+      "nav": 11.09,
+      "profit": 2.35,
+      "pe": 408.46,
+      "comprehensive": 2.35,
+      "oci": 0,
+      "epsContBasicOriginal": 0.03,
+      "navOriginal": 11.09,
+      "pco": 2.35,
+      "profitForYear": 2.35,
+      "peContBasicOriginal": 408.46,
+      "dividendPct": "0.10",
+      "dividendYield": 0.1
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 1,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 0.55,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0.1,
+      "stock_pct": 0,
+      "yield_pct": 0.1,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 30.4,
+        "government": 0,
+        "institution": 6.45,
+        "foreign": 0.11,
+        "public": 63.04
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 30.4,
+        "government": 0,
+        "institution": 5.25,
+        "foreign": 0,
+        "public": 64.35
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 30.4,
+        "government": 0,
+        "institution": 5.32,
+        "foreign": 0,
+        "public": 64.28
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 14.5,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 93361324,
+      "week52_low": 11.7,
+      "week52_high": 24.2
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 0.56
+      },
+      {
+        "year": 2019,
+        "eps": 0.15
+      },
+      {
+        "year": 2020,
+        "eps": 0.17
+      },
+      {
+        "year": 2021,
+        "eps": 0.18
+      },
+      {
+        "year": 2022,
+        "eps": 0.08
+      },
+      {
+        "year": 2023,
+        "eps": 0.02
+      },
+      {
+        "year": 2024,
+        "eps": -0.71
+      },
+      {
+        "year": 2025,
+        "eps": 0.03
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 13.19
+      },
+      {
+        "year": 2019,
+        "nav": 12.71
+      },
+      {
+        "year": 2020,
+        "nav": 12.76
+      },
+      {
+        "year": 2021,
+        "nav": 11.87
+      },
+      {
+        "year": 2022,
+        "nav": 11.75
+      },
+      {
+        "year": 2023,
+        "nav": 11.78
+      },
+      {
+        "year": 2024,
+        "nav": 11.07
+      },
+      {
+        "year": 2025,
+        "nav": 11.09
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 45.31
+      },
+      {
+        "year": 2019,
+        "profit_mn": 12.56
+      },
+      {
+        "year": 2020,
+        "profit_mn": 14.72
+      },
+      {
+        "year": 2021,
+        "profit_mn": 16.8
+      },
+      {
+        "year": 2022,
+        "profit_mn": 7.66
+      },
+      {
+        "year": 2023,
+        "profit_mn": 1.87
+      },
+      {
+        "year": 2024,
+        "profit_mn": -66.56
+      },
+      {
+        "year": 2025,
+        "profit_mn": 2.35
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 1,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 0.55,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0.1,
+        "stock_pct": 0,
+        "yield_pct": 0.1,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/NFML",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

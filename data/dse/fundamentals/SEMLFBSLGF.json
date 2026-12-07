@@ -1,0 +1,365 @@
+{
+  "code": "SEMLFBSLGF",
+  "name": "SEML FBLSL Growth Fund",
+  "sector": "MutFund",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2019,
+  "isin": "BD0203SEFGF4",
+  "scrip_code": 12203,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 729445000,
+  "authorized_capital": null,
+  "shares_outstanding": 72944500,
+  "market_cap": 547083750,
+  "free_float_pct": 0,
+  "year_end": "June",
+  "agm_date": "",
+  "website": "www.seml-bd.com",
+  "financial_statements_url": "https://seml-bd.com/admin/files/Auditor%20Report%20of%20SEMLFBLSLGF%20for%202024-25%20(30%20June%202025).pdf",
+  "market_snapshot": {
+    "price": 7.7,
+    "prev_close": 7.5,
+    "open": 7.6,
+    "high": 7.9,
+    "low": 7.5,
+    "as_of_date": "2026-12-06",
+    "week52_low": 4.5,
+    "week52_high": 8.4,
+    "pe": 0,
+    "eps": -0.01,
+    "nav": 9.1,
+    "dividend_yield": 0,
+    "volume": 3415735,
+    "trades": 573
+  },
+  "annual_financials": [
+    {
+      "year": 2019,
+      "epsBasic": 0.38,
+      "nav": 10.7,
+      "profit": 27.6,
+      "pe": 28.54,
+      "comprehensive": 27.6,
+      "oci": 0,
+      "epsContBasicOriginal": 0.38,
+      "navOriginal": 10.7,
+      "pco": 27.6,
+      "profitForYear": 27.6,
+      "peContBasicOriginal": 28.54,
+      "dividendPct": "5.00",
+      "dividendYield": 4.63
+    },
+    {
+      "year": 2020,
+      "epsBasic": 0.27,
+      "nav": 10.47,
+      "profit": 19.78,
+      "pe": 28.76,
+      "comprehensive": 19.78,
+      "oci": 0,
+      "epsContBasicOriginal": 0.27,
+      "navOriginal": 10.47,
+      "pco": 19.78,
+      "profitForYear": 19.78,
+      "peContBasicOriginal": 28.76,
+      "dividendPct": "2.5",
+      "dividendYield": 3.21
+    },
+    {
+      "year": 2021,
+      "epsBasic": 1.87,
+      "nav": 12.4,
+      "profit": 136.55,
+      "pe": 5.34,
+      "comprehensive": 136.55,
+      "oci": 0,
+      "epsContBasicOriginal": 1.87,
+      "navOriginal": 12.4,
+      "pco": 136.55,
+      "profitForYear": 136.55,
+      "peContBasicOriginal": 5.34,
+      "dividendPct": "15.00",
+      "dividendYield": 15
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.93,
+      "nav": 11.54,
+      "profit": 68.19,
+      "pe": 9.41,
+      "comprehensive": 68.19,
+      "oci": 0,
+      "epsContBasicOriginal": 0.93,
+      "navOriginal": 11.54,
+      "pco": 68.19,
+      "profitForYear": 68.19,
+      "peContBasicOriginal": 9.41,
+      "dividendPct": "15.00",
+      "dividendYield": 17.05
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.09,
+      "nav": 10.12,
+      "profit": 6.86,
+      "pe": 89.3,
+      "comprehensive": 6.86,
+      "oci": 0,
+      "epsContBasicOriginal": 0.09,
+      "navOriginal": 10.12,
+      "pco": 6.86,
+      "profitForYear": 6.86,
+      "peContBasicOriginal": 89.3,
+      "dividendPct": "1.00",
+      "dividendYield": 1.19
+    },
+    {
+      "year": 2024,
+      "epsBasic": -0.88,
+      "nav": 9.14,
+      "profit": -64.29,
+      "comprehensive": -64.29,
+      "oci": 0,
+      "epsContBasicOriginal": -0.88,
+      "navOriginal": 9.14,
+      "pco": -64.29,
+      "profitForYear": -64.29
+    },
+    {
+      "year": 2025,
+      "epsBasic": -0.01,
+      "nav": 9.1,
+      "profit": -0.82,
+      "comprehensive": -0.82,
+      "oci": 0,
+      "epsContBasicOriginal": -0.01,
+      "navOriginal": 9.1,
+      "pco": -0.82,
+      "profitForYear": -0.82
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 15,
+      "stock_pct": 0,
+      "yield_pct": 15,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 15,
+      "stock_pct": 0,
+      "yield_pct": 17.05,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 1.19,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 14.39,
+        "government": 0,
+        "institution": 17.31,
+        "foreign": 0,
+        "public": 68.3
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 14.39,
+        "government": 0,
+        "institution": 26.33,
+        "foreign": 0,
+        "public": 59.28
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 14.39,
+        "government": 0,
+        "institution": 25.28,
+        "foreign": 0,
+        "public": 60.33
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 7.7,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 72944500,
+      "week52_low": 4.5,
+      "week52_high": 8.4
+    },
+    "annual_eps": [
+      {
+        "year": 2019,
+        "eps": 0.38
+      },
+      {
+        "year": 2020,
+        "eps": 0.27
+      },
+      {
+        "year": 2021,
+        "eps": 1.87
+      },
+      {
+        "year": 2022,
+        "eps": 0.93
+      },
+      {
+        "year": 2023,
+        "eps": 0.09
+      },
+      {
+        "year": 2024,
+        "eps": -0.88
+      },
+      {
+        "year": 2025,
+        "eps": -0.01
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2019,
+        "nav": 10.7
+      },
+      {
+        "year": 2020,
+        "nav": 10.47
+      },
+      {
+        "year": 2021,
+        "nav": 12.4
+      },
+      {
+        "year": 2022,
+        "nav": 11.54
+      },
+      {
+        "year": 2023,
+        "nav": 10.12
+      },
+      {
+        "year": 2024,
+        "nav": 9.14
+      },
+      {
+        "year": 2025,
+        "nav": 9.1
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2019,
+        "profit_mn": 27.6
+      },
+      {
+        "year": 2020,
+        "profit_mn": 19.78
+      },
+      {
+        "year": 2021,
+        "profit_mn": 136.55
+      },
+      {
+        "year": 2022,
+        "profit_mn": 68.19
+      },
+      {
+        "year": 2023,
+        "profit_mn": 6.86
+      },
+      {
+        "year": 2024,
+        "profit_mn": -64.29
+      },
+      {
+        "year": 2025,
+        "profit_mn": -0.82
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 15,
+        "stock_pct": 0,
+        "yield_pct": 15,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 15,
+        "stock_pct": 0,
+        "yield_pct": 17.05,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 1.19,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/SEMLFBSLGF",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

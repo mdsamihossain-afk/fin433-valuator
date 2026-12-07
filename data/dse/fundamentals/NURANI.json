@@ -1,0 +1,380 @@
+{
+  "code": "NURANI",
+  "name": "Nurani Dyeing & Sweater Limited",
+  "sector": "Textile",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2017,
+  "isin": "BD0475NDSL09",
+  "scrip_code": 17475,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1226250300,
+  "authorized_capital": 1500,
+  "shares_outstanding": 122625030,
+  "market_cap": 331087581,
+  "free_float_pct": 69.065450993162,
+  "year_end": "June",
+  "agm_date": "24-12-2020",
+  "website": "www.ndsl-bd.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 2.6,
+    "prev_close": 2.7,
+    "open": 2.6,
+    "high": 2.7,
+    "low": 2.5,
+    "as_of_date": "2026-12-06",
+    "week52_low": 1.8,
+    "week52_high": 4.6,
+    "pe": 0,
+    "eps": -0.41,
+    "nav": 11.23,
+    "dividend_yield": 0,
+    "volume": 140015,
+    "trades": 56
+  },
+  "annual_financials": [
+    {
+      "year": 2015,
+      "epsBasic": 4.63,
+      "nav": 20.35,
+      "profit": 44.92,
+      "comprehensive": 44.92,
+      "oci": 0,
+      "epsContBasicOriginal": 4.63,
+      "navOriginal": 20.35,
+      "pco": 44.92,
+      "profitForYear": 44.92
+    },
+    {
+      "year": 2015.1,
+      "epsBasic": 1.41,
+      "nav": 14,
+      "profit": 56.45,
+      "comprehensive": 56.45,
+      "oci": 0,
+      "epsContBasicOriginal": 1.41,
+      "navOriginal": 14,
+      "pco": 56.45,
+      "profitForYear": 56.45
+    },
+    {
+      "year": 2015.2,
+      "epsBasic": 0.37,
+      "profit": 14.96,
+      "comprehensive": 14.96,
+      "oci": 0,
+      "epsContBasicOriginal": 0.37,
+      "pco": 14.96,
+      "profitForYear": 14.96
+    },
+    {
+      "year": 2015.3,
+      "epsBasic": 1.79,
+      "nav": 14.37,
+      "profit": 71.41,
+      "comprehensive": 71.41,
+      "oci": 0,
+      "epsContBasicOriginal": 1.79,
+      "epsContDiluted": 0.86,
+      "navOriginal": 14.37,
+      "navDiluted": 12.11,
+      "pco": 71.41,
+      "profitForYear": 71.41
+    },
+    {
+      "year": 2017,
+      "epsBasic": 1.15,
+      "nav": 12.76,
+      "profit": 53.91,
+      "pe": 19.38,
+      "comprehensive": 53.91,
+      "oci": 0,
+      "epsContBasicOriginal": 1.15,
+      "epsContBasicRestated": 0.59,
+      "navOriginal": 12.76,
+      "navRestated": 11.6,
+      "pco": 53.91,
+      "profitForYear": 53.91,
+      "peContBasicOriginal": 19.38,
+      "peContBasicRestated": 37.59,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2018,
+      "epsBasic": 1.5,
+      "nav": 13.1,
+      "profit": 137.05,
+      "pe": 9.39,
+      "comprehensive": 137.05,
+      "oci": 0,
+      "epsContBasicOriginal": 1.5,
+      "navOriginal": 13.1,
+      "pco": 137.05,
+      "profitForYear": 137.05,
+      "peContBasicOriginal": 9.39,
+      "dividendPct": "2.00, 11%B",
+      "dividendYield": 1.42
+    },
+    {
+      "year": 2019,
+      "epsBasic": 1.18,
+      "nav": 12.8,
+      "profit": 119.97,
+      "comprehensive": 119.97,
+      "oci": 0,
+      "epsContBasicOriginal": 1.18,
+      "epsContBasicRestated": 1.08,
+      "navOriginal": 12.8,
+      "navRestated": 11.64,
+      "pco": 119.97,
+      "profitForYear": 119.97,
+      "peBasicOriginal": 14.61,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2020,
+      "epsBasic": -0.41,
+      "nav": 11.23,
+      "profit": -45.99,
+      "comprehensive": -45.99,
+      "oci": 0,
+      "epsContBasicOriginal": -0.41,
+      "navOriginal": 11.23,
+      "pco": -45.99,
+      "profitForYear": -45.99,
+      "dividendPct": "10.00 B"
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2015.3,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2017,
+      "cash_pct": 0,
+      "stock_pct": 10,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2018,
+      "cash_pct": 2,
+      "stock_pct": 11,
+      "yield_pct": 1.42,
+      "rights": ""
+    },
+    {
+      "year": 2019,
+      "cash_pct": 0,
+      "stock_pct": 10,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2020,
+      "cash_pct": 0,
+      "stock_pct": 10,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2020",
+      "pattern": {
+        "sponsor": 30.93,
+        "government": 0,
+        "institution": 17.28,
+        "foreign": 0,
+        "public": 51.79
+      }
+    },
+    {
+      "date": "Jan 31, 2021",
+      "pattern": {
+        "sponsor": 30.93,
+        "government": 0,
+        "institution": 17.28,
+        "foreign": 0,
+        "public": 51.79
+      }
+    },
+    {
+      "date": "Feb 28, 2021",
+      "pattern": {
+        "sponsor": 30.93,
+        "government": 0,
+        "institution": 17.28,
+        "foreign": 0,
+        "public": 51.79
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 2.6,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 122625030,
+      "week52_low": 1.8,
+      "week52_high": 4.6
+    },
+    "annual_eps": [
+      {
+        "year": 2015,
+        "eps": 4.63
+      },
+      {
+        "year": 2015.1,
+        "eps": 1.41
+      },
+      {
+        "year": 2015.2,
+        "eps": 0.37
+      },
+      {
+        "year": 2015.3,
+        "eps": 1.79
+      },
+      {
+        "year": 2017,
+        "eps": 1.15
+      },
+      {
+        "year": 2018,
+        "eps": 1.5
+      },
+      {
+        "year": 2019,
+        "eps": 1.18
+      },
+      {
+        "year": 2020,
+        "eps": -0.41
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2015,
+        "nav": 20.35
+      },
+      {
+        "year": 2015.1,
+        "nav": 14
+      },
+      {
+        "year": 2015.3,
+        "nav": 14.37
+      },
+      {
+        "year": 2017,
+        "nav": 12.76
+      },
+      {
+        "year": 2018,
+        "nav": 13.1
+      },
+      {
+        "year": 2019,
+        "nav": 12.8
+      },
+      {
+        "year": 2020,
+        "nav": 11.23
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2015,
+        "profit_mn": 44.92
+      },
+      {
+        "year": 2015.1,
+        "profit_mn": 56.45
+      },
+      {
+        "year": 2015.2,
+        "profit_mn": 14.96
+      },
+      {
+        "year": 2015.3,
+        "profit_mn": 71.41
+      },
+      {
+        "year": 2017,
+        "profit_mn": 53.91
+      },
+      {
+        "year": 2018,
+        "profit_mn": 137.05
+      },
+      {
+        "year": 2019,
+        "profit_mn": 119.97
+      },
+      {
+        "year": 2020,
+        "profit_mn": -45.99
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2015.3,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2017,
+        "cash_pct": 0,
+        "stock_pct": 10,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2018,
+        "cash_pct": 2,
+        "stock_pct": 11,
+        "yield_pct": 1.42,
+        "rights": ""
+      },
+      {
+        "year": 2019,
+        "cash_pct": 0,
+        "stock_pct": 10,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2020,
+        "cash_pct": 0,
+        "stock_pct": 10,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/NURANI",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

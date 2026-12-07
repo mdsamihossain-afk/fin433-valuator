@@ -1,0 +1,396 @@
+{
+  "code": "INTECH",
+  "name": "Intech Limited",
+  "sector": "IT",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2002,
+  "isin": "BD0644IOL003",
+  "scrip_code": 22644,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 313212260,
+  "authorized_capital": 1200,
+  "shares_outstanding": 31321226,
+  "market_cap": 779898527.4,
+  "free_float_pct": 69.993773551521,
+  "year_end": "June",
+  "agm_date": "18-12-2025",
+  "website": "https://www.intech.com.bd",
+  "financial_statements_url": "https://www.intech.com.bd/",
+  "market_snapshot": {
+    "price": 24.9,
+    "prev_close": 24.9,
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "as_of_date": "2026-12-06",
+    "week52_low": 18.7,
+    "week52_high": 44.1,
+    "pe": 0,
+    "eps": -0.38,
+    "nav": -0.45,
+    "dividend_yield": 0,
+    "volume": 0,
+    "trades": 0
+  },
+  "annual_financials": [
+    {
+      "year": 2015.3,
+      "epsBasic": 1.02,
+      "nav": 11.13,
+      "profit": 23.75,
+      "pe": 11.27,
+      "comprehensive": 23.75,
+      "oci": 0,
+      "epsContBasicOriginal": 1.02,
+      "epsContBasicRestated": 0.93,
+      "navOriginal": 11.13,
+      "navRestated": 10.12,
+      "pco": 23.75,
+      "profitForYear": 23.75,
+      "peContBasicOriginal": 11.27,
+      "peContBasicRestated": 12.37,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2017,
+      "epsBasic": 1.09,
+      "nav": 11.2,
+      "profit": 27.86,
+      "pe": 15.38,
+      "comprehensive": 27.86,
+      "oci": 0,
+      "epsContBasicOriginal": 1.09,
+      "epsContBasicRestated": 0.99,
+      "navOriginal": 11.2,
+      "navRestated": 10.19,
+      "pco": 27.86,
+      "profitForYear": 27.86,
+      "peContBasicOriginal": 15.38,
+      "peContBasicRestated": 16.92,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2018,
+      "epsBasic": 1.25,
+      "nav": 11.44,
+      "profit": 35.33,
+      "pe": 13.58,
+      "comprehensive": 35.33,
+      "oci": 0,
+      "epsContBasicOriginal": 1.25,
+      "epsContBasicRestated": 1.13,
+      "navOriginal": 11.44,
+      "navRestated": 10.31,
+      "pco": 35.33,
+      "profitForYear": 35.33,
+      "peContBasicOriginal": 13.58,
+      "dividendPct": "11%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": 0.39,
+      "nav": 10.7,
+      "profit": 12.36,
+      "pe": 82.12,
+      "comprehensive": 12.36,
+      "oci": 0,
+      "epsContBasicOriginal": 0.39,
+      "navOriginal": 10.7,
+      "pco": 12.36,
+      "profitForYear": 12.36,
+      "peContBasicOriginal": 82.12
+    },
+    {
+      "year": 2020,
+      "epsBasic": 0.15,
+      "nav": 10.7,
+      "profit": 4.63,
+      "pe": 132.62,
+      "comprehensive": 4.63,
+      "oci": 0,
+      "epsContBasicOriginal": 0.15,
+      "navOriginal": 10.7,
+      "pco": 4.63,
+      "profitForYear": 4.63,
+      "peContBasicOriginal": 132.62,
+      "dividendPct": "1.00",
+      "dividendYield": 0.51
+    },
+    {
+      "year": 2023,
+      "epsBasic": -0.74,
+      "nav": -0.21,
+      "profit": -23.21,
+      "comprehensive": -23.21,
+      "oci": 0,
+      "epsContBasicOriginal": -0.74,
+      "navOriginal": -0.21,
+      "pco": -23.21,
+      "profitForYear": -23.21
+    },
+    {
+      "year": 2024,
+      "epsBasic": 0.16,
+      "nav": -0.05,
+      "profit": 5.02,
+      "pe": 134.9,
+      "comprehensive": 5.02,
+      "oci": 0,
+      "epsContBasicOriginal": 0.16,
+      "navOriginal": -0.05,
+      "pco": 5.02,
+      "profitForYear": 5.02,
+      "peContBasicOriginal": 134.9,
+      "dividendPct": "0.20",
+      "dividendYield": 0.09
+    },
+    {
+      "year": 2025,
+      "epsBasic": -0.38,
+      "nav": -0.45,
+      "profit": -11.88,
+      "comprehensive": -11.88,
+      "oci": 0,
+      "epsContBasicOriginal": -0.38,
+      "navOriginal": -0.45,
+      "pco": -11.88,
+      "profitForYear": -11.88
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2019,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2020,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 0.51,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0.2,
+      "stock_pct": 0,
+      "yield_pct": 0.09,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 30,
+        "government": 0,
+        "institution": 9.33,
+        "foreign": 0.14,
+        "public": 60.53
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 30,
+        "government": 0,
+        "institution": 5.82,
+        "foreign": 0.12,
+        "public": 64.06
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 30,
+        "government": 0,
+        "institution": 5.89,
+        "foreign": 0.12,
+        "public": 63.99
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 24.9,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 31321226,
+      "week52_low": 18.7,
+      "week52_high": 44.1
+    },
+    "annual_eps": [
+      {
+        "year": 2015.3,
+        "eps": 1.02
+      },
+      {
+        "year": 2017,
+        "eps": 1.09
+      },
+      {
+        "year": 2018,
+        "eps": 1.25
+      },
+      {
+        "year": 2019,
+        "eps": 0.39
+      },
+      {
+        "year": 2020,
+        "eps": 0.15
+      },
+      {
+        "year": 2023,
+        "eps": -0.74
+      },
+      {
+        "year": 2024,
+        "eps": 0.16
+      },
+      {
+        "year": 2025,
+        "eps": -0.38
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2015.3,
+        "nav": 11.13
+      },
+      {
+        "year": 2017,
+        "nav": 11.2
+      },
+      {
+        "year": 2018,
+        "nav": 11.44
+      },
+      {
+        "year": 2019,
+        "nav": 10.7
+      },
+      {
+        "year": 2020,
+        "nav": 10.7
+      },
+      {
+        "year": 2023,
+        "nav": -0.21
+      },
+      {
+        "year": 2024,
+        "nav": -0.05
+      },
+      {
+        "year": 2025,
+        "nav": -0.45
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2015.3,
+        "profit_mn": 23.75
+      },
+      {
+        "year": 2017,
+        "profit_mn": 27.86
+      },
+      {
+        "year": 2018,
+        "profit_mn": 35.33
+      },
+      {
+        "year": 2019,
+        "profit_mn": 12.36
+      },
+      {
+        "year": 2020,
+        "profit_mn": 4.63
+      },
+      {
+        "year": 2023,
+        "profit_mn": -23.21
+      },
+      {
+        "year": 2024,
+        "profit_mn": 5.02
+      },
+      {
+        "year": 2025,
+        "profit_mn": -11.88
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2019,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2020,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 0.51,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0.2,
+        "stock_pct": 0,
+        "yield_pct": 0.09,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/INTECH",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}
