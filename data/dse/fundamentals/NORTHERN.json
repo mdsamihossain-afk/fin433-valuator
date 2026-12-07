@@ -1,0 +1,397 @@
+{
+  "code": "NORTHERN",
+  "name": "Northern Jute Manufacturing Co. Ltd.",
+  "sector": "Jute",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1994,
+  "isin": "BD0357NJUTE3",
+  "scrip_code": 16357,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 21420000,
+  "authorized_capital": 100,
+  "shares_outstanding": 2142000,
+  "market_cap": 192137400,
+  "free_float_pct": 78.134547152194,
+  "year_end": "June",
+  "agm_date": "27-12-2020",
+  "website": "www.northernjute.com",
+  "financial_statements_url": "http://www.northernjute.com/page.php?page=114&p=left",
+  "market_snapshot": {
+    "price": 87.1,
+    "prev_close": 89.7,
+    "open": 89.9,
+    "high": 90,
+    "low": 86.7,
+    "as_of_date": "2026-12-06",
+    "week52_low": 78.1,
+    "week52_high": 141.2,
+    "pe": 7.687555163283318,
+    "eps": 11.33,
+    "nav": 81.66,
+    "dividend_yield": 0.15,
+    "volume": 2753,
+    "trades": 61
+  },
+  "annual_financials": [
+    {
+      "year": 2013,
+      "epsBasic": -9.98,
+      "nav": -18.22,
+      "profit": -16.97,
+      "epsContBasicOriginal": -9.98,
+      "navOriginal": -18.22,
+      "pco": -16.97,
+      "profitForYear": -16.97
+    },
+    {
+      "year": 2014,
+      "epsBasic": 1.69,
+      "nav": 77.6,
+      "profit": 2.87,
+      "pe": 80.75,
+      "epsContBasicOriginal": 1.69,
+      "epsContBasicRestated": 1.61,
+      "navOriginal": 77.6,
+      "navRestated": 73.9,
+      "pco": 2.87,
+      "profitForYear": 2.87,
+      "peContBasicOriginal": 80.75,
+      "peContBasicRestated": 80.75,
+      "dividendPct": "5.00, 5%B",
+      "dividendYield": 0.38
+    },
+    {
+      "year": 2015,
+      "epsBasic": 3.08,
+      "nav": 87.22,
+      "profit": 5.49,
+      "pe": 64.9,
+      "comprehensive": 5.49,
+      "oci": 0,
+      "epsContBasicOriginal": 3.08,
+      "navOriginal": 87.22,
+      "pco": 5.49,
+      "profitForYear": 5.49,
+      "peContBasicOriginal": 64.9,
+      "dividendPct": "20.00",
+      "dividendYield": 1
+    },
+    {
+      "year": 2016,
+      "epsBasic": 0.72,
+      "nav": 85.94,
+      "profit": 1.28,
+      "pe": 289.58,
+      "comprehensive": 1.28,
+      "oci": 0,
+      "epsContBasicOriginal": 0.72,
+      "navOriginal": 85.94,
+      "pco": 1.28,
+      "profitForYear": 1.28,
+      "peContBasicOriginal": 289.58,
+      "dividendPct": "5.00",
+      "dividendYield": 0.24
+    },
+    {
+      "year": 2017,
+      "epsBasic": 5.13,
+      "nav": 91.03,
+      "profit": 9.15,
+      "pe": 91.05,
+      "comprehensive": 9.15,
+      "oci": 0,
+      "epsContBasicOriginal": 5.13,
+      "epsContBasicRestated": 4.27,
+      "navOriginal": 91.03,
+      "navRestated": 75.86,
+      "pco": 9.15,
+      "profitForYear": 9.15,
+      "peContBasicOriginal": 91.05,
+      "peContBasicRestated": 109.26,
+      "dividendPct": "20.00, 20%B",
+      "dividendYield": 0.43
+    },
+    {
+      "year": 2018,
+      "epsBasic": -17.15,
+      "nav": 57.04,
+      "profit": -36.74,
+      "pe": -20.29,
+      "comprehensive": -36.74,
+      "oci": 0,
+      "epsContBasicOriginal": -17.15,
+      "navOriginal": 57.04,
+      "pco": -36.74,
+      "profitForYear": -36.74,
+      "peContBasicOriginal": -20.29
+    },
+    {
+      "year": 2019,
+      "epsBasic": 23.29,
+      "nav": 80.33,
+      "profit": 49.9,
+      "pe": 48.22,
+      "comprehensive": 49.9,
+      "oci": 0,
+      "epsContBasicOriginal": 23.29,
+      "navOriginal": 80.33,
+      "pco": 49.9,
+      "profitForYear": 49.9,
+      "peContBasicOriginal": 48.22,
+      "dividendPct": "100.00",
+      "dividendYield": 0.89
+    },
+    {
+      "year": 2020,
+      "epsBasic": 11.33,
+      "nav": 81.66,
+      "profit": 24.26,
+      "pe": 28.68,
+      "comprehensive": 24.26,
+      "oci": 0,
+      "epsContBasicOriginal": 11.33,
+      "navOriginal": 81.66,
+      "pco": 24.26,
+      "profitForYear": 24.26,
+      "peContBasicOriginal": 28.68,
+      "dividendPct": "5.00",
+      "dividendYield": 0.15
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2016,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 0.24,
+      "rights": ""
+    },
+    {
+      "year": 2017,
+      "cash_pct": 20,
+      "stock_pct": 20,
+      "yield_pct": 0.43,
+      "rights": ""
+    },
+    {
+      "year": 2018,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2019,
+      "cash_pct": 100,
+      "stock_pct": 0,
+      "yield_pct": 0.89,
+      "rights": ""
+    },
+    {
+      "year": 2020,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 0.15,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2020 (year ended)",
+      "pattern": {
+        "sponsor": 15.09,
+        "government": 0,
+        "institution": 0,
+        "foreign": 0,
+        "public": 84.91
+      }
+    },
+    {
+      "date": "Dec 31, 2021",
+      "pattern": {
+        "sponsor": 15.09,
+        "government": 0,
+        "institution": 0,
+        "foreign": 0,
+        "public": 84.91
+      }
+    },
+    {
+      "date": "Jan 31, 2022",
+      "pattern": {
+        "sponsor": 15.09,
+        "government": 0,
+        "institution": 0,
+        "foreign": 0,
+        "public": 84.91
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 87.1,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 2142000,
+      "week52_low": 78.1,
+      "week52_high": 141.2
+    },
+    "annual_eps": [
+      {
+        "year": 2013,
+        "eps": -9.98
+      },
+      {
+        "year": 2014,
+        "eps": 1.69
+      },
+      {
+        "year": 2015,
+        "eps": 3.08
+      },
+      {
+        "year": 2016,
+        "eps": 0.72
+      },
+      {
+        "year": 2017,
+        "eps": 5.13
+      },
+      {
+        "year": 2018,
+        "eps": -17.15
+      },
+      {
+        "year": 2019,
+        "eps": 23.29
+      },
+      {
+        "year": 2020,
+        "eps": 11.33
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2013,
+        "nav": -18.22
+      },
+      {
+        "year": 2014,
+        "nav": 77.6
+      },
+      {
+        "year": 2015,
+        "nav": 87.22
+      },
+      {
+        "year": 2016,
+        "nav": 85.94
+      },
+      {
+        "year": 2017,
+        "nav": 91.03
+      },
+      {
+        "year": 2018,
+        "nav": 57.04
+      },
+      {
+        "year": 2019,
+        "nav": 80.33
+      },
+      {
+        "year": 2020,
+        "nav": 81.66
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2013,
+        "profit_mn": -16.97
+      },
+      {
+        "year": 2014,
+        "profit_mn": 2.87
+      },
+      {
+        "year": 2015,
+        "profit_mn": 5.49
+      },
+      {
+        "year": 2016,
+        "profit_mn": 1.28
+      },
+      {
+        "year": 2017,
+        "profit_mn": 9.15
+      },
+      {
+        "year": 2018,
+        "profit_mn": -36.74
+      },
+      {
+        "year": 2019,
+        "profit_mn": 49.9
+      },
+      {
+        "year": 2020,
+        "profit_mn": 24.26
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2016,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 0.24,
+        "rights": ""
+      },
+      {
+        "year": 2017,
+        "cash_pct": 20,
+        "stock_pct": 20,
+        "yield_pct": 0.43,
+        "rights": ""
+      },
+      {
+        "year": 2018,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2019,
+        "cash_pct": 100,
+        "stock_pct": 0,
+        "yield_pct": 0.89,
+        "rights": ""
+      },
+      {
+        "year": 2020,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 0.15,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/NORTHERN",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

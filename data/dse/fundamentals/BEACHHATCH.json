@@ -1,0 +1,383 @@
+{
+  "code": "BEACHHATCH",
+  "name": "Beach Hatchery Ltd.",
+  "sector": "FoodAllied",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2002,
+  "isin": "BD0291BHL002",
+  "scrip_code": 14291,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 414010210,
+  "authorized_capital": 2000,
+  "shares_outstanding": 41401021,
+  "market_cap": 943943278.8000001,
+  "free_float_pct": 65.029401086509,
+  "year_end": "June",
+  "agm_date": "31-12-2024",
+  "website": "bhlbd.net",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 22.5,
+    "prev_close": 22.8,
+    "open": 22.8,
+    "high": 23,
+    "low": 22.3,
+    "as_of_date": "2026-12-06",
+    "week52_low": 21.9,
+    "week52_high": 52.5,
+    "pe": 11.083743842364534,
+    "eps": 2.03,
+    "nav": 12.49,
+    "dividend_yield": 1.32,
+    "volume": 127877,
+    "trades": 189
+  },
+  "annual_financials": [
+    {
+      "year": 2017,
+      "epsBasic": -0.39,
+      "nav": 10.87,
+      "profit": -15.95,
+      "comprehensive": -15.95,
+      "oci": 0,
+      "epsContBasicOriginal": -0.39,
+      "navOriginal": 10.87,
+      "pco": -15.95,
+      "profitForYear": -15.95
+    },
+    {
+      "year": 2018,
+      "epsBasic": -0.37,
+      "nav": 10.5,
+      "profit": 15.29,
+      "comprehensive": 15.29,
+      "oci": 0,
+      "epsContBasicOriginal": -0.37,
+      "navOriginal": 10.5,
+      "pco": 15.29,
+      "profitForYear": -15.29
+    },
+    {
+      "year": 2019,
+      "epsBasic": -0.36,
+      "nav": 10.14,
+      "profit": -15.02,
+      "comprehensive": -15.02,
+      "oci": 0,
+      "epsContBasicOriginal": -0.36,
+      "navOriginal": 10.14,
+      "pco": -15.02,
+      "profitForYear": -15.02
+    },
+    {
+      "year": 2020,
+      "epsBasic": -0.34,
+      "nav": 9.8,
+      "profit": -14.22,
+      "comprehensive": -14.22,
+      "oci": 0,
+      "epsContBasicOriginal": -0.34,
+      "navOriginal": 9.8,
+      "pco": -14.22,
+      "profitForYear": -14.22
+    },
+    {
+      "year": 2021,
+      "epsBasic": -0.22,
+      "nav": 9.57,
+      "profit": -9.3,
+      "comprehensive": -9.3,
+      "oci": 0,
+      "epsContBasicOriginal": -0.22,
+      "navOriginal": 9.57,
+      "pco": -9.3,
+      "profitForYear": -9.3,
+      "dividendPct": "1.00",
+      "dividendYield": 0.58
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.22,
+      "nav": 9.73,
+      "profit": 8.98,
+      "pe": 207.09,
+      "comprehensive": 8.98,
+      "oci": 0,
+      "epsContBasicOriginal": 0.22,
+      "navOriginal": 9.73,
+      "pco": 8.98,
+      "profitForYear": 8.98,
+      "peContBasicOriginal": 207.09,
+      "dividendPct": "1.50",
+      "dividendYield": 0.33
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.93,
+      "nav": 10.58,
+      "profit": 38.35,
+      "pe": 46.42,
+      "comprehensive": 38.35,
+      "oci": 0,
+      "epsContBasicOriginal": 0.93,
+      "navOriginal": 10.58,
+      "pco": 38.35,
+      "profitForYear": 38.35,
+      "peContBasicOriginal": 46.42,
+      "dividendPct": "2.00",
+      "dividendYield": 0.47
+    },
+    {
+      "year": 2024,
+      "epsBasic": 2.03,
+      "nav": 12.49,
+      "profit": 84.25,
+      "pe": 37.2,
+      "comprehensive": 84.25,
+      "oci": 0,
+      "epsContBasicOriginal": 2.03,
+      "navOriginal": 12.49,
+      "pco": 84.25,
+      "profitForYear": 84.25,
+      "peContBasicOriginal": 37.2,
+      "dividendPct": "10.00",
+      "dividendYield": 1.32
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2020,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 0.58,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 1.5,
+      "stock_pct": 0,
+      "yield_pct": 0.33,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 0.47,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 1.32,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Aug 31, 2025",
+      "pattern": {
+        "sponsor": 34.97,
+        "government": 0,
+        "institution": 18.4,
+        "foreign": 0,
+        "public": 46.63
+      }
+    },
+    {
+      "date": "Sep 30, 2025",
+      "pattern": {
+        "sponsor": 34.97,
+        "government": 0,
+        "institution": 19.45,
+        "foreign": 0,
+        "public": 45.58
+      }
+    },
+    {
+      "date": "Oct 31, 2025",
+      "pattern": {
+        "sponsor": 34.97,
+        "government": 0,
+        "institution": 18.21,
+        "foreign": 0,
+        "public": 46.82
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 22.5,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 41401021,
+      "week52_low": 21.9,
+      "week52_high": 52.5
+    },
+    "annual_eps": [
+      {
+        "year": 2017,
+        "eps": -0.39
+      },
+      {
+        "year": 2018,
+        "eps": -0.37
+      },
+      {
+        "year": 2019,
+        "eps": -0.36
+      },
+      {
+        "year": 2020,
+        "eps": -0.34
+      },
+      {
+        "year": 2021,
+        "eps": -0.22
+      },
+      {
+        "year": 2022,
+        "eps": 0.22
+      },
+      {
+        "year": 2023,
+        "eps": 0.93
+      },
+      {
+        "year": 2024,
+        "eps": 2.03
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2017,
+        "nav": 10.87
+      },
+      {
+        "year": 2018,
+        "nav": 10.5
+      },
+      {
+        "year": 2019,
+        "nav": 10.14
+      },
+      {
+        "year": 2020,
+        "nav": 9.8
+      },
+      {
+        "year": 2021,
+        "nav": 9.57
+      },
+      {
+        "year": 2022,
+        "nav": 9.73
+      },
+      {
+        "year": 2023,
+        "nav": 10.58
+      },
+      {
+        "year": 2024,
+        "nav": 12.49
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2017,
+        "profit_mn": -15.95
+      },
+      {
+        "year": 2018,
+        "profit_mn": 15.29
+      },
+      {
+        "year": 2019,
+        "profit_mn": -15.02
+      },
+      {
+        "year": 2020,
+        "profit_mn": -14.22
+      },
+      {
+        "year": 2021,
+        "profit_mn": -9.3
+      },
+      {
+        "year": 2022,
+        "profit_mn": 8.98
+      },
+      {
+        "year": 2023,
+        "profit_mn": 38.35
+      },
+      {
+        "year": 2024,
+        "profit_mn": 84.25
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2020,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 0.58,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 1.5,
+        "stock_pct": 0,
+        "yield_pct": 0.33,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 0.47,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 1.32,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/BEACHHATCH",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

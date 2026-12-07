@@ -1,0 +1,368 @@
+{
+  "code": "SBACBANK",
+  "name": "SBAC Bank PLC.",
+  "sector": "Bank",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2021,
+  "isin": "BD0151SBAC08",
+  "scrip_code": 11151,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 8241916500,
+  "authorized_capital": 10000,
+  "shares_outstanding": 824191650,
+  "market_cap": 4862730735,
+  "free_float_pct": 14.274979611841,
+  "year_end": "December",
+  "agm_date": "15-06-2026",
+  "website": "www.sbacbank.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 5.9,
+    "prev_close": 5.9,
+    "open": 6,
+    "high": 6,
+    "low": 5.7,
+    "as_of_date": "2026-12-06",
+    "week52_low": 5.2,
+    "week52_high": 8.1,
+    "pe": 590,
+    "eps": 0.01,
+    "nav": 13.61,
+    "dividend_yield": 0,
+    "volume": 195726,
+    "trades": 132
+  },
+  "annual_financials": [
+    {
+      "year": 2019,
+      "epsBasic": 1.41,
+      "nav": 12.22,
+      "profit": 967.6,
+      "comprehensive": 967.6,
+      "oci": 0,
+      "epsContBasicOriginal": 1.41,
+      "navOriginal": 12.22,
+      "pco": 967.6,
+      "profitForYear": 967.6
+    },
+    {
+      "year": 2020,
+      "epsBasic": 1.39,
+      "nav": 13.59,
+      "profit": 951.95,
+      "comprehensive": 951.95,
+      "oci": 0,
+      "epsContBasicOriginal": 1.39,
+      "epsContBasicRestated": 1.17,
+      "epsContDiluted": 1.21,
+      "navOriginal": 13.59,
+      "navRestated": 11.4,
+      "navDiluted": 13.14,
+      "pco": 951.95,
+      "profitForYear": 951.95,
+      "dividendPct": "4.00, 4%B"
+    },
+    {
+      "year": 2021,
+      "epsBasic": 0.74,
+      "nav": 13.54,
+      "profit": 539.89,
+      "pe": 20.47,
+      "comprehensive": 539.89,
+      "oci": 0,
+      "epsContBasicOriginal": 0.74,
+      "epsContDiluted": 0.66,
+      "navOriginal": 13.54,
+      "navDiluted": 13.02,
+      "pco": 539.89,
+      "profitForYear": 539.89,
+      "peContBasicOriginal": 20.47,
+      "dividendPct": "3.00, 1%B",
+      "dividendYield": 1.97
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.72,
+      "nav": 13.27,
+      "profit": 589.63,
+      "pe": 14.67,
+      "comprehensive": 589.63,
+      "oci": 0,
+      "epsContBasicOriginal": 0.72,
+      "navOriginal": 13.27,
+      "pco": 589.63,
+      "profitForYear": 589.63,
+      "peContBasicOriginal": 14.67,
+      "dividendPct": "3.50",
+      "dividendYield": 3.3
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.66,
+      "nav": 13.5,
+      "profit": 546.33,
+      "pe": 15.84,
+      "comprehensive": 546.33,
+      "oci": 0,
+      "epsContBasicOriginal": 0.66,
+      "navOriginal": 13.5,
+      "pco": 546.33,
+      "profitForYear": 546.33,
+      "peContBasicOriginal": 15.84,
+      "dividendPct": "2.00",
+      "dividendYield": 1.9
+    },
+    {
+      "year": 2024,
+      "epsBasic": 0.13,
+      "nav": 13.45,
+      "profit": 109.46,
+      "pe": 57.22,
+      "comprehensive": 109.46,
+      "oci": 0,
+      "epsContBasicOriginal": 0.13,
+      "navOriginal": 13.45,
+      "pco": 109.46,
+      "profitForYear": 109.46,
+      "peContBasicOriginal": 57.22
+    },
+    {
+      "year": 2025,
+      "epsBasic": 0.01,
+      "nav": 13.61,
+      "profit": 7.05,
+      "pe": 712.99,
+      "comprehensive": 7.05,
+      "oci": 0,
+      "epsContBasicOriginal": 0.01,
+      "navOriginal": 13.61,
+      "pco": 7.05,
+      "profitForYear": 7.05,
+      "peContBasicOriginal": 712.99
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 3,
+      "stock_pct": 1,
+      "yield_pct": 1.97,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 3.5,
+      "stock_pct": 0,
+      "yield_pct": 3.3,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 1.9,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 72.42,
+        "government": 0,
+        "institution": 11.82,
+        "foreign": 0,
+        "public": 15.76
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 70.23,
+        "government": 0,
+        "institution": 15.11,
+        "foreign": 0,
+        "public": 14.66
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 70.23,
+        "government": 0,
+        "institution": 15.11,
+        "foreign": 0.03,
+        "public": 14.63
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 5.9,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 824191650,
+      "week52_low": 5.2,
+      "week52_high": 8.1
+    },
+    "annual_eps": [
+      {
+        "year": 2019,
+        "eps": 1.41
+      },
+      {
+        "year": 2020,
+        "eps": 1.39
+      },
+      {
+        "year": 2021,
+        "eps": 0.74
+      },
+      {
+        "year": 2022,
+        "eps": 0.72
+      },
+      {
+        "year": 2023,
+        "eps": 0.66
+      },
+      {
+        "year": 2024,
+        "eps": 0.13
+      },
+      {
+        "year": 2025,
+        "eps": 0.01
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2019,
+        "nav": 12.22
+      },
+      {
+        "year": 2020,
+        "nav": 13.59
+      },
+      {
+        "year": 2021,
+        "nav": 13.54
+      },
+      {
+        "year": 2022,
+        "nav": 13.27
+      },
+      {
+        "year": 2023,
+        "nav": 13.5
+      },
+      {
+        "year": 2024,
+        "nav": 13.45
+      },
+      {
+        "year": 2025,
+        "nav": 13.61
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2019,
+        "profit_mn": 967.6
+      },
+      {
+        "year": 2020,
+        "profit_mn": 951.95
+      },
+      {
+        "year": 2021,
+        "profit_mn": 539.89
+      },
+      {
+        "year": 2022,
+        "profit_mn": 589.63
+      },
+      {
+        "year": 2023,
+        "profit_mn": 546.33
+      },
+      {
+        "year": 2024,
+        "profit_mn": 109.46
+      },
+      {
+        "year": 2025,
+        "profit_mn": 7.05
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 3,
+        "stock_pct": 1,
+        "yield_pct": 1.97,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 3.5,
+        "stock_pct": 0,
+        "yield_pct": 3.3,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 1.9,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/SBACBANK",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

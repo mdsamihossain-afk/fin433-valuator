@@ -1,0 +1,411 @@
+{
+  "code": "SHAHJABANK",
+  "name": "Shahjalal Islami Bank PLC.",
+  "sector": "Bank",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2007,
+  "isin": "BD0139SJIB00",
+  "scrip_code": 11139,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 11129683510,
+  "authorized_capital": 15000,
+  "shares_outstanding": 1112968351,
+  "market_cap": 20589914493.5,
+  "free_float_pct": 57.05882628463,
+  "year_end": "December",
+  "agm_date": "24-05-2026",
+  "website": "https://www.sjiblbd.com",
+  "financial_statements_url": "https://sjibplc.com/financial_statement.php",
+  "market_snapshot": {
+    "price": 18.2,
+    "prev_close": 18.5,
+    "open": 18.6,
+    "high": 18.6,
+    "low": 18.1,
+    "as_of_date": "2026-12-06",
+    "week52_low": 15.5,
+    "week52_high": 18.9,
+    "pe": 5.498489425981873,
+    "eps": 3.31,
+    "nav": 23.07,
+    "dividend_yield": 7.88,
+    "volume": 200021,
+    "trades": 186
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 1.47,
+      "nav": 17.51,
+      "profit": 1246.11,
+      "pe": 18.79,
+      "comprehensive": 1246.11,
+      "oci": 0,
+      "epsContBasicOriginal": 1.47,
+      "epsContBasicRestated": 1.33,
+      "navOriginal": 17.51,
+      "navRestated": 15.92,
+      "pco": 1246.11,
+      "profitForYear": 1246.11,
+      "peContBasicOriginal": 18.79,
+      "peContBasicRestated": 20.67,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": 1.78,
+      "nav": 17.7,
+      "profit": 1663.54,
+      "pe": 13.13,
+      "comprehensive": 1663.54,
+      "oci": 0,
+      "epsContBasicOriginal": 1.78,
+      "epsContBasicRestated": 1.7,
+      "navOriginal": 17.7,
+      "navRestated": 16.86,
+      "pco": 1663.54,
+      "profitForYear": 1663.54,
+      "peContBasicOriginal": 13.13,
+      "dividendPct": "5.00, 5%B",
+      "dividendYield": 2.14
+    },
+    {
+      "year": 2020,
+      "epsBasic": 1.95,
+      "nav": 18.33,
+      "profit": 1913.44,
+      "pe": 11.99,
+      "comprehensive": 1913.44,
+      "oci": 0,
+      "epsContBasicOriginal": 1.95,
+      "epsContBasicRestated": 1.86,
+      "navOriginal": 18.33,
+      "navRestated": 17.46,
+      "pco": 1913.44,
+      "profitForYear": 1913.44,
+      "peContBasicOriginal": 11.99,
+      "dividendPct": "7.00 5% B",
+      "dividendYield": 3.06
+    },
+    {
+      "year": 2021,
+      "epsBasic": 2.52,
+      "nav": 19.27,
+      "profit": 2591.54,
+      "pe": 8.66,
+      "comprehensive": 2591.54,
+      "oci": 0,
+      "epsContBasicOriginal": 2.52,
+      "epsContBasicRestated": 2.4,
+      "navOriginal": 19.27,
+      "navRestated": 18.35,
+      "pco": 2591.54,
+      "profitForYear": 2591.54,
+      "peContBasicOriginal": 8.66,
+      "dividendPct": "10.00, 5%B",
+      "dividendYield": 4.59
+    },
+    {
+      "year": 2022,
+      "epsBasic": 3.31,
+      "nav": 20.32,
+      "profit": 3580.35,
+      "pe": 5.67,
+      "comprehensive": 3580.35,
+      "oci": 0,
+      "epsContBasicOriginal": 3.31,
+      "epsContBasicRestated": 3.22,
+      "navOriginal": 20.32,
+      "navRestated": 19.72,
+      "pco": 3580.35,
+      "profitForYear": 3580.35,
+      "peContBasicOriginal": 5.67,
+      "dividendPct": "12.00, 3%B",
+      "dividendYield": 6.38
+    },
+    {
+      "year": 2023,
+      "epsBasic": 3.22,
+      "nav": 21.38,
+      "profit": 3581.55,
+      "pe": 5.69,
+      "comprehensive": 3581.55,
+      "oci": 0,
+      "epsContBasicOriginal": 3.22,
+      "navOriginal": 21.38,
+      "pco": 3581.55,
+      "profitForYear": 3581.55,
+      "peContBasicOriginal": 5.69,
+      "dividendPct": "14.00",
+      "dividendYield": 7.65
+    },
+    {
+      "year": 2024,
+      "epsBasic": 1.52,
+      "nav": 21.09,
+      "profit": 1693.35,
+      "pe": 12.03,
+      "comprehensive": 1693.35,
+      "oci": 0,
+      "epsContBasicOriginal": 1.52,
+      "navOriginal": 21.09,
+      "pco": 1693.35,
+      "profitForYear": 1693.35,
+      "peContBasicOriginal": 12.03,
+      "dividendPct": "10.00",
+      "dividendYield": 5.46
+    },
+    {
+      "year": 2025,
+      "epsBasic": 3.31,
+      "nav": 23.07,
+      "profit": 3681.36,
+      "pe": 5.53,
+      "comprehensive": 3681.36,
+      "oci": 0,
+      "epsContBasicOriginal": 3.31,
+      "navOriginal": 23.07,
+      "pco": 3681.36,
+      "profitForYear": 3681.36,
+      "peContBasicOriginal": 5.53,
+      "dividendPct": "13.00",
+      "dividendYield": 7.88
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 10,
+      "stock_pct": 5,
+      "yield_pct": 4.59,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 12,
+      "stock_pct": 3,
+      "yield_pct": 6.38,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 14,
+      "stock_pct": 0,
+      "yield_pct": 7.65,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 5.46,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 13,
+      "stock_pct": 0,
+      "yield_pct": 7.88,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 43.08,
+        "government": 0,
+        "institution": 24.47,
+        "foreign": 0,
+        "public": 32.45
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 42.98,
+        "government": 0,
+        "institution": 24.71,
+        "foreign": 0,
+        "public": 32.31
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 42.92,
+        "government": 0,
+        "institution": 24.81,
+        "foreign": 0,
+        "public": 32.27
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 18.2,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 1112968351,
+      "week52_low": 15.5,
+      "week52_high": 18.9
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 1.47
+      },
+      {
+        "year": 2019,
+        "eps": 1.78
+      },
+      {
+        "year": 2020,
+        "eps": 1.95
+      },
+      {
+        "year": 2021,
+        "eps": 2.52
+      },
+      {
+        "year": 2022,
+        "eps": 3.31
+      },
+      {
+        "year": 2023,
+        "eps": 3.22
+      },
+      {
+        "year": 2024,
+        "eps": 1.52
+      },
+      {
+        "year": 2025,
+        "eps": 3.31
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 17.51
+      },
+      {
+        "year": 2019,
+        "nav": 17.7
+      },
+      {
+        "year": 2020,
+        "nav": 18.33
+      },
+      {
+        "year": 2021,
+        "nav": 19.27
+      },
+      {
+        "year": 2022,
+        "nav": 20.32
+      },
+      {
+        "year": 2023,
+        "nav": 21.38
+      },
+      {
+        "year": 2024,
+        "nav": 21.09
+      },
+      {
+        "year": 2025,
+        "nav": 23.07
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 1246.11
+      },
+      {
+        "year": 2019,
+        "profit_mn": 1663.54
+      },
+      {
+        "year": 2020,
+        "profit_mn": 1913.44
+      },
+      {
+        "year": 2021,
+        "profit_mn": 2591.54
+      },
+      {
+        "year": 2022,
+        "profit_mn": 3580.35
+      },
+      {
+        "year": 2023,
+        "profit_mn": 3581.55
+      },
+      {
+        "year": 2024,
+        "profit_mn": 1693.35
+      },
+      {
+        "year": 2025,
+        "profit_mn": 3681.36
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 10,
+        "stock_pct": 5,
+        "yield_pct": 4.59,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 12,
+        "stock_pct": 3,
+        "yield_pct": 6.38,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 14,
+        "stock_pct": 0,
+        "yield_pct": 7.65,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 5.46,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 13,
+        "stock_pct": 0,
+        "yield_pct": 7.88,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/SHAHJABANK",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

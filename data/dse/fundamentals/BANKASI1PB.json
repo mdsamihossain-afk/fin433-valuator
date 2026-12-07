@@ -1,0 +1,70 @@
+{
+  "code": "BANKASI1PB",
+  "name": "Bank Asia 1st Perpetual Bond",
+  "sector": "CorpBond",
+  "category": "N",
+  "board": "DEBT",
+  "instrument_type": "Debt",
+  "listing_year": null,
+  "isin": "BD2016BAPB03",
+  "scrip_code": 26016,
+  "face_value": 5000,
+  "market_lot": 1,
+  "paid_up_capital": 340250000,
+  "authorized_capital": null,
+  "shares_outstanding": 68050,
+  "market_cap": 340964525,
+  "free_float_pct": 0,
+  "year_end": "December",
+  "agm_date": "",
+  "website": "http://www.bankasia-bd.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 5010.5,
+    "prev_close": 5010.5,
+    "open": 5010.5,
+    "high": 5010.5,
+    "low": 5010.5,
+    "as_of_date": "2026-12-06",
+    "week52_low": 5010.5,
+    "week52_high": 8450,
+    "pe": 0,
+    "eps": 0,
+    "nav": 0,
+    "dividend_yield": 0,
+    "volume": 13,
+    "trades": 7
+  },
+  "annual_financials": [],
+  "dividends": [],
+  "shareholding": [],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 5010.5,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 68050,
+      "week52_low": 5010.5,
+      "week52_high": 8450
+    },
+    "annual_eps": [],
+    "annual_nav": [],
+    "annual_profit_mn": [],
+    "dividends": []
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/BANKASI1PB",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

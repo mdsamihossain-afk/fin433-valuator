@@ -1,0 +1,403 @@
+{
+  "code": "BXPHARMA",
+  "name": "Beximco Pharmaceuticals PLC.",
+  "sector": "PharmaChem",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1986,
+  "isin": "BD0453BXPH04",
+  "scrip_code": 18453,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 4461120890,
+  "authorized_capital": 15000,
+  "shares_outstanding": 446112089,
+  "market_cap": 63883251144.799995,
+  "free_float_pct": 69.866250587081,
+  "year_end": "June",
+  "agm_date": "29-12-2024",
+  "website": "http://www.beximcopharma.com",
+  "financial_statements_url": "http://www.beximcopharma.com",
+  "market_snapshot": {
+    "price": 140.3,
+    "prev_close": 143.2,
+    "open": 144.2,
+    "high": 144.6,
+    "low": 139.9,
+    "as_of_date": "2026-12-06",
+    "week52_low": 99.5,
+    "week52_high": 158.5,
+    "pe": 10.734506503443,
+    "eps": 13.07,
+    "nav": 107.48,
+    "dividend_yield": 3.39,
+    "volume": 461749,
+    "trades": 1979
+  },
+  "annual_financials": [
+    {
+      "year": 2017,
+      "epsBasic": 5.49,
+      "nav": 61.82,
+      "profit": 2226.7,
+      "pe": 20.58,
+      "comprehensive": 2229.27,
+      "oci": 2.57,
+      "epsContBasicOriginal": 5.49,
+      "navOriginal": 61.82,
+      "pco": 2226.7,
+      "profitForYear": 2226.7,
+      "peContBasicOriginal": 20.58,
+      "dividendPct": "12.50",
+      "dividendYield": 1.11
+    },
+    {
+      "year": 2018,
+      "epsBasic": 6.25,
+      "nav": 66.78,
+      "profit": 2536.54,
+      "pe": 15.01,
+      "comprehensive": 2537.03,
+      "oci": 0.49,
+      "epsContBasicOriginal": 6.25,
+      "navOriginal": 66.78,
+      "pco": 2536.54,
+      "profitForYear": 2536.54,
+      "peContBasicOriginal": 15.01,
+      "dividendPct": "12.50",
+      "dividendYield": 1.33
+    },
+    {
+      "year": 2019,
+      "epsBasic": 7.48,
+      "nav": 72.96,
+      "profit": 3033.4,
+      "pe": 11.16,
+      "comprehensive": 3031.55,
+      "oci": -1.85,
+      "epsContBasicOriginal": 7.48,
+      "navOriginal": 72.96,
+      "pco": 3033.4,
+      "profitForYear": 3033.4,
+      "peContBasicOriginal": 11.16,
+      "dividendPct": "15.00",
+      "dividendYield": 1.8
+    },
+    {
+      "year": 2020,
+      "epsBasic": 8.67,
+      "nav": 80.12,
+      "profit": 3514.69,
+      "pe": 7.98,
+      "comprehensive": 3513.11,
+      "oci": -1.58,
+      "epsContBasicOriginal": 8.67,
+      "epsContBasicRestated": 7.88,
+      "navOriginal": 80.12,
+      "navRestated": 72.84,
+      "pco": 3514.69,
+      "profitForYear": 3514.69,
+      "peContBasicOriginal": 7.98,
+      "dividendPct": "15.00, 10% B",
+      "dividendYield": 2.17
+    },
+    {
+      "year": 2021,
+      "epsBasic": 11.49,
+      "nav": 83.01,
+      "profit": 5127.69,
+      "pe": 15.43,
+      "comprehensive": 5178.59,
+      "oci": 50.9,
+      "epsContBasicOriginal": 11.49,
+      "navOriginal": 83.01,
+      "pco": 5127.69,
+      "profitForYear": 5127.69,
+      "peContBasicOriginal": 15.43,
+      "dividendPct": "35.00",
+      "dividendYield": 1.97
+    },
+    {
+      "year": 2022,
+      "epsBasic": 11.2,
+      "nav": 91.01,
+      "profit": 4998.63,
+      "pe": 13.8,
+      "comprehensive": 5005.39,
+      "oci": 6.76,
+      "epsContBasicOriginal": 11.2,
+      "navOriginal": 91.01,
+      "pco": 4998.63,
+      "profitForYear": 4998.63,
+      "peContBasicOriginal": 13.8,
+      "dividendPct": "35.00",
+      "dividendYield": 2.26
+    },
+    {
+      "year": 2023,
+      "epsBasic": 10.34,
+      "nav": 97.91,
+      "profit": 4614.07,
+      "pe": 14.14,
+      "comprehensive": 4611.68,
+      "oci": -2.39,
+      "epsContBasicOriginal": 10.34,
+      "navOriginal": 97.91,
+      "pco": 4614.07,
+      "profitForYear": 4614.07,
+      "peContBasicOriginal": 14.14,
+      "dividendPct": "35.00",
+      "dividendYield": 2.39
+    },
+    {
+      "year": 2024,
+      "epsBasic": 13.07,
+      "nav": 107.48,
+      "profit": 5829.53,
+      "pe": 9.04,
+      "comprehensive": 5829.53,
+      "oci": 0,
+      "epsContBasicOriginal": 13.07,
+      "navOriginal": 107.48,
+      "pco": 5829.53,
+      "profitForYear": 5829.53,
+      "peContBasicOriginal": 9.04,
+      "dividendPct": "40.00",
+      "dividendYield": 3.39
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2020,
+      "cash_pct": 15,
+      "stock_pct": 10,
+      "yield_pct": 2.17,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 35,
+      "stock_pct": 0,
+      "yield_pct": 1.97,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 35,
+      "stock_pct": 0,
+      "yield_pct": 2.26,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 35,
+      "stock_pct": 0,
+      "yield_pct": 2.39,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 40,
+      "stock_pct": 0,
+      "yield_pct": 3.39,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2024 (year ended)",
+      "pattern": {
+        "sponsor": 30.13,
+        "government": 0,
+        "institution": 25.24,
+        "foreign": 27.93,
+        "public": 16.7
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 30.13,
+        "government": 0,
+        "institution": 25.79,
+        "foreign": 26.96,
+        "public": 17.12
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 30.13,
+        "government": 0,
+        "institution": 25.99,
+        "foreign": 26.97,
+        "public": 16.91
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 140.3,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 446112089,
+      "week52_low": 99.5,
+      "week52_high": 158.5
+    },
+    "annual_eps": [
+      {
+        "year": 2017,
+        "eps": 5.49
+      },
+      {
+        "year": 2018,
+        "eps": 6.25
+      },
+      {
+        "year": 2019,
+        "eps": 7.48
+      },
+      {
+        "year": 2020,
+        "eps": 8.67
+      },
+      {
+        "year": 2021,
+        "eps": 11.49
+      },
+      {
+        "year": 2022,
+        "eps": 11.2
+      },
+      {
+        "year": 2023,
+        "eps": 10.34
+      },
+      {
+        "year": 2024,
+        "eps": 13.07
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2017,
+        "nav": 61.82
+      },
+      {
+        "year": 2018,
+        "nav": 66.78
+      },
+      {
+        "year": 2019,
+        "nav": 72.96
+      },
+      {
+        "year": 2020,
+        "nav": 80.12
+      },
+      {
+        "year": 2021,
+        "nav": 83.01
+      },
+      {
+        "year": 2022,
+        "nav": 91.01
+      },
+      {
+        "year": 2023,
+        "nav": 97.91
+      },
+      {
+        "year": 2024,
+        "nav": 107.48
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2017,
+        "profit_mn": 2226.7
+      },
+      {
+        "year": 2018,
+        "profit_mn": 2536.54
+      },
+      {
+        "year": 2019,
+        "profit_mn": 3033.4
+      },
+      {
+        "year": 2020,
+        "profit_mn": 3514.69
+      },
+      {
+        "year": 2021,
+        "profit_mn": 5127.69
+      },
+      {
+        "year": 2022,
+        "profit_mn": 4998.63
+      },
+      {
+        "year": 2023,
+        "profit_mn": 4614.07
+      },
+      {
+        "year": 2024,
+        "profit_mn": 5829.53
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2020,
+        "cash_pct": 15,
+        "stock_pct": 10,
+        "yield_pct": 2.17,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 35,
+        "stock_pct": 0,
+        "yield_pct": 1.97,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 35,
+        "stock_pct": 0,
+        "yield_pct": 2.26,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 35,
+        "stock_pct": 0,
+        "yield_pct": 2.39,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 40,
+        "stock_pct": 0,
+        "yield_pct": 3.39,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/BXPHARMA",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "code": "RUPALILIFE",
+  "name": "Rupali Life Insurance PLC",
+  "sector": "Insurance",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2009,
+  "isin": "BD0741RULIC2",
+  "scrip_code": 25741,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 300142360,
+  "authorized_capital": 1000,
+  "shares_outstanding": 30014236,
+  "market_cap": 2179033533.6,
+  "free_float_pct": 59.06753715137,
+  "year_end": "December",
+  "agm_date": "24-09-2026",
+  "website": "www.rupalilife.com",
+  "financial_statements_url": "https://rupalilife.com/HomeController/ItemPopulate/73",
+  "market_snapshot": {
+    "price": 72.3,
+    "prev_close": 72.6,
+    "open": 72.5,
+    "high": 73.5,
+    "low": 72.2,
+    "as_of_date": "2026-12-06",
+    "week52_low": 71.3,
+    "week52_high": 104,
+    "pe": 0,
+    "eps": 0,
+    "nav": 0,
+    "dividend_yield": 1.54,
+    "volume": 98245,
+    "trades": 350
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "dividendPct": "12.00",
+      "dividendYield": 1.34
+    },
+    {
+      "year": 2019,
+      "dividendPct": "12.00, 2% B",
+      "dividendYield": 2.43
+    },
+    {
+      "year": 2020,
+      "dividendPct": "13.00, 2% B",
+      "dividendYield": 2.25
+    },
+    {
+      "year": 2021,
+      "dividendPct": "18.00",
+      "dividendYield": 2.97
+    },
+    {
+      "year": 2022,
+      "dividendPct": "11.00",
+      "dividendYield": 1.38
+    },
+    {
+      "year": 2023,
+      "dividendPct": "12.00",
+      "dividendYield": 1
+    },
+    {
+      "year": 2024,
+      "dividendPct": "10.00",
+      "dividendYield": 0.92
+    },
+    {
+      "year": 2025,
+      "dividendPct": "12.00",
+      "dividendYield": 1.54
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 18,
+      "stock_pct": 0,
+      "yield_pct": 2.97,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 11,
+      "stock_pct": 0,
+      "yield_pct": 1.38,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 12,
+      "stock_pct": 0,
+      "yield_pct": 1,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 0.92,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 12,
+      "stock_pct": 0,
+      "yield_pct": 1.54,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 32.07,
+        "government": 0,
+        "institution": 17.2,
+        "foreign": 0,
+        "public": 50.73
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 31.03,
+        "government": 0,
+        "institution": 21.43,
+        "foreign": 0,
+        "public": 47.54
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 31.03,
+        "government": 0,
+        "institution": 21.68,
+        "foreign": 0,
+        "public": 47.29
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 72.3,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 30014236,
+      "week52_low": 71.3,
+      "week52_high": 104
+    },
+    "annual_eps": [],
+    "annual_nav": [],
+    "annual_profit_mn": [],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 18,
+        "stock_pct": 0,
+        "yield_pct": 2.97,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 11,
+        "stock_pct": 0,
+        "yield_pct": 1.38,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 12,
+        "stock_pct": 0,
+        "yield_pct": 1,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 0.92,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 12,
+        "stock_pct": 0,
+        "yield_pct": 1.54,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/RUPALILIFE",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

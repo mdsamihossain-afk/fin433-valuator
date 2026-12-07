@@ -1,0 +1,269 @@
+{
+  "code": "GLDNJMF",
+  "name": "ICB AMCL CMSF Golden Jubilee Mutual Fund",
+  "sector": "MutFund",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2022,
+  "isin": "BD0204ICGJF9",
+  "scrip_code": 12204,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1000000000,
+  "authorized_capital": null,
+  "shares_outstanding": 100000000,
+  "market_cap": 1230000000,
+  "free_float_pct": 0,
+  "year_end": "December",
+  "agm_date": "",
+  "website": "http://www.icbamcl.com.bd",
+  "financial_statements_url": "https://icbamcl.gov.bd/investor-relation/price-sensitive-information",
+  "market_snapshot": {
+    "price": 13.5,
+    "prev_close": 12.3,
+    "open": 13.5,
+    "high": 13.5,
+    "low": 12.9,
+    "as_of_date": "2026-12-06",
+    "week52_low": 5.5,
+    "week52_high": 13.5,
+    "pe": 38.57142857142858,
+    "eps": 0.35,
+    "nav": 9.39,
+    "dividend_yield": 0,
+    "volume": 1741543,
+    "trades": 232
+  },
+  "annual_financials": [
+    {
+      "year": 2022,
+      "epsBasic": 0.13,
+      "nav": 10.13,
+      "profit": 12.93,
+      "pe": 76.54,
+      "comprehensive": 12.93,
+      "oci": 0,
+      "epsContBasicOriginal": 0.13,
+      "navOriginal": 10.13,
+      "pco": 12.93,
+      "profitForYear": 12.93,
+      "peContBasicOriginal": 76.54,
+      "dividendPct": "1.20",
+      "dividendYield": 1.21
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.29,
+      "nav": 10.3,
+      "profit": 29.35,
+      "pe": 50.77,
+      "comprehensive": 29.35,
+      "oci": 0,
+      "epsContBasicOriginal": 0.29,
+      "navOriginal": 10.3,
+      "pco": 29.35,
+      "profitForYear": 29.35,
+      "peContBasicOriginal": 50.77,
+      "dividendPct": "2.50",
+      "dividendYield": 1.68
+    },
+    {
+      "year": 2024,
+      "epsBasic": -1.01,
+      "nav": 9.04,
+      "profit": -101.12,
+      "comprehensive": -101.12,
+      "oci": 0,
+      "epsContBasicOriginal": -1.01,
+      "navOriginal": 9.04,
+      "pco": -101.12,
+      "profitForYear": -101.12
+    },
+    {
+      "year": 2025,
+      "epsBasic": 0.35,
+      "nav": 9.39,
+      "profit": 34.92,
+      "pe": 17.47,
+      "comprehensive": 34.92,
+      "oci": 0,
+      "epsContBasicOriginal": 0.35,
+      "navOriginal": 9.39,
+      "pco": 34.92,
+      "profitForYear": 34.92,
+      "peContBasicOriginal": 17.47
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2022,
+      "cash_pct": 1.2,
+      "stock_pct": 0,
+      "yield_pct": 1.21,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 2.5,
+      "stock_pct": 0,
+      "yield_pct": 1.68,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 61,
+        "government": 0,
+        "institution": 9.84,
+        "foreign": 0,
+        "public": 29.16
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 61,
+        "government": 0,
+        "institution": 10.76,
+        "foreign": 0,
+        "public": 28.24
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 61,
+        "government": 0,
+        "institution": 13.96,
+        "foreign": 0,
+        "public": 25.04
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 13.5,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 100000000,
+      "week52_low": 5.5,
+      "week52_high": 13.5
+    },
+    "annual_eps": [
+      {
+        "year": 2022,
+        "eps": 0.13
+      },
+      {
+        "year": 2023,
+        "eps": 0.29
+      },
+      {
+        "year": 2024,
+        "eps": -1.01
+      },
+      {
+        "year": 2025,
+        "eps": 0.35
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2022,
+        "nav": 10.13
+      },
+      {
+        "year": 2023,
+        "nav": 10.3
+      },
+      {
+        "year": 2024,
+        "nav": 9.04
+      },
+      {
+        "year": 2025,
+        "nav": 9.39
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2022,
+        "profit_mn": 12.93
+      },
+      {
+        "year": 2023,
+        "profit_mn": 29.35
+      },
+      {
+        "year": 2024,
+        "profit_mn": -101.12
+      },
+      {
+        "year": 2025,
+        "profit_mn": 34.92
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2022,
+        "cash_pct": 1.2,
+        "stock_pct": 0,
+        "yield_pct": 1.21,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 2.5,
+        "stock_pct": 0,
+        "yield_pct": 1.68,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/GLDNJMF",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

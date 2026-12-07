@@ -1,0 +1,366 @@
+{
+  "code": "SAVAREFR",
+  "name": "Savar Refractories Limited",
+  "sector": "Misc",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1988,
+  "isin": "BD0611SAVAR1",
+  "scrip_code": 99611,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 13928000,
+  "authorized_capital": 300,
+  "shares_outstanding": 1392800,
+  "market_cap": 300148400,
+  "free_float_pct": 49.322946582424,
+  "year_end": "June",
+  "agm_date": "17-02-2024",
+  "website": "http://savar-ref.com",
+  "financial_statements_url": "https://savar-ref.com/news-events",
+  "market_snapshot": {
+    "price": 215.5,
+    "prev_close": 215.5,
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "as_of_date": "2026-12-06",
+    "week52_low": 24.75,
+    "week52_high": 373.5,
+    "pe": 0,
+    "eps": -4.86,
+    "nav": 90.66,
+    "dividend_yield": 0,
+    "volume": 0,
+    "trades": 0
+  },
+  "annual_financials": [
+    {
+      "year": 2013,
+      "epsBasic": 0.14,
+      "nav": 10.57,
+      "profit": 0.2,
+      "pe": 472.86,
+      "epsContBasicOriginal": 0.14,
+      "navOriginal": 10.57,
+      "pco": 0.2,
+      "profitForYear": 0.2,
+      "peContBasicOriginal": 472.86,
+      "peContBasicRestated": 472.86
+    },
+    {
+      "year": 2014,
+      "epsBasic": -1.08,
+      "nav": 9.48,
+      "profit": -1.51,
+      "epsContBasicOriginal": -1.08,
+      "navOriginal": 9.48,
+      "pco": -1.51,
+      "profitForYear": -1.51
+    },
+    {
+      "year": 2015,
+      "epsBasic": -1.22,
+      "nav": 8.26,
+      "profit": -1.71,
+      "epsContBasicOriginal": -1.22,
+      "navOriginal": 8.26,
+      "pco": -1.71,
+      "profitForYear": -1.71
+    },
+    {
+      "year": 2016,
+      "epsBasic": -1.98,
+      "nav": 6.28,
+      "profit": -2.75,
+      "comprehensive": -2.75,
+      "oci": 0,
+      "epsContBasicOriginal": -1.98,
+      "navOriginal": 6.28,
+      "pco": -2.75,
+      "profitForYear": -2.75
+    },
+    {
+      "year": 2020,
+      "epsBasic": -1.16,
+      "nav": 2.88,
+      "profit": -1.16,
+      "comprehensive": -1.16,
+      "oci": 0,
+      "epsContBasicOriginal": -1.16,
+      "navOriginal": 2.88,
+      "pco": -1.16,
+      "profitForYear": -1.16
+    },
+    {
+      "year": 2021,
+      "epsBasic": -0.92,
+      "nav": 0.94,
+      "profit": -1.28,
+      "comprehensive": -1.28,
+      "oci": 0,
+      "epsContBasicOriginal": -0.92,
+      "navOriginal": 0.94,
+      "pco": -1.28,
+      "profitForYear": -1.28
+    },
+    {
+      "year": 2022,
+      "epsBasic": -9.37,
+      "nav": 95.52,
+      "profit": -13.05,
+      "comprehensive": -13.05,
+      "oci": 0,
+      "epsContBasicOriginal": -9.37,
+      "navOriginal": 95.52,
+      "pco": -13.05,
+      "profitForYear": -13.05
+    },
+    {
+      "year": 2023,
+      "epsBasic": -4.86,
+      "nav": 90.66,
+      "profit": -6.77,
+      "comprehensive": -6.77,
+      "oci": 0,
+      "epsContBasicOriginal": -4.86,
+      "navOriginal": 90.66,
+      "pco": -6.77,
+      "profitForYear": -6.77
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2016,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2020,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2023 (year ended)",
+      "pattern": {
+        "sponsor": 50.68,
+        "government": 0,
+        "institution": 7.18,
+        "foreign": 0,
+        "public": 42.14
+      }
+    },
+    {
+      "date": "Jul 31, 2024",
+      "pattern": {
+        "sponsor": 50.68,
+        "government": 0,
+        "institution": 7.18,
+        "foreign": 0,
+        "public": 42.14
+      }
+    },
+    {
+      "date": "Aug 31, 2024",
+      "pattern": {
+        "sponsor": 50.68,
+        "government": 0,
+        "institution": 7.18,
+        "foreign": 0,
+        "public": 42.14
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 215.5,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 1392800,
+      "week52_low": 24.75,
+      "week52_high": 373.5
+    },
+    "annual_eps": [
+      {
+        "year": 2013,
+        "eps": 0.14
+      },
+      {
+        "year": 2014,
+        "eps": -1.08
+      },
+      {
+        "year": 2015,
+        "eps": -1.22
+      },
+      {
+        "year": 2016,
+        "eps": -1.98
+      },
+      {
+        "year": 2020,
+        "eps": -1.16
+      },
+      {
+        "year": 2021,
+        "eps": -0.92
+      },
+      {
+        "year": 2022,
+        "eps": -9.37
+      },
+      {
+        "year": 2023,
+        "eps": -4.86
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2013,
+        "nav": 10.57
+      },
+      {
+        "year": 2014,
+        "nav": 9.48
+      },
+      {
+        "year": 2015,
+        "nav": 8.26
+      },
+      {
+        "year": 2016,
+        "nav": 6.28
+      },
+      {
+        "year": 2020,
+        "nav": 2.88
+      },
+      {
+        "year": 2021,
+        "nav": 0.94
+      },
+      {
+        "year": 2022,
+        "nav": 95.52
+      },
+      {
+        "year": 2023,
+        "nav": 90.66
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2013,
+        "profit_mn": 0.2
+      },
+      {
+        "year": 2014,
+        "profit_mn": -1.51
+      },
+      {
+        "year": 2015,
+        "profit_mn": -1.71
+      },
+      {
+        "year": 2016,
+        "profit_mn": -2.75
+      },
+      {
+        "year": 2020,
+        "profit_mn": -1.16
+      },
+      {
+        "year": 2021,
+        "profit_mn": -1.28
+      },
+      {
+        "year": 2022,
+        "profit_mn": -13.05
+      },
+      {
+        "year": 2023,
+        "profit_mn": -6.77
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2016,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2020,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/SAVAREFR",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

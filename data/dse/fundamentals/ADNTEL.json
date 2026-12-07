@@ -1,0 +1,395 @@
+{
+  "code": "ADNTEL",
+  "name": "ADN Telecom Limited",
+  "sector": "IT",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2019,
+  "isin": "BD0651ADNTL9",
+  "scrip_code": 22651,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 646516660,
+  "authorized_capital": 2000,
+  "shares_outstanding": 64651666,
+  "market_cap": 3937286459.4,
+  "free_float_pct": 59.244669735193,
+  "year_end": "June",
+  "agm_date": "15-12-2025",
+  "website": "www.adntel.com.bd",
+  "financial_statements_url": "https://www.adntel.com.bd/financial-statements",
+  "market_snapshot": {
+    "price": 61.4,
+    "prev_close": 60.9,
+    "open": 62.5,
+    "high": 64.7,
+    "low": 60.3,
+    "as_of_date": "2026-12-06",
+    "week52_low": 51,
+    "week52_high": 73,
+    "pe": 24.07843137254902,
+    "eps": 2.55,
+    "nav": 32.82,
+    "dividend_yield": 1.43,
+    "volume": 1520441,
+    "trades": 2685
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 2.67,
+      "nav": 18.8,
+      "profit": 119.63,
+      "comprehensive": 119.63,
+      "oci": 0,
+      "epsContBasicOriginal": 2.67,
+      "navOriginal": 18.8,
+      "pco": 119.63,
+      "profitForYear": 119.63
+    },
+    {
+      "year": 2019,
+      "epsBasic": 2.83,
+      "nav": 21.03,
+      "profit": 127.11,
+      "comprehensive": 127.11,
+      "oci": 0,
+      "epsContBasicOriginal": 2.83,
+      "epsContDiluted": 1.97,
+      "navOriginal": 21.03,
+      "navDiluted": 23.41,
+      "pco": 127.11,
+      "profitForYear": 127.11
+    },
+    {
+      "year": 2020,
+      "epsBasic": 2.86,
+      "nav": 25.27,
+      "profit": 161.47,
+      "pe": 11.24,
+      "comprehensive": 161.47,
+      "oci": 0,
+      "epsContBasicOriginal": 2.86,
+      "navOriginal": 25.27,
+      "pco": 161.47,
+      "profitForYear": 161.47,
+      "peContBasicOriginal": 11.24,
+      "dividendPct": "15.00",
+      "dividendYield": 4.67
+    },
+    {
+      "year": 2021,
+      "epsBasic": 2.57,
+      "nav": 25.97,
+      "profit": 165.86,
+      "pe": 19.33,
+      "comprehensive": 165.86,
+      "oci": 0,
+      "epsContBasicOriginal": 2.57,
+      "navOriginal": 25.97,
+      "pco": 165.86,
+      "profitForYear": 165.86,
+      "peContBasicOriginal": 19.33,
+      "dividendPct": "10.00",
+      "dividendYield": 2.02
+    },
+    {
+      "year": 2022,
+      "epsBasic": 2.59,
+      "nav": 27.56,
+      "profit": 167.63,
+      "pe": 25.38,
+      "comprehensive": 167.63,
+      "oci": 0,
+      "epsContBasicOriginal": 2.59,
+      "navOriginal": 27.56,
+      "pco": 167.63,
+      "profitForYear": 167.63,
+      "peContBasicOriginal": 25.38,
+      "dividendPct": "10.00",
+      "dividendYield": 1.52
+    },
+    {
+      "year": 2023,
+      "epsBasic": 4,
+      "nav": 30.54,
+      "profit": 258.56,
+      "pe": 32.93,
+      "comprehensive": 258.56,
+      "oci": 0,
+      "epsContBasicOriginal": 4,
+      "navOriginal": 30.54,
+      "pco": 258.56,
+      "profitForYear": 258.56,
+      "peContBasicOriginal": 32.93,
+      "dividendPct": "15.00",
+      "dividendYield": 1.14
+    },
+    {
+      "year": 2024,
+      "epsBasic": 2.31,
+      "nav": 31.35,
+      "profit": 149.47,
+      "pe": 42.87,
+      "comprehensive": 149.47,
+      "oci": 0,
+      "epsContBasicOriginal": 2.31,
+      "navOriginal": 31.35,
+      "pco": 149.47,
+      "profitForYear": 149.47,
+      "peContBasicOriginal": 42.87,
+      "dividendPct": "10.00",
+      "dividendYield": 1.01
+    },
+    {
+      "year": 2025,
+      "epsBasic": 2.55,
+      "nav": 32.82,
+      "profit": 165.1,
+      "pe": 27.33,
+      "comprehensive": 165.1,
+      "oci": 0,
+      "epsContBasicOriginal": 2.55,
+      "navOriginal": 32.82,
+      "pco": 165.1,
+      "profitForYear": 165.1,
+      "peContBasicOriginal": 27.33,
+      "dividendPct": "10.00",
+      "dividendYield": 1.43
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 2.02,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 1.52,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 15,
+      "stock_pct": 0,
+      "yield_pct": 1.14,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 1.01,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 1.43,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 42.81,
+        "government": 0,
+        "institution": 24.22,
+        "foreign": 1.99,
+        "public": 30.98
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 40.76,
+        "government": 0,
+        "institution": 16.24,
+        "foreign": 1.43,
+        "public": 41.57
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 40.76,
+        "government": 0,
+        "institution": 16.23,
+        "foreign": 1.43,
+        "public": 41.58
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 61.4,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 64651666,
+      "week52_low": 51,
+      "week52_high": 73
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 2.67
+      },
+      {
+        "year": 2019,
+        "eps": 2.83
+      },
+      {
+        "year": 2020,
+        "eps": 2.86
+      },
+      {
+        "year": 2021,
+        "eps": 2.57
+      },
+      {
+        "year": 2022,
+        "eps": 2.59
+      },
+      {
+        "year": 2023,
+        "eps": 4
+      },
+      {
+        "year": 2024,
+        "eps": 2.31
+      },
+      {
+        "year": 2025,
+        "eps": 2.55
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 18.8
+      },
+      {
+        "year": 2019,
+        "nav": 21.03
+      },
+      {
+        "year": 2020,
+        "nav": 25.27
+      },
+      {
+        "year": 2021,
+        "nav": 25.97
+      },
+      {
+        "year": 2022,
+        "nav": 27.56
+      },
+      {
+        "year": 2023,
+        "nav": 30.54
+      },
+      {
+        "year": 2024,
+        "nav": 31.35
+      },
+      {
+        "year": 2025,
+        "nav": 32.82
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 119.63
+      },
+      {
+        "year": 2019,
+        "profit_mn": 127.11
+      },
+      {
+        "year": 2020,
+        "profit_mn": 161.47
+      },
+      {
+        "year": 2021,
+        "profit_mn": 165.86
+      },
+      {
+        "year": 2022,
+        "profit_mn": 167.63
+      },
+      {
+        "year": 2023,
+        "profit_mn": 258.56
+      },
+      {
+        "year": 2024,
+        "profit_mn": 149.47
+      },
+      {
+        "year": 2025,
+        "profit_mn": 165.1
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 2.02,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 1.52,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 15,
+        "stock_pct": 0,
+        "yield_pct": 1.14,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 1.01,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 1.43,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/ADNTEL",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

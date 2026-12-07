@@ -1,0 +1,361 @@
+{
+  "code": "TALLUSPIN",
+  "name": "Tallu Spinning Mills Ltd.",
+  "sector": "Textile",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1990,
+  "isin": "BD0417TALLU3",
+  "scrip_code": 17417,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 893353750,
+  "authorized_capital": 2000,
+  "shares_outstanding": 89335375,
+  "market_cap": 509211637.5,
+  "free_float_pct": 63.744483078512,
+  "year_end": "June",
+  "agm_date": "18-11-2026",
+  "website": "www.tsml.com.bd",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 6,
+    "prev_close": 5.7,
+    "open": 5.8,
+    "high": 6,
+    "low": 5.8,
+    "as_of_date": "2026-12-06",
+    "week52_low": 5.3,
+    "week52_high": 9.2,
+    "pe": 0,
+    "eps": -2.84,
+    "nav": 10.51,
+    "dividend_yield": 0,
+    "volume": 69707,
+    "trades": 66
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": -1.13,
+      "profit": -100,
+      "epsContBasicOriginal": -1.13,
+      "pco": -100,
+      "profitForYear": -100
+    },
+    {
+      "year": 2019,
+      "epsBasic": -1.13,
+      "nav": 11.97,
+      "profit": -100.63,
+      "comprehensive": -100.63,
+      "oci": 0,
+      "epsContBasicOriginal": -1.13,
+      "navOriginal": 11.97,
+      "pco": -100.63,
+      "profitForYear": -100.63
+    },
+    {
+      "year": 2021,
+      "epsBasic": -3.21,
+      "nav": 24.75,
+      "profit": -286.79,
+      "comprehensive": -286.79,
+      "oci": 0,
+      "epsContBasicOriginal": -3.21,
+      "navOriginal": 24.75,
+      "pco": -286.79,
+      "profitForYear": -286.79
+    },
+    {
+      "year": 2022,
+      "epsBasic": -3.02,
+      "nav": 21.73,
+      "profit": -269.66,
+      "comprehensive": -269.66,
+      "oci": 0,
+      "epsContBasicOriginal": -3.02,
+      "navOriginal": 21.73,
+      "pco": -269.66,
+      "profitForYear": -269.66
+    },
+    {
+      "year": 2023,
+      "epsBasic": -2.9,
+      "nav": 18.83,
+      "profit": -259.45,
+      "comprehensive": -259.45,
+      "oci": 0,
+      "epsContBasicOriginal": -2.9,
+      "navOriginal": 18.83,
+      "pco": -259.45,
+      "profitForYear": -259.45
+    },
+    {
+      "year": 2024,
+      "epsBasic": -2.7,
+      "nav": 16.14,
+      "profit": -240.77,
+      "comprehensive": -240.77,
+      "oci": 0,
+      "epsContBasicOriginal": -2.7,
+      "navOriginal": 16.14,
+      "pco": -240.77,
+      "profitForYear": -240.77
+    },
+    {
+      "year": 2025,
+      "epsBasic": -2.79,
+      "nav": 13.34,
+      "profit": -249.47,
+      "comprehensive": -249.47,
+      "oci": 0,
+      "epsContBasicOriginal": -2.79,
+      "navOriginal": 13.34,
+      "pco": -249.47,
+      "profitForYear": -249.47
+    },
+    {
+      "year": 2026,
+      "epsBasic": -2.84,
+      "nav": 10.51,
+      "profit": -253.39,
+      "comprehensive": -253.39,
+      "oci": 0,
+      "epsContBasicOriginal": -2.84,
+      "navOriginal": 10.51,
+      "pco": -253.39,
+      "profitForYear": -253.39
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2026,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2026 (year ended)",
+      "pattern": {
+        "sponsor": 29.61,
+        "government": 0,
+        "institution": 14.15,
+        "foreign": 0.35,
+        "public": 55.89
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 29.61,
+        "government": 0,
+        "institution": 14.05,
+        "foreign": 0.35,
+        "public": 55.99
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 29.61,
+        "government": 0,
+        "institution": 14,
+        "foreign": 0.35,
+        "public": 56.04
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 6,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 89335375,
+      "week52_low": 5.3,
+      "week52_high": 9.2
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": -1.13
+      },
+      {
+        "year": 2019,
+        "eps": -1.13
+      },
+      {
+        "year": 2021,
+        "eps": -3.21
+      },
+      {
+        "year": 2022,
+        "eps": -3.02
+      },
+      {
+        "year": 2023,
+        "eps": -2.9
+      },
+      {
+        "year": 2024,
+        "eps": -2.7
+      },
+      {
+        "year": 2025,
+        "eps": -2.79
+      },
+      {
+        "year": 2026,
+        "eps": -2.84
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2019,
+        "nav": 11.97
+      },
+      {
+        "year": 2021,
+        "nav": 24.75
+      },
+      {
+        "year": 2022,
+        "nav": 21.73
+      },
+      {
+        "year": 2023,
+        "nav": 18.83
+      },
+      {
+        "year": 2024,
+        "nav": 16.14
+      },
+      {
+        "year": 2025,
+        "nav": 13.34
+      },
+      {
+        "year": 2026,
+        "nav": 10.51
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": -100
+      },
+      {
+        "year": 2019,
+        "profit_mn": -100.63
+      },
+      {
+        "year": 2021,
+        "profit_mn": -286.79
+      },
+      {
+        "year": 2022,
+        "profit_mn": -269.66
+      },
+      {
+        "year": 2023,
+        "profit_mn": -259.45
+      },
+      {
+        "year": 2024,
+        "profit_mn": -240.77
+      },
+      {
+        "year": 2025,
+        "profit_mn": -249.47
+      },
+      {
+        "year": 2026,
+        "profit_mn": -253.39
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2026,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/TALLUSPIN",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

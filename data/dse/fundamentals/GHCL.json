@@ -1,0 +1,395 @@
+{
+  "code": "GHCL",
+  "name": "Global Heavy Chemicals Limited",
+  "sector": "PharmaChem",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2013,
+  "isin": "BD0485GHCL00",
+  "scrip_code": 18485,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 720000000,
+  "authorized_capital": 1000,
+  "shares_outstanding": 72000000,
+  "market_cap": 1360800000,
+  "free_float_pct": 31.395833333333,
+  "year_end": "June",
+  "agm_date": "21-12-2023",
+  "website": "www.ghclbd.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 18.8,
+    "prev_close": 18.9,
+    "open": 18.8,
+    "high": 19.2,
+    "low": 17.6,
+    "as_of_date": "2026-12-06",
+    "week52_low": 17.2,
+    "week52_high": 26.1,
+    "pe": 0,
+    "eps": -5.77,
+    "nav": 47.85,
+    "dividend_yield": 0,
+    "volume": 99447,
+    "trades": 117
+  },
+  "annual_financials": [
+    {
+      "year": 2015.3,
+      "epsBasic": 1.81,
+      "nav": 53.2,
+      "profit": 130.4,
+      "pe": 21.55,
+      "comprehensive": 130.4,
+      "oci": 0,
+      "epsContBasicOriginal": 1.81,
+      "navOriginal": 53.2,
+      "pco": 130.4,
+      "profitForYear": 130.4,
+      "peContBasicOriginal": 21.55,
+      "dividendPct": "15.00",
+      "dividendYield": 3.85
+    },
+    {
+      "year": 2017,
+      "epsBasic": 1.08,
+      "nav": 53.82,
+      "profit": 78.07,
+      "pe": 36.89,
+      "comprehensive": 78.07,
+      "oci": 0,
+      "epsContBasicOriginal": 1.08,
+      "navOriginal": 53.82,
+      "pco": 78.07,
+      "profitForYear": 78.07,
+      "peContBasicOriginal": 36.89,
+      "dividendPct": "10.00",
+      "dividendYield": 2.5
+    },
+    {
+      "year": 2018,
+      "epsBasic": 1.14,
+      "nav": 54.65,
+      "profit": 82.09,
+      "pe": 35.87,
+      "comprehensive": 82.09,
+      "oci": 0,
+      "epsContBasicOriginal": 1.14,
+      "navOriginal": 54.65,
+      "pco": 82.09,
+      "profitForYear": 82.09,
+      "peContBasicOriginal": 35.87,
+      "dividendPct": "10.00",
+      "dividendYield": 2.44
+    },
+    {
+      "year": 2019,
+      "epsBasic": 0.88,
+      "nav": 55.21,
+      "profit": 63.01,
+      "pe": 44.91,
+      "comprehensive": 63.01,
+      "oci": 0,
+      "epsContBasicOriginal": 0.88,
+      "navOriginal": 55.21,
+      "pco": 63.01,
+      "profitForYear": 63.01,
+      "peContBasicOriginal": 44.91,
+      "dividendPct": "5.00",
+      "dividendYield": 1.27
+    },
+    {
+      "year": 2020,
+      "epsBasic": 0.25,
+      "nav": 54.46,
+      "profit": 18.02,
+      "pe": 123.83,
+      "comprehensive": 18.02,
+      "oci": 0,
+      "epsContBasicOriginal": 0.25,
+      "navOriginal": 54.46,
+      "pco": 18.02,
+      "profitForYear": 18.02,
+      "peContBasicOriginal": 123.83,
+      "dividendPct": "5.00",
+      "dividendYield": 1.61
+    },
+    {
+      "year": 2021,
+      "epsBasic": 0.34,
+      "nav": 54.65,
+      "profit": 24.84,
+      "pe": 112.19,
+      "comprehensive": 24.84,
+      "oci": 0,
+      "epsContBasicOriginal": 0.34,
+      "navOriginal": 54.65,
+      "pco": 24.84,
+      "profitForYear": 24.84,
+      "peContBasicOriginal": 112.19,
+      "dividendPct": "5.00",
+      "dividendYield": 1.29
+    },
+    {
+      "year": 2022,
+      "epsBasic": -1.57,
+      "nav": 53.68,
+      "profit": -112.87,
+      "comprehensive": -112.87,
+      "oci": 0,
+      "epsContBasicOriginal": -1.57,
+      "navOriginal": 53.68,
+      "pco": -112.87,
+      "profitForYear": -112.87,
+      "dividendPct": "2.00",
+      "dividendYield": 0.57
+    },
+    {
+      "year": 2023,
+      "epsBasic": -5.77,
+      "nav": 47.85,
+      "profit": -415.17,
+      "comprehensive": -415.17,
+      "oci": 0,
+      "epsContBasicOriginal": -5.77,
+      "navOriginal": 47.85,
+      "pco": -415.17,
+      "profitForYear": -415.17
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2019,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 1.27,
+      "rights": ""
+    },
+    {
+      "year": 2020,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 1.61,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 1.29,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 0.57,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2023 (year ended)",
+      "pattern": {
+        "sponsor": 68.6,
+        "government": 0,
+        "institution": 18.7,
+        "foreign": 0,
+        "public": 12.7
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 68.6,
+        "government": 0,
+        "institution": 10.16,
+        "foreign": 0,
+        "public": 21.24
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 68.6,
+        "government": 0,
+        "institution": 10.03,
+        "foreign": 0,
+        "public": 21.37
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 18.8,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 72000000,
+      "week52_low": 17.2,
+      "week52_high": 26.1
+    },
+    "annual_eps": [
+      {
+        "year": 2015.3,
+        "eps": 1.81
+      },
+      {
+        "year": 2017,
+        "eps": 1.08
+      },
+      {
+        "year": 2018,
+        "eps": 1.14
+      },
+      {
+        "year": 2019,
+        "eps": 0.88
+      },
+      {
+        "year": 2020,
+        "eps": 0.25
+      },
+      {
+        "year": 2021,
+        "eps": 0.34
+      },
+      {
+        "year": 2022,
+        "eps": -1.57
+      },
+      {
+        "year": 2023,
+        "eps": -5.77
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2015.3,
+        "nav": 53.2
+      },
+      {
+        "year": 2017,
+        "nav": 53.82
+      },
+      {
+        "year": 2018,
+        "nav": 54.65
+      },
+      {
+        "year": 2019,
+        "nav": 55.21
+      },
+      {
+        "year": 2020,
+        "nav": 54.46
+      },
+      {
+        "year": 2021,
+        "nav": 54.65
+      },
+      {
+        "year": 2022,
+        "nav": 53.68
+      },
+      {
+        "year": 2023,
+        "nav": 47.85
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2015.3,
+        "profit_mn": 130.4
+      },
+      {
+        "year": 2017,
+        "profit_mn": 78.07
+      },
+      {
+        "year": 2018,
+        "profit_mn": 82.09
+      },
+      {
+        "year": 2019,
+        "profit_mn": 63.01
+      },
+      {
+        "year": 2020,
+        "profit_mn": 18.02
+      },
+      {
+        "year": 2021,
+        "profit_mn": 24.84
+      },
+      {
+        "year": 2022,
+        "profit_mn": -112.87
+      },
+      {
+        "year": 2023,
+        "profit_mn": -415.17
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2019,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 1.27,
+        "rights": ""
+      },
+      {
+        "year": 2020,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 1.61,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 1.29,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 0.57,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/GHCL",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

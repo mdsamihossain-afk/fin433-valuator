@@ -1,0 +1,212 @@
+{
+  "code": "DELTALIFE",
+  "name": "Delta Life Insurance Company Ltd.",
+  "sector": "Insurance",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1995,
+  "isin": "BD0716DELI01",
+  "scrip_code": 25716,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1237500000,
+  "authorized_capital": 5000,
+  "shares_outstanding": 123750000,
+  "market_cap": 7821000000,
+  "free_float_pct": 51.162029090909,
+  "year_end": "December",
+  "agm_date": "29-06-206",
+  "website": "http://www.deltalife.org",
+  "financial_statements_url": "https://www.deltalife.org/investors-corner",
+  "market_snapshot": {
+    "price": 64.1,
+    "prev_close": 63.2,
+    "open": 63.5,
+    "high": 64.8,
+    "low": 63.5,
+    "as_of_date": "2026-12-06",
+    "week52_low": 62.9,
+    "week52_high": 89.9,
+    "pe": 0,
+    "eps": 0,
+    "nav": 0,
+    "dividend_yield": 9.21,
+    "volume": 263184,
+    "trades": 594
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "dividendPct": "26.00",
+      "dividendYield": 2.42
+    },
+    {
+      "year": 2019,
+      "dividendPct": "30.00"
+    },
+    {
+      "year": 2020,
+      "dividendPct": "30.00"
+    },
+    {
+      "year": 2021,
+      "dividendPct": "30.00",
+      "dividendYield": 1.55
+    },
+    {
+      "year": 2022,
+      "dividendPct": "30.00",
+      "dividendYield": 2.2
+    },
+    {
+      "year": 2023,
+      "dividendPct": "30.00",
+      "dividendYield": 2.2
+    },
+    {
+      "year": 2024,
+      "dividendPct": "30.00",
+      "dividendYield": 3.76
+    },
+    {
+      "year": 2025,
+      "dividendPct": "35.00",
+      "dividendYield": 9.21
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 30,
+      "stock_pct": 0,
+      "yield_pct": 1.55,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 30,
+      "stock_pct": 0,
+      "yield_pct": 2.2,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 30,
+      "stock_pct": 0,
+      "yield_pct": 2.2,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 30,
+      "stock_pct": 0,
+      "yield_pct": 3.76,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 35,
+      "stock_pct": 0,
+      "yield_pct": 9.21,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 48.26,
+        "government": 0,
+        "institution": 16.31,
+        "foreign": 0,
+        "public": 35.43
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 48.84,
+        "government": 0,
+        "institution": 15.31,
+        "foreign": 0,
+        "public": 35.85
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 48.84,
+        "government": 0,
+        "institution": 14.18,
+        "foreign": 0,
+        "public": 36.98
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 64.1,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 123750000,
+      "week52_low": 62.9,
+      "week52_high": 89.9
+    },
+    "annual_eps": [],
+    "annual_nav": [],
+    "annual_profit_mn": [],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 30,
+        "stock_pct": 0,
+        "yield_pct": 1.55,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 30,
+        "stock_pct": 0,
+        "yield_pct": 2.2,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 30,
+        "stock_pct": 0,
+        "yield_pct": 2.2,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 30,
+        "stock_pct": 0,
+        "yield_pct": 3.76,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 35,
+        "stock_pct": 0,
+        "yield_pct": 9.21,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/DELTALIFE",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

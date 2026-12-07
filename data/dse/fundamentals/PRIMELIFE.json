@@ -1,0 +1,215 @@
+{
+  "code": "PRIMELIFE",
+  "name": "Prime Islami Life Insurance Ltd.",
+  "sector": "Insurance",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2007,
+  "isin": "BD0732PMILI9",
+  "scrip_code": 25732,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 305202300,
+  "authorized_capital": 500,
+  "shares_outstanding": 30520230,
+  "market_cap": 1049895912,
+  "free_float_pct": 56.724457843208,
+  "year_end": "December",
+  "agm_date": "17-09-2026",
+  "website": "https://www.primeislamilife.com/",
+  "financial_statements_url": "https://www.primeislamilife.com/financials.php",
+  "market_snapshot": {
+    "price": 34.6,
+    "prev_close": 34.4,
+    "open": 34.2,
+    "high": 35,
+    "low": 34,
+    "as_of_date": "2026-12-06",
+    "week52_low": 31.3,
+    "week52_high": 46.2,
+    "pe": 0,
+    "eps": 0,
+    "nav": 0,
+    "dividend_yield": 0.03,
+    "volume": 25433,
+    "trades": 53
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "dividendPct": "12.00",
+      "dividendYield": 2.07
+    },
+    {
+      "year": 2019,
+      "dividendPct": "10.00",
+      "dividendYield": 1.99
+    },
+    {
+      "year": 2020
+    },
+    {
+      "year": 2021,
+      "dividendPct": "2.00",
+      "dividendYield": 0.37
+    },
+    {
+      "year": 2022
+    },
+    {
+      "year": 2023,
+      "dividendPct": "1.00",
+      "dividendYield": 0.19
+    },
+    {
+      "year": 2024,
+      "nav": -196.68,
+      "navOriginal": -196.68
+    },
+    {
+      "year": 2025,
+      "dividendPct": "0.25",
+      "dividendYield": 0.03
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 0.37,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 0.19,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0.25,
+      "stock_pct": 0,
+      "yield_pct": 0.03,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 36.08,
+        "government": 0,
+        "institution": 33.58,
+        "foreign": 0.16,
+        "public": 30.18
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 36.08,
+        "government": 0,
+        "institution": 32.85,
+        "foreign": 0.18,
+        "public": 30.89
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 36.08,
+        "government": 0,
+        "institution": 32.72,
+        "foreign": 0.18,
+        "public": 31.02
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 34.6,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 30520230,
+      "week52_low": 31.3,
+      "week52_high": 46.2
+    },
+    "annual_eps": [],
+    "annual_nav": [
+      {
+        "year": 2024,
+        "nav": -196.68
+      }
+    ],
+    "annual_profit_mn": [],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 0.37,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 0.19,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0.25,
+        "stock_pct": 0,
+        "yield_pct": 0.03,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/PRIMELIFE",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

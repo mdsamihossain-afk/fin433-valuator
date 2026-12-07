@@ -1,0 +1,395 @@
+{
+  "code": "TITASGAS",
+  "name": "Titas Gas Transmission and Distribution PLC.",
+  "sector": "FuelPower",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2008,
+  "isin": "BD0311TGAS01",
+  "scrip_code": 15311,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 9892218310,
+  "authorized_capital": 20000,
+  "shares_outstanding": 989221831,
+  "market_cap": 22158569014.399998,
+  "free_float_pct": 25.000000227452,
+  "year_end": "June",
+  "agm_date": "24-12-2025",
+  "website": "https://titasgas.gov.bd",
+  "financial_statements_url": "https://titasgas.gov.bd/site/page/122cb7f4-5f94-4224-ade2-3133fda71972/-",
+  "market_snapshot": {
+    "price": 22,
+    "prev_close": 22.4,
+    "open": 22.4,
+    "high": 22.7,
+    "low": 21.8,
+    "as_of_date": "2026-12-06",
+    "week52_low": 15.1,
+    "week52_high": 24.9,
+    "pe": 0,
+    "eps": -7.8,
+    "nav": 90.13,
+    "dividend_yield": 1.04,
+    "volume": 1297950,
+    "trades": 980
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 3.43,
+      "nav": 67.28,
+      "profit": 3390,
+      "pe": 11.67,
+      "comprehensive": 3389.87,
+      "oci": -0.13,
+      "epsContBasicOriginal": 3.43,
+      "navOriginal": 67.28,
+      "pco": 3390,
+      "profitForYear": 3390,
+      "peContBasicOriginal": 11.67,
+      "dividendPct": "25.00",
+      "dividendYield": 6.25
+    },
+    {
+      "year": 2019,
+      "epsBasic": 4.7,
+      "nav": 70.08,
+      "profit": 4644.66,
+      "pe": 8.48,
+      "comprehensive": 4644.1,
+      "oci": -0.56,
+      "epsContBasicOriginal": 4.7,
+      "navOriginal": 70.08,
+      "pco": 4644.66,
+      "profitForYear": 4644.66,
+      "peContBasicOriginal": 8.48,
+      "dividendPct": "26.00",
+      "dividendYield": 6.53
+    },
+    {
+      "year": 2020,
+      "epsBasic": 3.64,
+      "nav": 71.39,
+      "profit": 3598.06,
+      "pe": 8.17,
+      "comprehensive": 3597.32,
+      "oci": -0.74,
+      "epsContBasicOriginal": 3.64,
+      "navOriginal": 71.39,
+      "pco": 3598.06,
+      "profitForYear": 3598.06,
+      "peContBasicOriginal": 8.17,
+      "dividendPct": "26.00",
+      "dividendYield": 8.75
+    },
+    {
+      "year": 2021,
+      "epsBasic": 3.5,
+      "nav": 72.57,
+      "profit": 3459.75,
+      "pe": 10.24,
+      "comprehensive": 3460.56,
+      "oci": 0.81,
+      "epsContBasicOriginal": 3.5,
+      "navOriginal": 72.57,
+      "pco": 3459.75,
+      "profitForYear": 3459.75,
+      "peContBasicOriginal": 10.24,
+      "dividendPct": "22.00",
+      "dividendYield": 6.15
+    },
+    {
+      "year": 2022,
+      "epsBasic": 3.21,
+      "nav": 74.16,
+      "profit": 3180.21,
+      "pe": 13.31,
+      "comprehensive": 3180.71,
+      "oci": 0.5,
+      "epsContBasicOriginal": 3.21,
+      "navOriginal": 74.16,
+      "pco": 3180.21,
+      "profitForYear": 3180.21,
+      "peContBasicOriginal": 13.31,
+      "dividendPct": "10.00",
+      "dividendYield": 2.34
+    },
+    {
+      "year": 2023,
+      "epsBasic": -1.67,
+      "nav": 71.75,
+      "profit": -1651.36,
+      "comprehensive": -1651.05,
+      "oci": 0.31,
+      "epsContBasicOriginal": -1.67,
+      "navOriginal": 71.75,
+      "pco": -1651.36,
+      "profitForYear": -1651.36,
+      "dividendPct": "5.00",
+      "dividendYield": 1.22
+    },
+    {
+      "year": 2024,
+      "epsBasic": -7.52,
+      "nav": 98.15,
+      "profit": -7440.77,
+      "comprehensive": -7442.08,
+      "oci": -1.31,
+      "epsContBasicOriginal": -7.52,
+      "navOriginal": 98.15,
+      "pco": -7440.77,
+      "profitForYear": -7440.77,
+      "dividendPct": "5.00",
+      "dividendYield": 2.23
+    },
+    {
+      "year": 2025,
+      "epsBasic": -7.8,
+      "nav": 90.13,
+      "profit": -7720.44,
+      "comprehensive": -7720.13,
+      "oci": 0.31,
+      "epsContBasicOriginal": -7.8,
+      "navOriginal": 90.13,
+      "pco": -7720.44,
+      "profitForYear": -7720.44,
+      "dividendPct": "2.00",
+      "dividendYield": 1.04
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 22,
+      "stock_pct": 0,
+      "yield_pct": 6.15,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 2.34,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 1.22,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 2.23,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 1.04,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 0,
+        "government": 75,
+        "institution": 14.88,
+        "foreign": 0.03,
+        "public": 10.09
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 0,
+        "government": 75,
+        "institution": 15.19,
+        "foreign": 0.03,
+        "public": 9.78
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 0,
+        "government": 75,
+        "institution": 15.18,
+        "foreign": 0.03,
+        "public": 9.79
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 22,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 989221831,
+      "week52_low": 15.1,
+      "week52_high": 24.9
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 3.43
+      },
+      {
+        "year": 2019,
+        "eps": 4.7
+      },
+      {
+        "year": 2020,
+        "eps": 3.64
+      },
+      {
+        "year": 2021,
+        "eps": 3.5
+      },
+      {
+        "year": 2022,
+        "eps": 3.21
+      },
+      {
+        "year": 2023,
+        "eps": -1.67
+      },
+      {
+        "year": 2024,
+        "eps": -7.52
+      },
+      {
+        "year": 2025,
+        "eps": -7.8
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 67.28
+      },
+      {
+        "year": 2019,
+        "nav": 70.08
+      },
+      {
+        "year": 2020,
+        "nav": 71.39
+      },
+      {
+        "year": 2021,
+        "nav": 72.57
+      },
+      {
+        "year": 2022,
+        "nav": 74.16
+      },
+      {
+        "year": 2023,
+        "nav": 71.75
+      },
+      {
+        "year": 2024,
+        "nav": 98.15
+      },
+      {
+        "year": 2025,
+        "nav": 90.13
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 3390
+      },
+      {
+        "year": 2019,
+        "profit_mn": 4644.66
+      },
+      {
+        "year": 2020,
+        "profit_mn": 3598.06
+      },
+      {
+        "year": 2021,
+        "profit_mn": 3459.75
+      },
+      {
+        "year": 2022,
+        "profit_mn": 3180.21
+      },
+      {
+        "year": 2023,
+        "profit_mn": -1651.36
+      },
+      {
+        "year": 2024,
+        "profit_mn": -7440.77
+      },
+      {
+        "year": 2025,
+        "profit_mn": -7720.44
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 22,
+        "stock_pct": 0,
+        "yield_pct": 6.15,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 2.34,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 1.22,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 2.23,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 1.04,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/TITASGAS",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "code": "UTTARAFIN",
+  "name": "Uttara Finance and Investments Limited",
+  "sector": "Financial In",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1997,
+  "isin": "BD0114UFIL07",
+  "scrip_code": 11114,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1314815040,
+  "authorized_capital": 5000,
+  "shares_outstanding": 131481504,
+  "market_cap": 1354259491.2,
+  "free_float_pct": 41.073672993579,
+  "year_end": "December",
+  "agm_date": "30-09-2020",
+  "website": "www.uttarafinance.com",
+  "financial_statements_url": "http://www.uttarafinance.com/financials-reports",
+  "market_snapshot": {
+    "price": 10.3,
+    "prev_close": 10.3,
+    "open": 10.5,
+    "high": 10.5,
+    "low": 10.2,
+    "as_of_date": "2026-12-06",
+    "week52_low": 8.9,
+    "week52_high": 15.4,
+    "pe": 1.08994708994709,
+    "eps": 9.45,
+    "nav": 62.45,
+    "dividend_yield": 2.73,
+    "volume": 3662,
+    "trades": 42
+  },
+  "annual_financials": [
+    {
+      "year": 2012,
+      "epsBasic": 7.88,
+      "nav": 47.7,
+      "profit": 814.98,
+      "pe": 11.58,
+      "epsContBasicOriginal": 7.88,
+      "epsContBasicRestated": 7.16,
+      "navOriginal": 47.7,
+      "navRestated": 43.36,
+      "pco": 814.98,
+      "profitForYear": 814.98,
+      "peContBasicOriginal": 11.58,
+      "peContBasicRestated": 11.58,
+      "dividendPct": "20.00, 10%B",
+      "dividendYield": 2.41
+    },
+    {
+      "year": 2013,
+      "epsBasic": 7.49,
+      "nav": 49.03,
+      "profit": 852.83,
+      "pe": 11.04,
+      "epsContBasicOriginal": 7.49,
+      "navOriginal": 49.03,
+      "pco": 852.83,
+      "profitForYear": 852.83,
+      "peContBasicOriginal": 11.04,
+      "peContBasicRestated": 11.04,
+      "dividendPct": "30.00",
+      "dividendYield": 3.63
+    },
+    {
+      "year": 2014,
+      "epsBasic": 1.55,
+      "nav": 43.21,
+      "profit": 176.51,
+      "pe": 48.32,
+      "comprehensive": 176.51,
+      "oci": 0,
+      "epsContBasicOriginal": 1.55,
+      "navOriginal": 43.21,
+      "pco": 176.51,
+      "profitForYear": 176.51,
+      "peContBasicOriginal": 48.32,
+      "dividendPct": "20.00, 10%B",
+      "dividendYield": 2.67
+    },
+    {
+      "year": 2015,
+      "epsBasic": 4.41,
+      "nav": 41.87,
+      "profit": 551.69,
+      "pe": 13.81,
+      "comprehensive": 551.69,
+      "oci": 0,
+      "epsContBasicOriginal": 4.41,
+      "navOriginal": 41.87,
+      "pco": 551.69,
+      "profitForYear": 551.69,
+      "peContBasicOriginal": 13.81,
+      "dividendPct": "30.00",
+      "dividendYield": 4.93
+    },
+    {
+      "year": 2016,
+      "epsBasic": 6.62,
+      "nav": 45.49,
+      "profit": 829.37,
+      "pe": 9.26,
+      "comprehensive": 829.37,
+      "oci": 0,
+      "epsContBasicOriginal": 6.62,
+      "navOriginal": 45.49,
+      "pco": 829.37,
+      "profitForYear": 829.37,
+      "peContBasicOriginal": 9.26,
+      "dividendPct": "30.00",
+      "dividendYield": 4.89
+    },
+    {
+      "year": 2017,
+      "epsBasic": 7.25,
+      "nav": 49.74,
+      "profit": 907.71,
+      "pe": 10.03,
+      "comprehensive": 907.71,
+      "oci": 0,
+      "epsContBasicOriginal": 7.25,
+      "navOriginal": 49.74,
+      "pco": 907.71,
+      "profitForYear": 907.71,
+      "peContBasicOriginal": 10.03,
+      "dividendPct": "30.00",
+      "dividendYield": 4.13
+    },
+    {
+      "year": 2018,
+      "epsBasic": 8.27,
+      "nav": 55,
+      "profit": 1034.95,
+      "pe": 7.91,
+      "comprehensive": 1034.95,
+      "oci": 0,
+      "epsContBasicOriginal": 8.27,
+      "navOriginal": 55,
+      "pco": 1034.95,
+      "profitForYear": 1034.95,
+      "peContBasicOriginal": 7.91,
+      "dividendPct": "20.00",
+      "dividendYield": 3.06
+    },
+    {
+      "year": 2019,
+      "epsBasic": 9.45,
+      "nav": 62.45,
+      "profit": 1183.22,
+      "pe": 5.82,
+      "comprehensive": 1183.22,
+      "oci": 0,
+      "epsContBasicOriginal": 9.45,
+      "navOriginal": 62.45,
+      "pco": 1183.22,
+      "profitForYear": 1183.22,
+      "peContBasicOriginal": 5.82,
+      "dividendPct": "15.00, 5% B",
+      "dividendYield": 2.73
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2015,
+      "cash_pct": 30,
+      "stock_pct": 0,
+      "yield_pct": 4.93,
+      "rights": ""
+    },
+    {
+      "year": 2016,
+      "cash_pct": 30,
+      "stock_pct": 0,
+      "yield_pct": 4.89,
+      "rights": ""
+    },
+    {
+      "year": 2017,
+      "cash_pct": 30,
+      "stock_pct": 0,
+      "yield_pct": 4.13,
+      "rights": ""
+    },
+    {
+      "year": 2018,
+      "cash_pct": 20,
+      "stock_pct": 0,
+      "yield_pct": 3.06,
+      "rights": ""
+    },
+    {
+      "year": 2019,
+      "cash_pct": 15,
+      "stock_pct": 5,
+      "yield_pct": 2.73,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2019 (year ended)",
+      "pattern": {
+        "sponsor": 48.34,
+        "government": 0,
+        "institution": 34.96,
+        "foreign": 3.91,
+        "public": 12.79
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 44.44,
+        "government": 0,
+        "institution": 31.53,
+        "foreign": 7.82,
+        "public": 16.21
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 44.44,
+        "government": 0,
+        "institution": 31.54,
+        "foreign": 7.82,
+        "public": 16.2
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 10.3,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 131481504,
+      "week52_low": 8.9,
+      "week52_high": 15.4
+    },
+    "annual_eps": [
+      {
+        "year": 2012,
+        "eps": 7.88
+      },
+      {
+        "year": 2013,
+        "eps": 7.49
+      },
+      {
+        "year": 2014,
+        "eps": 1.55
+      },
+      {
+        "year": 2015,
+        "eps": 4.41
+      },
+      {
+        "year": 2016,
+        "eps": 6.62
+      },
+      {
+        "year": 2017,
+        "eps": 7.25
+      },
+      {
+        "year": 2018,
+        "eps": 8.27
+      },
+      {
+        "year": 2019,
+        "eps": 9.45
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2012,
+        "nav": 47.7
+      },
+      {
+        "year": 2013,
+        "nav": 49.03
+      },
+      {
+        "year": 2014,
+        "nav": 43.21
+      },
+      {
+        "year": 2015,
+        "nav": 41.87
+      },
+      {
+        "year": 2016,
+        "nav": 45.49
+      },
+      {
+        "year": 2017,
+        "nav": 49.74
+      },
+      {
+        "year": 2018,
+        "nav": 55
+      },
+      {
+        "year": 2019,
+        "nav": 62.45
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2012,
+        "profit_mn": 814.98
+      },
+      {
+        "year": 2013,
+        "profit_mn": 852.83
+      },
+      {
+        "year": 2014,
+        "profit_mn": 176.51
+      },
+      {
+        "year": 2015,
+        "profit_mn": 551.69
+      },
+      {
+        "year": 2016,
+        "profit_mn": 829.37
+      },
+      {
+        "year": 2017,
+        "profit_mn": 907.71
+      },
+      {
+        "year": 2018,
+        "profit_mn": 1034.95
+      },
+      {
+        "year": 2019,
+        "profit_mn": 1183.22
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2015,
+        "cash_pct": 30,
+        "stock_pct": 0,
+        "yield_pct": 4.93,
+        "rights": ""
+      },
+      {
+        "year": 2016,
+        "cash_pct": 30,
+        "stock_pct": 0,
+        "yield_pct": 4.89,
+        "rights": ""
+      },
+      {
+        "year": 2017,
+        "cash_pct": 30,
+        "stock_pct": 0,
+        "yield_pct": 4.13,
+        "rights": ""
+      },
+      {
+        "year": 2018,
+        "cash_pct": 20,
+        "stock_pct": 0,
+        "yield_pct": 3.06,
+        "rights": ""
+      },
+      {
+        "year": 2019,
+        "cash_pct": 15,
+        "stock_pct": 5,
+        "yield_pct": 2.73,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/UTTARAFIN",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "code": "AOL",
+  "name": "Associated Oxygen Limited",
+  "sector": "FuelPower",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2020,
+  "isin": "BD0321AOL005",
+  "scrip_code": 15321,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1097820000,
+  "authorized_capital": 4000,
+  "shares_outstanding": 109782000,
+  "market_cap": 1558904400,
+  "free_float_pct": 68.977090962088,
+  "year_end": "June",
+  "agm_date": "28-12-2022",
+  "website": "www.associatedoxygenltd.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 14.1,
+    "prev_close": 14.2,
+    "open": 14.7,
+    "high": 14.7,
+    "low": 14,
+    "as_of_date": "2026-12-06",
+    "week52_low": 13.5,
+    "week52_high": 19.9,
+    "pe": 8.44311377245509,
+    "eps": 1.67,
+    "nav": 18.56,
+    "dividend_yield": 2.04,
+    "volume": 184526,
+    "trades": 180
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 3.26,
+      "nav": 58.07,
+      "comprehensive": 107.5,
+      "epsContBasicOriginal": 3.26,
+      "navOriginal": 58.07
+    },
+    {
+      "year": 2019,
+      "epsBasic": 1.51,
+      "nav": 17.37,
+      "profit": 109.4,
+      "comprehensive": 109.4,
+      "oci": 0,
+      "epsContBasicOriginal": 1.51,
+      "epsContDiluted": 1.15,
+      "navOriginal": 17.37,
+      "navDiluted": 16.21,
+      "pco": 109.4,
+      "profitForYear": 109.4
+    },
+    {
+      "year": 2020,
+      "epsBasic": 1.87,
+      "nav": 19.25,
+      "profit": 149.83,
+      "comprehensive": 149.83,
+      "oci": 0,
+      "epsContBasicOriginal": 1.87,
+      "epsContBasicRestated": 1.46,
+      "epsContDiluted": 1.58,
+      "navOriginal": 19.25,
+      "navRestated": 15.01,
+      "navDiluted": 16.21,
+      "pco": 149.83,
+      "profitForYear": 149.83,
+      "dividendPct": "2.00, 8% B"
+    },
+    {
+      "year": 2021,
+      "epsBasic": 2.19,
+      "nav": 18.29,
+      "profit": 215.08,
+      "pe": 22.37,
+      "comprehensive": 215.08,
+      "oci": 0,
+      "epsContBasicOriginal": 2.19,
+      "epsContBasicRestated": 1.96,
+      "navOriginal": 18.29,
+      "pco": 215.08,
+      "profitForYear": 215.08,
+      "peContBasicOriginal": 22.37,
+      "dividendPct": "5.00, 7%B",
+      "dividendYield": 1.02
+    },
+    {
+      "year": 2022,
+      "epsBasic": 1.67,
+      "nav": 18.56,
+      "profit": 183.45,
+      "pe": 29.32,
+      "comprehensive": 183.45,
+      "oci": 0,
+      "epsContBasicOriginal": 1.67,
+      "navOriginal": 18.56,
+      "pco": 183.45,
+      "profitForYear": 183.45,
+      "peContBasicOriginal": 29.32,
+      "dividendPct": "10.00",
+      "dividendYield": 2.04
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2018,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2019,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2020,
+      "cash_pct": 2,
+      "stock_pct": 8,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 5,
+      "stock_pct": 7,
+      "yield_pct": 1.02,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 2.04,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2022 (year ended)",
+      "pattern": {
+        "sponsor": 30.65,
+        "government": 0,
+        "institution": 23.96,
+        "foreign": 0.13,
+        "public": 45.26
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 30.65,
+        "government": 0,
+        "institution": 11.94,
+        "foreign": 0.08,
+        "public": 57.33
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 30.65,
+        "government": 0,
+        "institution": 10.28,
+        "foreign": 0.08,
+        "public": 58.99
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 14.1,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 109782000,
+      "week52_low": 13.5,
+      "week52_high": 19.9
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 3.26
+      },
+      {
+        "year": 2019,
+        "eps": 1.51
+      },
+      {
+        "year": 2020,
+        "eps": 1.87
+      },
+      {
+        "year": 2021,
+        "eps": 2.19
+      },
+      {
+        "year": 2022,
+        "eps": 1.67
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 58.07
+      },
+      {
+        "year": 2019,
+        "nav": 17.37
+      },
+      {
+        "year": 2020,
+        "nav": 19.25
+      },
+      {
+        "year": 2021,
+        "nav": 18.29
+      },
+      {
+        "year": 2022,
+        "nav": 18.56
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2019,
+        "profit_mn": 109.4
+      },
+      {
+        "year": 2020,
+        "profit_mn": 149.83
+      },
+      {
+        "year": 2021,
+        "profit_mn": 215.08
+      },
+      {
+        "year": 2022,
+        "profit_mn": 183.45
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2018,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2019,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2020,
+        "cash_pct": 2,
+        "stock_pct": 8,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 5,
+        "stock_pct": 7,
+        "yield_pct": 1.02,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 2.04,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/AOL",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

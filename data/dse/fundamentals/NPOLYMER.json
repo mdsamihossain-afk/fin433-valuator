@@ -1,0 +1,403 @@
+{
+  "code": "NPOLYMER",
+  "name": "National Polymer Industries PLC.",
+  "sector": "Engineering",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1993,
+  "isin": "BD0469NPOLY1",
+  "scrip_code": 13469,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 729836680,
+  "authorized_capital": 3000,
+  "shares_outstanding": 72983668,
+  "market_cap": 2101929638.4,
+  "free_float_pct": 68.205670342576,
+  "year_end": "June",
+  "agm_date": "30-12-2025",
+  "website": "http://www.nationalpolymer.net",
+  "financial_statements_url": "www.nationalpolymer.net",
+  "market_snapshot": {
+    "price": 28.9,
+    "prev_close": 28.8,
+    "open": 29.2,
+    "high": 29.4,
+    "low": 28.7,
+    "as_of_date": "2026-12-06",
+    "week52_low": 25,
+    "week52_high": 38.9,
+    "pe": 412.8571428571428,
+    "eps": 0.07,
+    "nav": 29.65,
+    "dividend_yield": 1.8,
+    "volume": 161967,
+    "trades": 243
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 3.24,
+      "nav": 43.32,
+      "profit": 79.35,
+      "pe": 27.25,
+      "comprehensive": 79.35,
+      "oci": 0,
+      "epsContBasicOriginal": 3.24,
+      "epsContBasicRestated": 2.65,
+      "navOriginal": 43.32,
+      "navRestated": 35.51,
+      "pco": 79.35,
+      "profitForYear": 79.35,
+      "peContBasicOriginal": 27.25,
+      "dividendPct": "22%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": 4.25,
+      "nav": 38.98,
+      "profit": 127.21,
+      "pe": 25.89,
+      "comprehensive": 127.21,
+      "oci": 0,
+      "epsContBasicOriginal": 4.25,
+      "epsContBasicRestated": 3.49,
+      "navOriginal": 38.98,
+      "navRestated": 31.95,
+      "pco": 127.21,
+      "profitForYear": 127.21,
+      "peContBasicOriginal": 25.89,
+      "dividendPct": "22%B"
+    },
+    {
+      "year": 2020,
+      "epsBasic": 4.12,
+      "nav": 35.87,
+      "profit": 150.26,
+      "pe": 13.75,
+      "comprehensive": 150.26,
+      "oci": 0,
+      "epsContBasicOriginal": 4.12,
+      "navOriginal": 35.87,
+      "pco": 150.26,
+      "profitForYear": 150.26,
+      "peContBasicOriginal": 13.75,
+      "dividendPct": "15.00",
+      "dividendYield": 2.65
+    },
+    {
+      "year": 2021,
+      "epsBasic": 2.82,
+      "nav": 30.49,
+      "profit": 182.36,
+      "pe": 20.32,
+      "comprehensive": 182.36,
+      "oci": 0,
+      "epsContBasicOriginal": 2.82,
+      "navOriginal": 30.49,
+      "pco": 182.36,
+      "profitForYear": 182.36,
+      "peContBasicOriginal": 20.32,
+      "dividendPct": "10.00",
+      "dividendYield": 1.74
+    },
+    {
+      "year": 2022,
+      "epsBasic": 2.92,
+      "nav": 28.62,
+      "profit": 213.13,
+      "pe": 18.25,
+      "comprehensive": 213.13,
+      "oci": 0,
+      "epsContBasicOriginal": 2.92,
+      "navOriginal": 28.62,
+      "pco": 213.13,
+      "profitForYear": 213.13,
+      "peContBasicOriginal": 18.25,
+      "dividendPct": "10.50",
+      "dividendYield": 1.97
+    },
+    {
+      "year": 2023,
+      "epsBasic": 2.09,
+      "nav": 29.71,
+      "profit": 152.59,
+      "pe": 24.39,
+      "comprehensive": 152.59,
+      "oci": 0,
+      "epsContBasicOriginal": 2.09,
+      "navOriginal": 29.71,
+      "pco": 152.59,
+      "profitForYear": 152.59,
+      "peContBasicOriginal": 24.39,
+      "dividendPct": "10.50",
+      "dividendYield": 2.06
+    },
+    {
+      "year": 2024,
+      "epsBasic": 2.27,
+      "nav": 30.63,
+      "profit": 165.94,
+      "pe": 17.28,
+      "comprehensive": 165.94,
+      "oci": 0,
+      "epsContBasicOriginal": 2.27,
+      "navOriginal": 30.63,
+      "pco": 165.94,
+      "profitForYear": 165.94,
+      "peContBasicOriginal": 17.28,
+      "dividendPct": "10.50",
+      "dividendYield": 2.67
+    },
+    {
+      "year": 2025,
+      "epsBasic": 0.07,
+      "nav": 29.65,
+      "profit": 5.02,
+      "pe": 404.33,
+      "comprehensive": 5.02,
+      "oci": 0,
+      "epsContBasicOriginal": 0.07,
+      "navOriginal": 29.65,
+      "pco": 5.02,
+      "profitForYear": 5.02,
+      "peContBasicOriginal": 404.33,
+      "dividendPct": "5.00",
+      "dividendYield": 1.8
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 1.74,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 10.5,
+      "stock_pct": 0,
+      "yield_pct": 1.97,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 10.5,
+      "stock_pct": 0,
+      "yield_pct": 2.06,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 10.5,
+      "stock_pct": 0,
+      "yield_pct": 2.67,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 1.8,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 32.55,
+        "government": 0,
+        "institution": 14.56,
+        "foreign": 0,
+        "public": 52.89
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 31.79,
+        "government": 0,
+        "institution": 12.91,
+        "foreign": 0,
+        "public": 55.3
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 30.52,
+        "government": 0,
+        "institution": 13.54,
+        "foreign": 0,
+        "public": 55.94
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 28.9,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 72983668,
+      "week52_low": 25,
+      "week52_high": 38.9
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 3.24
+      },
+      {
+        "year": 2019,
+        "eps": 4.25
+      },
+      {
+        "year": 2020,
+        "eps": 4.12
+      },
+      {
+        "year": 2021,
+        "eps": 2.82
+      },
+      {
+        "year": 2022,
+        "eps": 2.92
+      },
+      {
+        "year": 2023,
+        "eps": 2.09
+      },
+      {
+        "year": 2024,
+        "eps": 2.27
+      },
+      {
+        "year": 2025,
+        "eps": 0.07
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 43.32
+      },
+      {
+        "year": 2019,
+        "nav": 38.98
+      },
+      {
+        "year": 2020,
+        "nav": 35.87
+      },
+      {
+        "year": 2021,
+        "nav": 30.49
+      },
+      {
+        "year": 2022,
+        "nav": 28.62
+      },
+      {
+        "year": 2023,
+        "nav": 29.71
+      },
+      {
+        "year": 2024,
+        "nav": 30.63
+      },
+      {
+        "year": 2025,
+        "nav": 29.65
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 79.35
+      },
+      {
+        "year": 2019,
+        "profit_mn": 127.21
+      },
+      {
+        "year": 2020,
+        "profit_mn": 150.26
+      },
+      {
+        "year": 2021,
+        "profit_mn": 182.36
+      },
+      {
+        "year": 2022,
+        "profit_mn": 213.13
+      },
+      {
+        "year": 2023,
+        "profit_mn": 152.59
+      },
+      {
+        "year": 2024,
+        "profit_mn": 165.94
+      },
+      {
+        "year": 2025,
+        "profit_mn": 5.02
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 1.74,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 10.5,
+        "stock_pct": 0,
+        "yield_pct": 1.97,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 10.5,
+        "stock_pct": 0,
+        "yield_pct": 2.06,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 10.5,
+        "stock_pct": 0,
+        "yield_pct": 2.67,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 1.8,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/NPOLYMER",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

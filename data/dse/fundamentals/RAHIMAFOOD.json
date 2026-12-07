@@ -1,0 +1,389 @@
+{
+  "code": "RAHIMAFOOD",
+  "name": "Rahima Food Corporation Limited",
+  "sector": "FoodAllied",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": null,
+  "isin": "BD0281RAHFD3",
+  "scrip_code": 14281,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 200002000,
+  "authorized_capital": 500,
+  "shares_outstanding": 20000200,
+  "market_cap": 1482014820,
+  "free_float_pct": 64.054434455655,
+  "year_end": "June",
+  "agm_date": "23-12-2025",
+  "website": "www.rahimafood.com",
+  "financial_statements_url": "https://www.rahimafood.com/annual-report",
+  "market_snapshot": {
+    "price": 74.7,
+    "prev_close": 74.1,
+    "open": 73.4,
+    "high": 75.5,
+    "low": 73.4,
+    "as_of_date": "2026-12-06",
+    "week52_low": 63.5,
+    "week52_high": 169,
+    "pe": 133.39285714285714,
+    "eps": 0.56,
+    "nav": 9.43,
+    "dividend_yield": 0.23,
+    "volume": 43832,
+    "trades": 401
+  },
+  "annual_financials": [
+    {
+      "year": 2017,
+      "epsBasic": -0.18,
+      "nav": 2.82,
+      "profit": -3.5,
+      "comprehensive": -3.5,
+      "oci": 0,
+      "epsContBasicOriginal": -0.18,
+      "navOriginal": 2.82,
+      "pco": -3.5,
+      "profitForYear": -3.5
+    },
+    {
+      "year": 2019,
+      "epsBasic": 0.24,
+      "nav": 11.41,
+      "profit": 4.77,
+      "comprehensive": 4.77,
+      "oci": 0,
+      "epsContBasicOriginal": 0.24,
+      "navOriginal": 11.41,
+      "pco": 4.77,
+      "profitForYear": 4.77
+    },
+    {
+      "year": 2020,
+      "epsBasic": -1.2,
+      "nav": 9.57,
+      "profit": -24.07,
+      "comprehensive": -24.07,
+      "oci": 0,
+      "epsContBasicOriginal": -1.2,
+      "navOriginal": 9.57,
+      "pco": -24.07,
+      "profitForYear": -24.07
+    },
+    {
+      "year": 2021,
+      "epsBasic": 0.07,
+      "nav": 9.29,
+      "profit": 1.39,
+      "pe": 3210.21,
+      "comprehensive": 1.39,
+      "oci": 0,
+      "epsContBasicOriginal": 0.07,
+      "navOriginal": 9.29,
+      "pco": 1.39,
+      "profitForYear": 1.39,
+      "peContBasicOriginal": 3210.21,
+      "dividendPct": "1.00",
+      "dividendYield": 0.04
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.29,
+      "nav": 9.53,
+      "profit": 5.79,
+      "pe": 934.76,
+      "comprehensive": 5.79,
+      "oci": 0,
+      "epsContBasicOriginal": 0.29,
+      "navOriginal": 9.53,
+      "pco": 5.79,
+      "profitForYear": 5.79,
+      "peContBasicOriginal": 934.76,
+      "dividendPct": "5.00",
+      "dividendYield": 0.18
+    },
+    {
+      "year": 2023,
+      "epsBasic": 1.03,
+      "nav": 10.31,
+      "profit": 20.56,
+      "pe": 233.26,
+      "comprehensive": 20.56,
+      "oci": 0,
+      "epsContBasicOriginal": 1.03,
+      "navOriginal": 10.31,
+      "pco": 20.56,
+      "profitForYear": 20.56,
+      "peContBasicOriginal": 233.26,
+      "dividendPct": "10.00",
+      "dividendYield": 0.42
+    },
+    {
+      "year": 2024,
+      "epsBasic": 1.07,
+      "nav": 10.38,
+      "profit": 21.37,
+      "pe": 127.11,
+      "comprehensive": 21.37,
+      "oci": 0,
+      "epsContBasicOriginal": 1.07,
+      "navOriginal": 10.38,
+      "pco": 21.37,
+      "profitForYear": 21.37,
+      "peContBasicOriginal": 127.11,
+      "dividendPct": "10.00",
+      "dividendYield": 0.74
+    },
+    {
+      "year": 2025,
+      "epsBasic": 0.56,
+      "nav": 9.43,
+      "profit": 11.15,
+      "pe": 153.13,
+      "comprehensive": 11.15,
+      "oci": 0,
+      "epsContBasicOriginal": 0.56,
+      "navOriginal": 9.43,
+      "pco": 11.15,
+      "profitForYear": 11.15,
+      "peContBasicOriginal": 153.13,
+      "dividendPct": "2.00",
+      "dividendYield": 0.23
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 0.04,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 0.18,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 0.42,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 0.74,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 0.23,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 37.38,
+        "government": 0,
+        "institution": 6.29,
+        "foreign": 3.75,
+        "public": 52.58
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 35.95,
+        "government": 0,
+        "institution": 6.42,
+        "foreign": 0,
+        "public": 57.63
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 35.95,
+        "government": 0,
+        "institution": 6.42,
+        "foreign": 0,
+        "public": 57.63
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 74.7,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 20000200,
+      "week52_low": 63.5,
+      "week52_high": 169
+    },
+    "annual_eps": [
+      {
+        "year": 2017,
+        "eps": -0.18
+      },
+      {
+        "year": 2019,
+        "eps": 0.24
+      },
+      {
+        "year": 2020,
+        "eps": -1.2
+      },
+      {
+        "year": 2021,
+        "eps": 0.07
+      },
+      {
+        "year": 2022,
+        "eps": 0.29
+      },
+      {
+        "year": 2023,
+        "eps": 1.03
+      },
+      {
+        "year": 2024,
+        "eps": 1.07
+      },
+      {
+        "year": 2025,
+        "eps": 0.56
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2017,
+        "nav": 2.82
+      },
+      {
+        "year": 2019,
+        "nav": 11.41
+      },
+      {
+        "year": 2020,
+        "nav": 9.57
+      },
+      {
+        "year": 2021,
+        "nav": 9.29
+      },
+      {
+        "year": 2022,
+        "nav": 9.53
+      },
+      {
+        "year": 2023,
+        "nav": 10.31
+      },
+      {
+        "year": 2024,
+        "nav": 10.38
+      },
+      {
+        "year": 2025,
+        "nav": 9.43
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2017,
+        "profit_mn": -3.5
+      },
+      {
+        "year": 2019,
+        "profit_mn": 4.77
+      },
+      {
+        "year": 2020,
+        "profit_mn": -24.07
+      },
+      {
+        "year": 2021,
+        "profit_mn": 1.39
+      },
+      {
+        "year": 2022,
+        "profit_mn": 5.79
+      },
+      {
+        "year": 2023,
+        "profit_mn": 20.56
+      },
+      {
+        "year": 2024,
+        "profit_mn": 21.37
+      },
+      {
+        "year": 2025,
+        "profit_mn": 11.15
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 0.04,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 0.18,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 0.42,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 0.74,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 0.23,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/RAHIMAFOOD",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

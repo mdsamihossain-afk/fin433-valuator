@@ -1,0 +1,395 @@
+{
+  "code": "LEGACYFOOT",
+  "name": "Legacy Footwear Ltd.",
+  "sector": "Tannery",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2000,
+  "isin": "BD0636LFL001",
+  "scrip_code": 23636,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 430799800,
+  "authorized_capital": 750,
+  "shares_outstanding": 43079980,
+  "market_cap": 2834662684,
+  "free_float_pct": 67.350521054095,
+  "year_end": "June",
+  "agm_date": "20-12-2025",
+  "website": "https://legacyfootwearplc.com/",
+  "financial_statements_url": "https://legacyfootwearplc.com/",
+  "market_snapshot": {
+    "price": 65,
+    "prev_close": 65.8,
+    "open": 67.3,
+    "high": 67.3,
+    "low": 64.5,
+    "as_of_date": "2026-12-06",
+    "week52_low": 48.9,
+    "week52_high": 85.4,
+    "pe": 1300,
+    "eps": 0.05,
+    "nav": 11.21,
+    "dividend_yield": 0.08,
+    "volume": 130747,
+    "trades": 470
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 2.01,
+      "nav": 17.57,
+      "profit": 22.92,
+      "pe": 37.37,
+      "comprehensive": 23.038,
+      "oci": 0.12,
+      "epsContBasicOriginal": 2.01,
+      "epsContBasicRestated": 1.75,
+      "navOriginal": 17.57,
+      "navRestated": 15.28,
+      "pco": 22.92,
+      "profitForYear": 22.92,
+      "peContBasicOriginal": 37.37,
+      "dividendPct": "5.00, 15%B",
+      "dividendYield": 0.66
+    },
+    {
+      "year": 2019,
+      "epsBasic": 3.46,
+      "nav": 17.8,
+      "profit": 45.24,
+      "pe": 38.54,
+      "comprehensive": 45.24,
+      "oci": 0,
+      "epsContBasicOriginal": 3.46,
+      "navOriginal": 17.8,
+      "pco": 45.24,
+      "profitForYear": 45.24,
+      "peContBasicOriginal": 38.54,
+      "dividendPct": "5.00",
+      "dividendYield": 0.38
+    },
+    {
+      "year": 2020,
+      "epsBasic": -7.37,
+      "nav": 10.43,
+      "profit": -96.41,
+      "comprehensive": -96.41,
+      "oci": 0,
+      "epsContBasicOriginal": -7.37,
+      "navOriginal": 10.43,
+      "pco": -96.41,
+      "profitForYear": -96.41
+    },
+    {
+      "year": 2021,
+      "epsBasic": 0.4,
+      "nav": 10.83,
+      "profit": 5.2,
+      "pe": 145.72,
+      "comprehensive": 5.2,
+      "oci": 0,
+      "epsContBasicOriginal": 0.4,
+      "navOriginal": 10.83,
+      "pco": 5.2,
+      "profitForYear": 5.2,
+      "peContBasicOriginal": 145.72,
+      "dividendPct": "1.00",
+      "dividendYield": 0.17
+    },
+    {
+      "year": 2022,
+      "epsBasic": -0.86,
+      "nav": 9.83,
+      "profit": -11.2,
+      "comprehensive": -11.2,
+      "oci": 0,
+      "epsContBasicOriginal": -0.86,
+      "navOriginal": 9.83,
+      "pco": -11.2,
+      "profitForYear": -11.2
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.23,
+      "nav": 11.19,
+      "profit": 3.34,
+      "pe": 458.14,
+      "comprehensive": 3.34,
+      "oci": 0,
+      "epsContBasicOriginal": 0.23,
+      "navOriginal": 11.19,
+      "pco": 3.34,
+      "profitForYear": 3.34,
+      "peContBasicOriginal": 458.14,
+      "dividendPct": "0.50",
+      "dividendYield": 0.05
+    },
+    {
+      "year": 2024,
+      "epsBasic": 0.07,
+      "nav": 11.23,
+      "profit": 3.04,
+      "pe": 920.02,
+      "comprehensive": 3.04,
+      "oci": 0,
+      "epsContBasicOriginal": 0.07,
+      "navOriginal": 11.23,
+      "pco": 3.04,
+      "profitForYear": 3.04,
+      "peContBasicOriginal": 920.02,
+      "dividendPct": "1.00",
+      "dividendYield": 0.15
+    },
+    {
+      "year": 2025,
+      "epsBasic": 0.05,
+      "nav": 11.21,
+      "profit": 2.19,
+      "pe": 1174.19,
+      "comprehensive": 2.19,
+      "oci": 0,
+      "epsContBasicOriginal": 0.05,
+      "navOriginal": 11.21,
+      "pco": 2.19,
+      "profitForYear": 2.19,
+      "peContBasicOriginal": 1174.19,
+      "dividendPct": "0.50",
+      "dividendYield": 0.08
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 0.17,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0.5,
+      "stock_pct": 0,
+      "yield_pct": 0.05,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 0.15,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0.5,
+      "stock_pct": 0,
+      "yield_pct": 0.08,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 33.25,
+        "government": 0,
+        "institution": 36.2,
+        "foreign": 0,
+        "public": 30.55
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 32.64,
+        "government": 0,
+        "institution": 31.35,
+        "foreign": 0,
+        "public": 36.01
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 32.64,
+        "government": 0,
+        "institution": 31.97,
+        "foreign": 0,
+        "public": 35.39
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 65,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 43079980,
+      "week52_low": 48.9,
+      "week52_high": 85.4
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 2.01
+      },
+      {
+        "year": 2019,
+        "eps": 3.46
+      },
+      {
+        "year": 2020,
+        "eps": -7.37
+      },
+      {
+        "year": 2021,
+        "eps": 0.4
+      },
+      {
+        "year": 2022,
+        "eps": -0.86
+      },
+      {
+        "year": 2023,
+        "eps": 0.23
+      },
+      {
+        "year": 2024,
+        "eps": 0.07
+      },
+      {
+        "year": 2025,
+        "eps": 0.05
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 17.57
+      },
+      {
+        "year": 2019,
+        "nav": 17.8
+      },
+      {
+        "year": 2020,
+        "nav": 10.43
+      },
+      {
+        "year": 2021,
+        "nav": 10.83
+      },
+      {
+        "year": 2022,
+        "nav": 9.83
+      },
+      {
+        "year": 2023,
+        "nav": 11.19
+      },
+      {
+        "year": 2024,
+        "nav": 11.23
+      },
+      {
+        "year": 2025,
+        "nav": 11.21
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 22.92
+      },
+      {
+        "year": 2019,
+        "profit_mn": 45.24
+      },
+      {
+        "year": 2020,
+        "profit_mn": -96.41
+      },
+      {
+        "year": 2021,
+        "profit_mn": 5.2
+      },
+      {
+        "year": 2022,
+        "profit_mn": -11.2
+      },
+      {
+        "year": 2023,
+        "profit_mn": 3.34
+      },
+      {
+        "year": 2024,
+        "profit_mn": 3.04
+      },
+      {
+        "year": 2025,
+        "profit_mn": 2.19
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 0.17,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0.5,
+        "stock_pct": 0,
+        "yield_pct": 0.05,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 0.15,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0.5,
+        "stock_pct": 0,
+        "yield_pct": 0.08,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/LEGACYFOOT",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

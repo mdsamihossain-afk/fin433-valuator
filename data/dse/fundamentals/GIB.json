@@ -1,0 +1,265 @@
+{
+  "code": "GIB",
+  "name": "Global Islami Bank PLC",
+  "sector": "Bank",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2022,
+  "isin": "BD0153GIBL01",
+  "scrip_code": 11153,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 9874396880,
+  "authorized_capital": 20000,
+  "shares_outstanding": 987439688,
+  "market_cap": 1678647469.6,
+  "free_float_pct": 54.50496364898,
+  "year_end": "December",
+  "agm_date": "21-09-2025",
+  "website": "www.globalislamibankbd.com",
+  "financial_statements_url": "https://www.globalislamibankbd.com/financial-statement/",
+  "market_snapshot": {
+    "price": 1.7,
+    "prev_close": 1.7,
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "as_of_date": "2026-12-06",
+    "week52_low": 0,
+    "week52_high": 0,
+    "pe": 0,
+    "eps": -12.62,
+    "nav": -21.77,
+    "dividend_yield": 0,
+    "volume": 0,
+    "trades": 0
+  },
+  "annual_financials": [
+    {
+      "year": 2021,
+      "epsBasic": 2.56,
+      "nav": 15.06,
+      "profit": 1319.39,
+      "comprehensive": 1319.39,
+      "oci": 0,
+      "epsContBasicOriginal": 2.56,
+      "epsContDiluted": 1.4,
+      "navOriginal": 15.06,
+      "navDiluted": 12.77,
+      "pco": 1319.39,
+      "profitForYear": 1319.39
+    },
+    {
+      "year": 2022,
+      "epsBasic": 1.02,
+      "nav": 13.79,
+      "profit": 963.16,
+      "pe": 8.79,
+      "comprehensive": 963.16,
+      "oci": 0,
+      "epsContBasicOriginal": 1.02,
+      "navOriginal": 13.79,
+      "pco": 963.16,
+      "profitForYear": 963.16,
+      "peContBasicOriginal": 8.79,
+      "dividendPct": "5.00, 5% B",
+      "dividendYield": 5.56
+    },
+    {
+      "year": 2023,
+      "epsBasic": -21.79,
+      "nav": -9.14,
+      "profit": -21520.25,
+      "comprehensive": -21520.25,
+      "oci": 0,
+      "epsContBasicOriginal": -21.79,
+      "navOriginal": -9.14,
+      "pco": -21520.25,
+      "profitForYear": -21520.25
+    },
+    {
+      "year": 2024,
+      "epsBasic": -12.62,
+      "nav": -21.77,
+      "profit": -12466.18,
+      "comprehensive": -12466.18,
+      "oci": 0,
+      "epsContBasicOriginal": -12.62,
+      "navOriginal": -21.77,
+      "pco": -12466.18,
+      "profitForYear": -12466.18
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 5,
+      "stock_pct": 5,
+      "yield_pct": 5.56,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2024 (year ended)",
+      "pattern": {
+        "sponsor": 15.43,
+        "government": 0,
+        "institution": 53.43,
+        "foreign": 0,
+        "public": 31.14
+      }
+    },
+    {
+      "date": "Oct 31, 2025",
+      "pattern": {
+        "sponsor": 15.43,
+        "government": 0,
+        "institution": 53.37,
+        "foreign": 0,
+        "public": 31.2
+      }
+    },
+    {
+      "date": "Nov 30, 2025",
+      "pattern": {
+        "sponsor": 15.43,
+        "government": 0,
+        "institution": 53.15,
+        "foreign": 0,
+        "public": 31.42
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 1.7,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 987439688,
+      "week52_low": 0,
+      "week52_high": 0
+    },
+    "annual_eps": [
+      {
+        "year": 2021,
+        "eps": 2.56
+      },
+      {
+        "year": 2022,
+        "eps": 1.02
+      },
+      {
+        "year": 2023,
+        "eps": -21.79
+      },
+      {
+        "year": 2024,
+        "eps": -12.62
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2021,
+        "nav": 15.06
+      },
+      {
+        "year": 2022,
+        "nav": 13.79
+      },
+      {
+        "year": 2023,
+        "nav": -9.14
+      },
+      {
+        "year": 2024,
+        "nav": -21.77
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2021,
+        "profit_mn": 1319.39
+      },
+      {
+        "year": 2022,
+        "profit_mn": 963.16
+      },
+      {
+        "year": 2023,
+        "profit_mn": -21520.25
+      },
+      {
+        "year": 2024,
+        "profit_mn": -12466.18
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 5,
+        "stock_pct": 5,
+        "yield_pct": 5.56,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/GIB",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

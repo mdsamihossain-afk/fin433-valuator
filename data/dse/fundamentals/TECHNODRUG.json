@@ -1,0 +1,226 @@
+{
+  "code": "TECHNODRUG",
+  "name": "Techno Drugs Ltd.",
+  "sector": "PharmaChem",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2024,
+  "isin": "BD0499TDL002",
+  "scrip_code": 18499,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1319981880,
+  "authorized_capital": 2000,
+  "shares_outstanding": 131998188,
+  "market_cap": 4883932956,
+  "free_float_pct": 37.289896737067,
+  "year_end": "June",
+  "agm_date": "24-12-2025",
+  "website": "www.technodrugsltd.com",
+  "financial_statements_url": "https://share.google/Aqw6BX2083pykkgfg",
+  "market_snapshot": {
+    "price": 36.7,
+    "prev_close": 37,
+    "open": 37.7,
+    "high": 38.2,
+    "low": 36.6,
+    "as_of_date": "2026-12-06",
+    "week52_low": 27.4,
+    "week52_high": 52,
+    "pe": 20.85227272727273,
+    "eps": 1.76,
+    "nav": 30.58,
+    "dividend_yield": 3.56,
+    "volume": 1554735,
+    "trades": 1625
+  },
+  "annual_financials": [
+    {
+      "year": 2023,
+      "epsBasic": 2.08,
+      "nav": 27.74,
+      "profit": 195.51,
+      "comprehensive": 195.51,
+      "oci": 0,
+      "epsContBasicOriginal": 2.08,
+      "navOriginal": 27.74,
+      "pco": 195.51,
+      "profitForYear": 195.51
+    },
+    {
+      "year": 2024,
+      "epsBasic": 2.94,
+      "nav": 33.5,
+      "profit": 280.6,
+      "comprehensive": 280.6,
+      "oci": 0,
+      "epsContBasicOriginal": 2.94,
+      "navOriginal": 33.5,
+      "pco": 280.6,
+      "profitForYear": 280.6,
+      "dividendPct": "12.00"
+    },
+    {
+      "year": 2025,
+      "epsBasic": 1.76,
+      "nav": 30.58,
+      "profit": 232.02,
+      "pe": 15.99,
+      "comprehensive": 232.02,
+      "oci": 0,
+      "epsContBasicOriginal": 1.76,
+      "navOriginal": 30.58,
+      "pco": 232.02,
+      "profitForYear": 232.02,
+      "peContBasicOriginal": 15.99,
+      "dividendPct": "10.00",
+      "dividendYield": 3.56
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 12,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 3.56,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 62.71,
+        "government": 0,
+        "institution": 6.29,
+        "foreign": 0,
+        "public": 31
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 62.71,
+        "government": 0,
+        "institution": 4.87,
+        "foreign": 0,
+        "public": 32.42
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 62.71,
+        "government": 0,
+        "institution": 5.54,
+        "foreign": 0,
+        "public": 31.75
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 36.7,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 131998188,
+      "week52_low": 27.4,
+      "week52_high": 52
+    },
+    "annual_eps": [
+      {
+        "year": 2023,
+        "eps": 2.08
+      },
+      {
+        "year": 2024,
+        "eps": 2.94
+      },
+      {
+        "year": 2025,
+        "eps": 1.76
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2023,
+        "nav": 27.74
+      },
+      {
+        "year": 2024,
+        "nav": 33.5
+      },
+      {
+        "year": 2025,
+        "nav": 30.58
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2023,
+        "profit_mn": 195.51
+      },
+      {
+        "year": 2024,
+        "profit_mn": 280.6
+      },
+      {
+        "year": 2025,
+        "profit_mn": 232.02
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 12,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 3.56,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/TECHNODRUG",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

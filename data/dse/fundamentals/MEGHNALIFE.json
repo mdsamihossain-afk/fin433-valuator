@@ -1,0 +1,246 @@
+{
+  "code": "MEGHNALIFE",
+  "name": "Meghna Life Insurance PLC",
+  "sector": "Insurance",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2005,
+  "isin": "BD0726MLI002",
+  "scrip_code": 25726,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 424052180,
+  "authorized_capital": 600,
+  "shares_outstanding": 42405218,
+  "market_cap": 2048172029.3999999,
+  "free_float_pct": 48.848287963052,
+  "year_end": "December",
+  "agm_date": "20-08-2026",
+  "website": "www.meghnalife.com",
+  "financial_statements_url": "https://meghnalife.com/frontend/financial_reports",
+  "market_snapshot": {
+    "price": 48.7,
+    "prev_close": 48.3,
+    "open": 48.6,
+    "high": 49.2,
+    "low": 48.4,
+    "as_of_date": "2026-12-06",
+    "week52_low": 46.1,
+    "week52_high": 67.5,
+    "pe": 0,
+    "eps": 0,
+    "nav": 34.78,
+    "dividend_yield": 3.02,
+    "volume": 96995,
+    "trades": 238
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "dividendPct": "20.00",
+      "dividendYield": 2.57
+    },
+    {
+      "year": 2019,
+      "dividendPct": "20.00",
+      "dividendYield": 3.87
+    },
+    {
+      "year": 2020,
+      "dividendPct": "15.00, 15% B",
+      "dividendYield": 2.38
+    },
+    {
+      "year": 2021,
+      "dividendPct": "15.00, 10% B",
+      "dividendYield": 2.11
+    },
+    {
+      "year": 2022,
+      "dividendPct": "20.00",
+      "dividendYield": 3.11
+    },
+    {
+      "year": 2023,
+      "dividendPct": "15.00",
+      "dividendYield": 1.83
+    },
+    {
+      "year": 2024,
+      "epsBasic": 1.61,
+      "nav": 22.9,
+      "profit": 68.27,
+      "pe": 34.41,
+      "comprehensive": 68.27,
+      "oci": 0,
+      "epsContBasicOriginal": 1.61,
+      "navOriginal": 22.9,
+      "pco": 68.27,
+      "profitForYear": 68.27,
+      "peContBasicOriginal": 34.41,
+      "dividendPct": "15.00",
+      "dividendYield": 2.71
+    },
+    {
+      "year": 2025,
+      "nav": 34.78,
+      "navOriginal": 34.78,
+      "dividendPct": "15.00",
+      "dividendYield": 3.02
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 15,
+      "stock_pct": 10,
+      "yield_pct": 2.11,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 20,
+      "stock_pct": 0,
+      "yield_pct": 3.11,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 15,
+      "stock_pct": 0,
+      "yield_pct": 1.83,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 15,
+      "stock_pct": 0,
+      "yield_pct": 2.71,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 15,
+      "stock_pct": 0,
+      "yield_pct": 3.02,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 30.11,
+        "government": 0,
+        "institution": 18.81,
+        "foreign": 0,
+        "public": 51.08
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 30.11,
+        "government": 0,
+        "institution": 21.39,
+        "foreign": 0,
+        "public": 48.5
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 30.11,
+        "government": 0,
+        "institution": 21.04,
+        "foreign": 0,
+        "public": 48.85
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 48.7,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 42405218,
+      "week52_low": 46.1,
+      "week52_high": 67.5
+    },
+    "annual_eps": [
+      {
+        "year": 2024,
+        "eps": 1.61
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2024,
+        "nav": 22.9
+      },
+      {
+        "year": 2025,
+        "nav": 34.78
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2024,
+        "profit_mn": 68.27
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 15,
+        "stock_pct": 10,
+        "yield_pct": 2.11,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 20,
+        "stock_pct": 0,
+        "yield_pct": 3.11,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 15,
+        "stock_pct": 0,
+        "yield_pct": 1.83,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 15,
+        "stock_pct": 0,
+        "yield_pct": 2.71,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 15,
+        "stock_pct": 0,
+        "yield_pct": 3.02,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/MEGHNALIFE",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "code": "UNIONBANK",
+  "name": "Union Bank PLC.",
+  "sector": "Bank",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2022,
+  "isin": "BD0152UBL009",
+  "scrip_code": 11152,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 10362804480,
+  "authorized_capital": 20000,
+  "shares_outstanding": 1036280448,
+  "market_cap": 1554420672,
+  "free_float_pct": 43.498959945638,
+  "year_end": "December",
+  "agm_date": "15-06-2023",
+  "website": "www.unionbank.com.bd",
+  "financial_statements_url": "https://www.unionbank.com.bd/yearly-statement",
+  "market_snapshot": {
+    "price": 1.5,
+    "prev_close": 1.5,
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "as_of_date": "2026-12-06",
+    "week52_low": 0,
+    "week52_high": 0,
+    "pe": 0.9554140127388535,
+    "eps": 1.57,
+    "nav": 15.82,
+    "dividend_yield": 5.38,
+    "volume": 0,
+    "trades": 0
+  },
+  "annual_financials": [
+    {
+      "year": 2020,
+      "epsBasic": 1.77,
+      "nav": 16.38,
+      "profit": 988.42,
+      "comprehensive": 988.42,
+      "oci": 0,
+      "epsContBasicOriginal": 1.77,
+      "epsContDiluted": 1,
+      "navOriginal": 16.38,
+      "navDiluted": 13.61,
+      "pco": 988.42,
+      "profitForYear": 988.42
+    },
+    {
+      "year": 2021,
+      "epsBasic": 1.56,
+      "nav": 17.91,
+      "profit": 872.36,
+      "comprehensive": 872.36,
+      "oci": 0,
+      "epsContBasicOriginal": 1.56,
+      "epsContBasicRestated": 0.84,
+      "epsContDiluted": 0.88,
+      "navOriginal": 17.91,
+      "navRestated": 9.66,
+      "navDiluted": 10.24,
+      "pco": 872.36,
+      "profitForYear": 872.36,
+      "dividendPct": "5.00, 5%B"
+    },
+    {
+      "year": 2022,
+      "epsBasic": 1.57,
+      "nav": 15.82,
+      "profit": 1513.5,
+      "pe": 5.93,
+      "comprehensive": 1513.5,
+      "oci": 0,
+      "epsContBasicOriginal": 1.57,
+      "navOriginal": 15.82,
+      "pco": 1513.5,
+      "profitForYear": 1513.5,
+      "peContBasicOriginal": 5.93,
+      "dividendPct": "5.00",
+      "dividendYield": 5.38
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2020,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 5,
+      "stock_pct": 5,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 5,
+      "stock_pct": 0,
+      "yield_pct": 5.38,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2022 (year ended)",
+      "pattern": {
+        "sponsor": 56.5,
+        "government": 0,
+        "institution": 10.56,
+        "foreign": 0,
+        "public": 32.94
+      }
+    },
+    {
+      "date": "Oct 31, 2025",
+      "pattern": {
+        "sponsor": 54.49,
+        "government": 0,
+        "institution": 13.64,
+        "foreign": 0.01,
+        "public": 31.86
+      }
+    },
+    {
+      "date": "Nov 30, 2025",
+      "pattern": {
+        "sponsor": 54.49,
+        "government": 0,
+        "institution": 13.47,
+        "foreign": 0.01,
+        "public": 32.03
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 1.5,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 1036280448,
+      "week52_low": 0,
+      "week52_high": 0
+    },
+    "annual_eps": [
+      {
+        "year": 2020,
+        "eps": 1.77
+      },
+      {
+        "year": 2021,
+        "eps": 1.56
+      },
+      {
+        "year": 2022,
+        "eps": 1.57
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2020,
+        "nav": 16.38
+      },
+      {
+        "year": 2021,
+        "nav": 17.91
+      },
+      {
+        "year": 2022,
+        "nav": 15.82
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2020,
+        "profit_mn": 988.42
+      },
+      {
+        "year": 2021,
+        "profit_mn": 872.36
+      },
+      {
+        "year": 2022,
+        "profit_mn": 1513.5
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2020,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 5,
+        "stock_pct": 5,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 5,
+        "stock_pct": 0,
+        "yield_pct": 5.38,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/UNIONBANK",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

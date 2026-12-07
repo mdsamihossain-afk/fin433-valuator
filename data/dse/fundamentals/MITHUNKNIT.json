@@ -1,0 +1,270 @@
+{
+  "code": "MITHUNKNIT",
+  "name": "Mithun Knitting and Dyeing Ltd.",
+  "sector": "Textile",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1994,
+  "isin": "BD0424MITHN3",
+  "scrip_code": 17424,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 324911620,
+  "authorized_capital": 800,
+  "shares_outstanding": 32491162,
+  "market_cap": 497114778.6,
+  "free_float_pct": 74.073294146882,
+  "year_end": "June",
+  "agm_date": "12-11-2025",
+  "website": "www.mkdl-cepz.com.bd",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 15.8,
+    "prev_close": 15.3,
+    "open": 15.7,
+    "high": 16.8,
+    "low": 14.9,
+    "as_of_date": "2026-12-06",
+    "week52_low": 12,
+    "week52_high": 18.1,
+    "pe": 0,
+    "eps": 0,
+    "nav": 0,
+    "dividend_yield": 0,
+    "volume": 516779,
+    "trades": 518
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": -2.24,
+      "nav": 19.75,
+      "profit": -72.72,
+      "comprehensive": -72.72,
+      "oci": 0,
+      "epsContBasicOriginal": -2.24,
+      "navOriginal": 19.75,
+      "pco": -72.72,
+      "profitForYear": -72.72
+    },
+    {
+      "year": 2019,
+      "epsBasic": -4.73,
+      "nav": 15.02,
+      "profit": -153.73,
+      "comprehensive": -153.73,
+      "oci": 0,
+      "epsContBasicOriginal": -4.73,
+      "navOriginal": 15.02,
+      "pco": -153.73,
+      "profitForYear": -153.73
+    },
+    {
+      "year": 2020,
+      "epsBasic": -7.11,
+      "nav": 3.18,
+      "profit": -230.95,
+      "comprehensive": -230.95,
+      "oci": 0,
+      "epsContBasicOriginal": -7.11,
+      "navOriginal": 3.18,
+      "pco": -230.95,
+      "profitForYear": -230.95
+    },
+    {
+      "year": 2021,
+      "nav": 3.18,
+      "navOriginal": 3.18
+    },
+    {
+      "year": 2022
+    },
+    {
+      "year": 2023
+    },
+    {
+      "year": 2024
+    },
+    {
+      "year": 2025
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 16.77,
+        "government": 0,
+        "institution": 10.55,
+        "foreign": 1.3,
+        "public": 71.38
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 16.77,
+        "government": 0,
+        "institution": 10.05,
+        "foreign": 1.3,
+        "public": 71.88
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 16.77,
+        "government": 0,
+        "institution": 10.05,
+        "foreign": 1.3,
+        "public": 71.88
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 15.8,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 32491162,
+      "week52_low": 12,
+      "week52_high": 18.1
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": -2.24
+      },
+      {
+        "year": 2019,
+        "eps": -4.73
+      },
+      {
+        "year": 2020,
+        "eps": -7.11
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 19.75
+      },
+      {
+        "year": 2019,
+        "nav": 15.02
+      },
+      {
+        "year": 2020,
+        "nav": 3.18
+      },
+      {
+        "year": 2021,
+        "nav": 3.18
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": -72.72
+      },
+      {
+        "year": 2019,
+        "profit_mn": -153.73
+      },
+      {
+        "year": 2020,
+        "profit_mn": -230.95
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/MITHUNKNIT",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "code": "WATACHEM",
+  "name": "Wata Chemicals Limited",
+  "sector": "PharmaChem",
+  "category": "A",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 1992,
+  "isin": "BD0467WATA03",
+  "scrip_code": 18467,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 148226180,
+  "authorized_capital": 150,
+  "shares_outstanding": 14822618,
+  "market_cap": 2528738630.7999997,
+  "free_float_pct": 63.58984627412,
+  "year_end": "June",
+  "agm_date": "24-12-2025",
+  "website": "www.watachemical.com",
+  "financial_statements_url": "https://watachemical.com/wp-content/uploads/2025/05/Un-Audited-Financial-Statement-for-Third-Quarter-Q32024-2025.pdf",
+  "market_snapshot": {
+    "price": 171.4,
+    "prev_close": 170.6,
+    "open": 171.2,
+    "high": 177.1,
+    "low": 170.4,
+    "as_of_date": "2026-12-06",
+    "week52_low": 112.3,
+    "week52_high": 188.4,
+    "pe": 231.62162162162164,
+    "eps": 0.74,
+    "nav": 61.09,
+    "dividend_yield": 0.95,
+    "volume": 147323,
+    "trades": 1236
+  },
+  "annual_financials": [
+    {
+      "year": 2018,
+      "epsBasic": 5.51,
+      "nav": 76.55,
+      "profit": 50.27,
+      "pe": 57.92,
+      "comprehensive": 50.27,
+      "oci": 0,
+      "epsContBasicOriginal": 5.51,
+      "epsContBasicRestated": 4.24,
+      "navOriginal": 76.55,
+      "navRestated": 58.88,
+      "pco": 50.27,
+      "profitForYear": 50.27,
+      "peContBasicOriginal": 57.92,
+      "dividendPct": "10.00, 30%B",
+      "dividendYield": 0.31
+    },
+    {
+      "year": 2019,
+      "epsBasic": 11.63,
+      "nav": 66.85,
+      "profit": 137.97,
+      "pe": 41.83,
+      "comprehensive": 136.18,
+      "oci": -1.79,
+      "epsContBasicOriginal": 11.63,
+      "navOriginal": 66.85,
+      "pco": 137.97,
+      "profitForYear": 137.97,
+      "peContBasicOriginal": 41.83,
+      "dividendPct": "30.00, 25%B",
+      "dividendYield": 0.62
+    },
+    {
+      "year": 2020,
+      "epsBasic": 8.05,
+      "nav": 59.02,
+      "profit": 119.32,
+      "pe": 39.09,
+      "comprehensive": 119.32,
+      "oci": 0,
+      "epsContBasicOriginal": 8.05,
+      "navOriginal": 59.02,
+      "pco": 119.32,
+      "profitForYear": 119.32,
+      "peContBasicOriginal": 39.09,
+      "dividendPct": "35.00",
+      "dividendYield": 1.11
+    },
+    {
+      "year": 2021,
+      "epsBasic": 6.14,
+      "nav": 60.22,
+      "profit": 90.96,
+      "pe": 45.16,
+      "comprehensive": 89.62,
+      "oci": -1.34,
+      "epsContBasicOriginal": 6.14,
+      "navOriginal": 60.22,
+      "pco": 90.96,
+      "profitForYear": 90.96,
+      "peContBasicOriginal": 45.16,
+      "dividendPct": "30.00",
+      "dividendYield": 1.08
+    },
+    {
+      "year": 2022,
+      "epsBasic": 4.05,
+      "nav": 61.18,
+      "profit": 59.96,
+      "pe": 52.93,
+      "comprehensive": 58.73,
+      "oci": -1.23,
+      "epsContBasicOriginal": 4.05,
+      "navOriginal": 61.18,
+      "pco": 59.96,
+      "profitForYear": 59.96,
+      "peContBasicOriginal": 52.93,
+      "dividendPct": "20.00",
+      "dividendYield": 0.93
+    },
+    {
+      "year": 2023,
+      "epsBasic": 3.03,
+      "nav": 62.51,
+      "profit": 44.99,
+      "pe": 65.96,
+      "comprehensive": 43.86,
+      "oci": -1.13,
+      "epsContBasicOriginal": 3.03,
+      "navOriginal": 62.51,
+      "pco": 44.99,
+      "profitForYear": 44.99,
+      "peContBasicOriginal": 65.96,
+      "dividendPct": "15.00",
+      "dividendYield": 0.75
+    },
+    {
+      "year": 2024,
+      "epsBasic": 0.67,
+      "nav": 61.6,
+      "profit": 9.86,
+      "pe": 237.35,
+      "comprehensive": 8.83,
+      "oci": -1.03,
+      "epsContBasicOriginal": 0.67,
+      "navOriginal": 61.6,
+      "pco": 9.86,
+      "profitForYear": 9.86,
+      "peContBasicOriginal": 237.35,
+      "dividendPct": "12.00",
+      "dividendYield": 0.76
+    },
+    {
+      "year": 2025,
+      "epsBasic": 0.74,
+      "nav": 61.09,
+      "profit": 11.04,
+      "pe": 141.51,
+      "comprehensive": 11.04,
+      "oci": 0,
+      "epsContBasicOriginal": 0.74,
+      "navOriginal": 61.09,
+      "pco": 11.04,
+      "profitForYear": 11.04,
+      "peContBasicOriginal": 141.51,
+      "dividendPct": "10.00",
+      "dividendYield": 0.95
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 30,
+      "stock_pct": 0,
+      "yield_pct": 1.08,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 20,
+      "stock_pct": 0,
+      "yield_pct": 0.93,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 15,
+      "stock_pct": 0,
+      "yield_pct": 0.75,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 12,
+      "stock_pct": 0,
+      "yield_pct": 0.76,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 0.95,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 36.41,
+        "government": 0,
+        "institution": 38.59,
+        "foreign": 0,
+        "public": 25
+      }
+    },
+    {
+      "date": "Sep 30, 2026",
+      "pattern": {
+        "sponsor": 36.41,
+        "government": 0,
+        "institution": 35.72,
+        "foreign": 0,
+        "public": 27.87
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 36.41,
+        "government": 0,
+        "institution": 36.27,
+        "foreign": 0,
+        "public": 27.32
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 171.4,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 14822618,
+      "week52_low": 112.3,
+      "week52_high": 188.4
+    },
+    "annual_eps": [
+      {
+        "year": 2018,
+        "eps": 5.51
+      },
+      {
+        "year": 2019,
+        "eps": 11.63
+      },
+      {
+        "year": 2020,
+        "eps": 8.05
+      },
+      {
+        "year": 2021,
+        "eps": 6.14
+      },
+      {
+        "year": 2022,
+        "eps": 4.05
+      },
+      {
+        "year": 2023,
+        "eps": 3.03
+      },
+      {
+        "year": 2024,
+        "eps": 0.67
+      },
+      {
+        "year": 2025,
+        "eps": 0.74
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2018,
+        "nav": 76.55
+      },
+      {
+        "year": 2019,
+        "nav": 66.85
+      },
+      {
+        "year": 2020,
+        "nav": 59.02
+      },
+      {
+        "year": 2021,
+        "nav": 60.22
+      },
+      {
+        "year": 2022,
+        "nav": 61.18
+      },
+      {
+        "year": 2023,
+        "nav": 62.51
+      },
+      {
+        "year": 2024,
+        "nav": 61.6
+      },
+      {
+        "year": 2025,
+        "nav": 61.09
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2018,
+        "profit_mn": 50.27
+      },
+      {
+        "year": 2019,
+        "profit_mn": 137.97
+      },
+      {
+        "year": 2020,
+        "profit_mn": 119.32
+      },
+      {
+        "year": 2021,
+        "profit_mn": 90.96
+      },
+      {
+        "year": 2022,
+        "profit_mn": 59.96
+      },
+      {
+        "year": 2023,
+        "profit_mn": 44.99
+      },
+      {
+        "year": 2024,
+        "profit_mn": 9.86
+      },
+      {
+        "year": 2025,
+        "profit_mn": 11.04
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 30,
+        "stock_pct": 0,
+        "yield_pct": 1.08,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 20,
+        "stock_pct": 0,
+        "yield_pct": 0.93,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 15,
+        "stock_pct": 0,
+        "yield_pct": 0.75,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 12,
+        "stock_pct": 0,
+        "yield_pct": 0.76,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 0.95,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/WATACHEM",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "code": "CLICL",
+  "name": "Chartered Life Insurance PLC.",
+  "sector": "Insurance",
+  "category": "B",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2022,
+  "isin": "BD0755CLICL3",
+  "scrip_code": 25755,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 375000000,
+  "authorized_capital": 2500,
+  "shares_outstanding": 37500000,
+  "market_cap": 1597500000,
+  "free_float_pct": 40,
+  "year_end": "December",
+  "agm_date": "10-08-2026",
+  "website": "https://www.charteredlifebd.com",
+  "financial_statements_url": "https://www.charteredlifebd.com/Quarterly_Report.aspx",
+  "market_snapshot": {
+    "price": 42.5,
+    "prev_close": 42.6,
+    "open": 42.7,
+    "high": 43.3,
+    "low": 42.3,
+    "as_of_date": "2026-12-06",
+    "week52_low": 40,
+    "week52_high": 69.3,
+    "pe": 249.99999999999997,
+    "eps": 0.17,
+    "nav": 11.44,
+    "dividend_yield": 0.72,
+    "volume": 135831,
+    "trades": 333
+  },
+  "annual_financials": [
+    {
+      "year": 2021,
+      "epsBasic": 0.2,
+      "nav": 12.08,
+      "epsContBasicOriginal": 0.2,
+      "navOriginal": 12.08
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.24,
+      "nav": 10.73,
+      "profit": 9,
+      "comprehensive": 9,
+      "oci": 0,
+      "epsContBasicOriginal": 0.24,
+      "navOriginal": 10.73,
+      "pco": 9,
+      "profitForYear": 9,
+      "dividendPct": "2.00",
+      "dividendYield": 0.42
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.16,
+      "nav": 13.6,
+      "profit": 5.88,
+      "pe": 338.13,
+      "comprehensive": 5.88,
+      "oci": 0,
+      "epsContBasicOriginal": 0.16,
+      "navOriginal": 13.6,
+      "pco": 5.88,
+      "profitForYear": 5.88,
+      "peContBasicOriginal": 338.13,
+      "dividendPct": "2.50",
+      "dividendYield": 0.46
+    },
+    {
+      "year": 2024,
+      "epsBasic": -0.11,
+      "nav": 8.94,
+      "profit": -4.13,
+      "comprehensive": -4.13,
+      "oci": 0,
+      "epsContBasicOriginal": -0.11,
+      "navOriginal": 8.94,
+      "pco": -4.13,
+      "profitForYear": -4.13
+    },
+    {
+      "year": 2025,
+      "epsBasic": 0.17,
+      "nav": 11.44,
+      "profit": 6.38,
+      "pe": 327.06,
+      "comprehensive": 6.38,
+      "oci": 0,
+      "epsContBasicOriginal": 0.17,
+      "navOriginal": 11.44,
+      "pco": 6.38,
+      "profitForYear": 6.38,
+      "peContBasicOriginal": 327.06,
+      "dividendPct": "4.00",
+      "dividendYield": 0.72
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2021,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 2,
+      "stock_pct": 0,
+      "yield_pct": 0.42,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 2.5,
+      "stock_pct": 0,
+      "yield_pct": 0.46,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2025,
+      "cash_pct": 4,
+      "stock_pct": 0,
+      "yield_pct": 0.72,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2025 (year ended)",
+      "pattern": {
+        "sponsor": 60,
+        "government": 0,
+        "institution": 4.12,
+        "foreign": 0,
+        "public": 35.88
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 60,
+        "government": 0,
+        "institution": 4.23,
+        "foreign": 0,
+        "public": 35.77
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 60,
+        "government": 0,
+        "institution": 3.59,
+        "foreign": 0,
+        "public": 36.41
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 42.5,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 37500000,
+      "week52_low": 40,
+      "week52_high": 69.3
+    },
+    "annual_eps": [
+      {
+        "year": 2021,
+        "eps": 0.2
+      },
+      {
+        "year": 2022,
+        "eps": 0.24
+      },
+      {
+        "year": 2023,
+        "eps": 0.16
+      },
+      {
+        "year": 2024,
+        "eps": -0.11
+      },
+      {
+        "year": 2025,
+        "eps": 0.17
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2021,
+        "nav": 12.08
+      },
+      {
+        "year": 2022,
+        "nav": 10.73
+      },
+      {
+        "year": 2023,
+        "nav": 13.6
+      },
+      {
+        "year": 2024,
+        "nav": 8.94
+      },
+      {
+        "year": 2025,
+        "nav": 11.44
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2022,
+        "profit_mn": 9
+      },
+      {
+        "year": 2023,
+        "profit_mn": 5.88
+      },
+      {
+        "year": 2024,
+        "profit_mn": -4.13
+      },
+      {
+        "year": 2025,
+        "profit_mn": 6.38
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2021,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 2,
+        "stock_pct": 0,
+        "yield_pct": 0.42,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 2.5,
+        "stock_pct": 0,
+        "yield_pct": 0.46,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2025,
+        "cash_pct": 4,
+        "stock_pct": 0,
+        "yield_pct": 0.72,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/CLICL",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

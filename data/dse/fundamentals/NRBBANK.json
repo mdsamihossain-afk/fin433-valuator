@@ -1,0 +1,224 @@
+{
+  "code": "NRBBANK",
+  "name": "NRB Bank PLC.",
+  "sector": "Bank",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2024,
+  "isin": "BD0155NRBBL7",
+  "scrip_code": 11155,
+  "face_value": 0,
+  "market_lot": 1,
+  "paid_up_capital": 0,
+  "authorized_capital": 10000,
+  "shares_outstanding": null,
+  "market_cap": 4488816800,
+  "free_float_pct": 14.480430566915,
+  "year_end": "December",
+  "agm_date": "18-12-2025",
+  "website": "www.nrbbankbd.com",
+  "financial_statements_url": "https://www.nrbbankbd.com/investors-relation/#financial-statements",
+  "market_snapshot": {
+    "price": 6.4,
+    "prev_close": 6.5,
+    "open": 6.5,
+    "high": 6.6,
+    "low": 6.2,
+    "as_of_date": "2026-12-06",
+    "week52_low": 5.5,
+    "week52_high": 8.4,
+    "pe": 58.18181818181819,
+    "eps": 0.11,
+    "nav": 12.66,
+    "dividend_yield": 0,
+    "volume": 425926,
+    "trades": 223
+  },
+  "annual_financials": [
+    {
+      "year": 2022,
+      "epsBasic": 0.94,
+      "nav": 13.14,
+      "profit": 553.08,
+      "comprehensive": 553.08,
+      "oci": 0,
+      "epsContBasicOriginal": 0.94,
+      "navOriginal": 13.14,
+      "pco": 553.08,
+      "profitForYear": 553.08
+    },
+    {
+      "year": 2023,
+      "epsBasic": 1.35,
+      "nav": 13.78,
+      "profit": 794.37,
+      "comprehensive": 794.37,
+      "oci": 0,
+      "epsContBasicOriginal": 1.35,
+      "navOriginal": 13.78,
+      "pco": 794.37,
+      "profitForYear": 794.37,
+      "dividendPct": "10.00"
+    },
+    {
+      "year": 2024,
+      "epsBasic": 0.11,
+      "nav": 12.66,
+      "profit": 76.94,
+      "pe": 108.78,
+      "comprehensive": 76.94,
+      "oci": 0,
+      "epsContBasicOriginal": 0.11,
+      "navOriginal": 12.66,
+      "pco": 76.94,
+      "profitForYear": 76.94,
+      "peContBasicOriginal": 108.78
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Dec 31, 2024 (year ended)",
+      "pattern": {
+        "sponsor": 74.55,
+        "government": 0,
+        "institution": 2.09,
+        "foreign": 0,
+        "public": 23.36
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 55.99,
+        "government": 0,
+        "institution": 3.02,
+        "foreign": 0,
+        "public": 40.99
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 55.99,
+        "government": 0,
+        "institution": 3.01,
+        "foreign": 0,
+        "public": 41
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 6.4,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": null,
+      "week52_low": 5.5,
+      "week52_high": 8.4
+    },
+    "annual_eps": [
+      {
+        "year": 2022,
+        "eps": 0.94
+      },
+      {
+        "year": 2023,
+        "eps": 1.35
+      },
+      {
+        "year": 2024,
+        "eps": 0.11
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2022,
+        "nav": 13.14
+      },
+      {
+        "year": 2023,
+        "nav": 13.78
+      },
+      {
+        "year": 2024,
+        "nav": 12.66
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2022,
+        "profit_mn": 553.08
+      },
+      {
+        "year": 2023,
+        "profit_mn": 794.37
+      },
+      {
+        "year": 2024,
+        "profit_mn": 76.94
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/NRBBANK",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

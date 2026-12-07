@@ -1,0 +1,410 @@
+{
+  "code": "SAIFPOWER",
+  "name": "SAIF Powertec Limited",
+  "sector": "ServRealEst",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2014,
+  "isin": "BD0623SPTEC2",
+  "scrip_code": 20625,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 3793386470,
+  "authorized_capital": 5000,
+  "shares_outstanding": 379338647,
+  "market_cap": 2769172123.1,
+  "free_float_pct": 59.941986612295,
+  "year_end": "June",
+  "agm_date": "30-12-2024",
+  "website": "www.saifpowertecltd.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 6.7,
+    "prev_close": 7.3,
+    "open": 7,
+    "high": 7.2,
+    "low": 6.6,
+    "as_of_date": "2026-12-06",
+    "week52_low": 4.5,
+    "week52_high": 11.5,
+    "pe": 9.571428571428573,
+    "eps": 0.7,
+    "nav": 17.01,
+    "dividend_yield": 0.43,
+    "volume": 1711743,
+    "trades": 722
+  },
+  "annual_financials": [
+    {
+      "year": 2017,
+      "epsBasic": 3.22,
+      "nav": 19.11,
+      "profit": 644.05,
+      "pe": 13.51,
+      "comprehensive": 644.05,
+      "oci": 0,
+      "epsContBasicOriginal": 3.22,
+      "epsContBasicRestated": 2.16,
+      "navOriginal": 19.11,
+      "navRestated": 14.93,
+      "pco": 644.05,
+      "profitForYear": 644.05,
+      "peContBasicOriginal": 13.51,
+      "peContBasicRestated": 20.11,
+      "dividendPct": "5.00, 28%B",
+      "dividendYield": 1.15
+    },
+    {
+      "year": 2018,
+      "epsBasic": 2.25,
+      "nav": 16.95,
+      "profit": 671.26,
+      "pe": 10.87,
+      "comprehensive": 671.26,
+      "oci": 0,
+      "epsContBasicOriginal": 2.25,
+      "epsContBasicRestated": 2.09,
+      "navOriginal": 16.95,
+      "navRestated": 15.7,
+      "pco": 671.26,
+      "profitForYear": 671.26,
+      "peContBasicOriginal": 10.87,
+      "dividendPct": "5.00, 8%B",
+      "dividendYield": 2.04
+    },
+    {
+      "year": 2019,
+      "epsBasic": 1.59,
+      "nav": 16.82,
+      "profit": 510.33,
+      "pe": 12.22,
+      "comprehensive": 510.33,
+      "oci": 0,
+      "epsContBasicOriginal": 1.59,
+      "epsContBasicRestated": 1.5,
+      "navOriginal": 16.82,
+      "navRestated": 15.87,
+      "pco": 510.33,
+      "profitForYear": 510.33,
+      "peContBasicOriginal": 12.22,
+      "dividendPct": "4.00, 6%B",
+      "dividendYield": 2.06
+    },
+    {
+      "year": 2020,
+      "epsBasic": 1.14,
+      "nav": 16.63,
+      "profit": 388.15,
+      "pe": 11.41,
+      "comprehensive": 388.15,
+      "oci": 0,
+      "epsContBasicOriginal": 1.14,
+      "epsContBasicRestated": 1.08,
+      "navOriginal": 16.63,
+      "navRestated": 15.84,
+      "pco": 388.15,
+      "profitForYear": 388.15,
+      "peContBasicOriginal": 11.41,
+      "dividendPct": "5.00, 5% B",
+      "dividendYield": 3.85
+    },
+    {
+      "year": 2021,
+      "epsBasic": 1.75,
+      "nav": 17.11,
+      "profit": 626.35,
+      "pe": 12.97,
+      "comprehensive": 626.35,
+      "oci": 0,
+      "epsContBasicOriginal": 1.75,
+      "epsContBasicRestated": 1.65,
+      "navOriginal": 17.11,
+      "navRestated": 16.14,
+      "pco": 626.35,
+      "profitForYear": 626.35,
+      "peContBasicOriginal": 12.97,
+      "dividendPct": "10.00, 6% B",
+      "dividendYield": 4.41
+    },
+    {
+      "year": 2022,
+      "epsBasic": 1.32,
+      "nav": 17.91,
+      "profit": 500.67,
+      "pe": 24.62,
+      "comprehensive": 500.67,
+      "oci": 0,
+      "epsContBasicOriginal": 1.32,
+      "navOriginal": 17.91,
+      "pco": 500.67,
+      "profitForYear": 500.67,
+      "peContBasicOriginal": 24.62,
+      "dividendPct": "10.00",
+      "dividendYield": 3.08
+    },
+    {
+      "year": 2023,
+      "epsBasic": 0.76,
+      "nav": 16.31,
+      "profit": 288.21,
+      "pe": 39.07,
+      "comprehensive": 288.21,
+      "oci": 0,
+      "epsContBasicOriginal": 0.76,
+      "navOriginal": 16.31,
+      "pco": 288.21,
+      "profitForYear": 288.21,
+      "peContBasicOriginal": 39.07
+    },
+    {
+      "year": 2024,
+      "epsBasic": 0.7,
+      "nav": 17.01,
+      "profit": 265.34,
+      "pe": 33.31,
+      "comprehensive": 265.34,
+      "oci": 0,
+      "epsContBasicOriginal": 0.7,
+      "navOriginal": 17.01,
+      "pco": 265.34,
+      "profitForYear": 265.34,
+      "peContBasicOriginal": 33.31,
+      "dividendPct": "1.00",
+      "dividendYield": 0.43
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2020,
+      "cash_pct": 5,
+      "stock_pct": 5,
+      "yield_pct": 3.85,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 10,
+      "stock_pct": 6,
+      "yield_pct": 4.41,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 3.08,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 1,
+      "stock_pct": 0,
+      "yield_pct": 0.43,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2024 (year ended)",
+      "pattern": {
+        "sponsor": 40.06,
+        "government": 0,
+        "institution": 20.26,
+        "foreign": 0,
+        "public": 39.68
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 40.06,
+        "government": 0,
+        "institution": 18.33,
+        "foreign": 0,
+        "public": 41.61
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 40.06,
+        "government": 0,
+        "institution": 18.39,
+        "foreign": 0,
+        "public": 41.55
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 6.7,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 379338647,
+      "week52_low": 4.5,
+      "week52_high": 11.5
+    },
+    "annual_eps": [
+      {
+        "year": 2017,
+        "eps": 3.22
+      },
+      {
+        "year": 2018,
+        "eps": 2.25
+      },
+      {
+        "year": 2019,
+        "eps": 1.59
+      },
+      {
+        "year": 2020,
+        "eps": 1.14
+      },
+      {
+        "year": 2021,
+        "eps": 1.75
+      },
+      {
+        "year": 2022,
+        "eps": 1.32
+      },
+      {
+        "year": 2023,
+        "eps": 0.76
+      },
+      {
+        "year": 2024,
+        "eps": 0.7
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2017,
+        "nav": 19.11
+      },
+      {
+        "year": 2018,
+        "nav": 16.95
+      },
+      {
+        "year": 2019,
+        "nav": 16.82
+      },
+      {
+        "year": 2020,
+        "nav": 16.63
+      },
+      {
+        "year": 2021,
+        "nav": 17.11
+      },
+      {
+        "year": 2022,
+        "nav": 17.91
+      },
+      {
+        "year": 2023,
+        "nav": 16.31
+      },
+      {
+        "year": 2024,
+        "nav": 17.01
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2017,
+        "profit_mn": 644.05
+      },
+      {
+        "year": 2018,
+        "profit_mn": 671.26
+      },
+      {
+        "year": 2019,
+        "profit_mn": 510.33
+      },
+      {
+        "year": 2020,
+        "profit_mn": 388.15
+      },
+      {
+        "year": 2021,
+        "profit_mn": 626.35
+      },
+      {
+        "year": 2022,
+        "profit_mn": 500.67
+      },
+      {
+        "year": 2023,
+        "profit_mn": 288.21
+      },
+      {
+        "year": 2024,
+        "profit_mn": 265.34
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2020,
+        "cash_pct": 5,
+        "stock_pct": 5,
+        "yield_pct": 3.85,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 10,
+        "stock_pct": 6,
+        "yield_pct": 4.41,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 3.08,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 1,
+        "stock_pct": 0,
+        "yield_pct": 0.43,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/SAIFPOWER",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}

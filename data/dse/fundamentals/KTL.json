@@ -1,0 +1,392 @@
+{
+  "code": "KTL",
+  "name": "Kattali Textile Limited",
+  "sector": "Textile",
+  "category": "Z",
+  "board": "PUBLIC",
+  "instrument_type": "Equity",
+  "listing_year": 2018,
+  "isin": "BD0480KTL007",
+  "scrip_code": 17480,
+  "face_value": 10,
+  "market_lot": 1,
+  "paid_up_capital": 1163052000,
+  "authorized_capital": 1500,
+  "shares_outstanding": 116305200,
+  "market_cap": 1698055920,
+  "free_float_pct": 69.682783744837,
+  "year_end": "June",
+  "agm_date": "21-11-2024",
+  "website": "www.ktlbd.com",
+  "financial_statements_url": "",
+  "market_snapshot": {
+    "price": 15.3,
+    "prev_close": 14.6,
+    "open": 14.7,
+    "high": 16,
+    "low": 14.7,
+    "as_of_date": "2026-12-06",
+    "week52_low": 8.5,
+    "week52_high": 16,
+    "pe": 0,
+    "eps": -0.84,
+    "nav": 15.02,
+    "dividend_yield": 0.2,
+    "volume": 3021145,
+    "trades": 1166
+  },
+  "annual_financials": [
+    {
+      "year": 2017,
+      "epsBasic": 1.94,
+      "nav": 20.48,
+      "profit": 106.89,
+      "comprehensive": 106.89,
+      "oci": 0,
+      "epsContBasicOriginal": 1.94,
+      "navOriginal": 20.48,
+      "pco": 106.89,
+      "profitForYear": 106.89
+    },
+    {
+      "year": 2018,
+      "epsBasic": 1.95,
+      "nav": 22.43,
+      "profit": 107.09,
+      "comprehensive": 107.09,
+      "oci": 0,
+      "epsContBasicOriginal": 1.95,
+      "epsContDiluted": 1.2,
+      "navOriginal": 22.43,
+      "navDiluted": 17.68,
+      "pco": 107.09,
+      "profitForYear": 107.09,
+      "dividendPct": "10%B"
+    },
+    {
+      "year": 2019,
+      "epsBasic": 2.34,
+      "nav": 18.01,
+      "profit": 208.76,
+      "pe": 9.6,
+      "comprehensive": 208.76,
+      "oci": 0,
+      "epsContBasicOriginal": 2.34,
+      "epsContBasicRestated": 1.09,
+      "navOriginal": 18.01,
+      "navRestated": 12.6,
+      "pco": 208.76,
+      "profitForYear": 208.76,
+      "peContBasicOriginal": 9.6,
+      "dividendPct": "2.00, 10%B",
+      "dividendYield": 0.89
+    },
+    {
+      "year": 2020,
+      "epsBasic": 1.43,
+      "nav": 17.63,
+      "profit": 154.48,
+      "pe": 6.48,
+      "comprehensive": 154.48,
+      "oci": 0,
+      "epsContBasicOriginal": 1.43,
+      "epsContBasicRestated": 1.33,
+      "navOriginal": 17.63,
+      "navRestated": 16.32,
+      "pco": 154.48,
+      "profitForYear": 154.48,
+      "peContBasicOriginal": 6.48,
+      "dividendPct": "2.00, 8% B",
+      "dividendYield": 2.15
+    },
+    {
+      "year": 2021,
+      "epsBasic": 0.52,
+      "nav": 16.71,
+      "profit": 60.09,
+      "pe": 60,
+      "comprehensive": 60.09,
+      "oci": 0,
+      "epsContBasicOriginal": 0.52,
+      "navOriginal": 16.71,
+      "pco": 60.09,
+      "profitForYear": 60.09,
+      "peContBasicOriginal": 60,
+      "dividendPct": "10.00",
+      "dividendYield": 3.23
+    },
+    {
+      "year": 2022,
+      "epsBasic": 0.17,
+      "nav": 16.18,
+      "profit": 19.52,
+      "pe": 173.38,
+      "comprehensive": 19.52,
+      "oci": 0,
+      "epsContBasicOriginal": 0.17,
+      "navOriginal": 16.18,
+      "pco": 19.52,
+      "profitForYear": 19.52,
+      "peContBasicOriginal": 173.38
+    },
+    {
+      "year": 2023,
+      "epsBasic": -0.32,
+      "nav": 15.86,
+      "profit": -36.81,
+      "comprehensive": -36.81,
+      "oci": 0,
+      "epsContBasicOriginal": -0.32,
+      "navOriginal": 15.86,
+      "pco": -36.81,
+      "profitForYear": -36.81
+    },
+    {
+      "year": 2024,
+      "epsBasic": -0.84,
+      "nav": 15.02,
+      "profit": -98.24,
+      "comprehensive": -98.24,
+      "oci": 0,
+      "epsContBasicOriginal": -0.84,
+      "navOriginal": 15.02,
+      "pco": -98.24,
+      "profitForYear": -98.24,
+      "dividendPct": "0.25",
+      "dividendYield": 0.2
+    }
+  ],
+  "dividends": [
+    {
+      "year": 2020,
+      "cash_pct": 2,
+      "stock_pct": 8,
+      "yield_pct": 2.15,
+      "rights": ""
+    },
+    {
+      "year": 2021,
+      "cash_pct": 10,
+      "stock_pct": 0,
+      "yield_pct": 3.23,
+      "rights": ""
+    },
+    {
+      "year": 2022,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2023,
+      "cash_pct": 0,
+      "stock_pct": 0,
+      "yield_pct": null,
+      "rights": ""
+    },
+    {
+      "year": 2024,
+      "cash_pct": 0.25,
+      "stock_pct": 0,
+      "yield_pct": 0.2,
+      "rights": ""
+    }
+  ],
+  "shareholding": [
+    {
+      "date": "Jun 30, 2024 (year ended)",
+      "pattern": {
+        "sponsor": 30.32,
+        "government": 0,
+        "institution": 20.86,
+        "foreign": 0.24,
+        "public": 48.58
+      }
+    },
+    {
+      "date": "Oct 31, 2026",
+      "pattern": {
+        "sponsor": 30.32,
+        "government": 0,
+        "institution": 19.52,
+        "foreign": 0.1,
+        "public": 50.06
+      }
+    },
+    {
+      "date": "Nov 30, 2026",
+      "pattern": {
+        "sponsor": 30.32,
+        "government": 0,
+        "institution": 20.06,
+        "foreign": 0.1,
+        "public": 49.52
+      }
+    }
+  ],
+  "valuator_hints": {
+    "note": "Extracted published figures for a later upload pack. This is not a valuation and not a full financial statement.",
+    "market": {
+      "price": 15.3,
+      "as_of_date": "2026-12-06",
+      "shares_outstanding": 116305200,
+      "week52_low": 8.5,
+      "week52_high": 16
+    },
+    "annual_eps": [
+      {
+        "year": 2017,
+        "eps": 1.94
+      },
+      {
+        "year": 2018,
+        "eps": 1.95
+      },
+      {
+        "year": 2019,
+        "eps": 2.34
+      },
+      {
+        "year": 2020,
+        "eps": 1.43
+      },
+      {
+        "year": 2021,
+        "eps": 0.52
+      },
+      {
+        "year": 2022,
+        "eps": 0.17
+      },
+      {
+        "year": 2023,
+        "eps": -0.32
+      },
+      {
+        "year": 2024,
+        "eps": -0.84
+      }
+    ],
+    "annual_nav": [
+      {
+        "year": 2017,
+        "nav": 20.48
+      },
+      {
+        "year": 2018,
+        "nav": 22.43
+      },
+      {
+        "year": 2019,
+        "nav": 18.01
+      },
+      {
+        "year": 2020,
+        "nav": 17.63
+      },
+      {
+        "year": 2021,
+        "nav": 16.71
+      },
+      {
+        "year": 2022,
+        "nav": 16.18
+      },
+      {
+        "year": 2023,
+        "nav": 15.86
+      },
+      {
+        "year": 2024,
+        "nav": 15.02
+      }
+    ],
+    "annual_profit_mn": [
+      {
+        "year": 2017,
+        "profit_mn": 106.89
+      },
+      {
+        "year": 2018,
+        "profit_mn": 107.09
+      },
+      {
+        "year": 2019,
+        "profit_mn": 208.76
+      },
+      {
+        "year": 2020,
+        "profit_mn": 154.48
+      },
+      {
+        "year": 2021,
+        "profit_mn": 60.09
+      },
+      {
+        "year": 2022,
+        "profit_mn": 19.52
+      },
+      {
+        "year": 2023,
+        "profit_mn": -36.81
+      },
+      {
+        "year": 2024,
+        "profit_mn": -98.24
+      }
+    ],
+    "dividends": [
+      {
+        "year": 2020,
+        "cash_pct": 2,
+        "stock_pct": 8,
+        "yield_pct": 2.15,
+        "rights": ""
+      },
+      {
+        "year": 2021,
+        "cash_pct": 10,
+        "stock_pct": 0,
+        "yield_pct": 3.23,
+        "rights": ""
+      },
+      {
+        "year": 2022,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2023,
+        "cash_pct": 0,
+        "stock_pct": 0,
+        "yield_pct": null,
+        "rights": ""
+      },
+      {
+        "year": 2024,
+        "cash_pct": 0.25,
+        "stock_pct": 0,
+        "yield_pct": 0.2,
+        "rights": ""
+      }
+    ]
+  },
+  "units": {
+    "price_eps_nav_face": "BDT per share, as published",
+    "paid_up_capital": "BDT absolute, as published (divide by face value for share count)",
+    "authorized_capital": "millions of BDT, as published on the company page",
+    "profit_reserve_oci_comprehensive": "millions of BDT, as published on the company page",
+    "cash_dividend": "percent of face value (215 means 215 percent)",
+    "stock_dividend": "percent, as published",
+    "traded_value_mn": "millions of BDT",
+    "pe": "price / earnings, as published"
+  },
+  "source": {
+    "provider": "Dhaka Stock Exchange",
+    "url": "https://dse.com.bd/company/KTL",
+    "fetched_at": "2026-12-07T06:20:18+06:00"
+  }
+}
