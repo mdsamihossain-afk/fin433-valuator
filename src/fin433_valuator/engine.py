@@ -357,6 +357,7 @@ def run_valuation(pack: UploadPack, warnings: list[str] | None = None) -> dict[s
         "checks": standards.checks,
         "unresolved_blockers": standards.unresolved_blockers,
         "notes": standards.notes,
+        "method_quality": standards.method_quality,
         "source_hierarchy": pack.manifest.get("standards", {}).get("source_hierarchy", []),
         "source_notes": pack.manifest.get("standards", {}).get("source_notes", []),
     }

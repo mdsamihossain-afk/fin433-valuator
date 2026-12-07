@@ -1,8 +1,15 @@
-"""Decision-grade standards and quality gate evaluation."""
+"""Decision-grade standards and quality gate evaluation.
+
+Confidence / score ranking is driven primarily by valuation **methods used**
+(DDM, FCFF, relative): coverage, disclosed weights, forecast completeness for
+those methods, and inter-method IV contradiction. Provenance remains a
+fail-closed CFA gate for decision_grade and must not alone rank one complete
+pack above another.
+"""
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Any
 
 from fin433_valuator.ingest import UploadPack
@@ -18,17 +25,16 @@ SOURCE_RANK = {
     "manual_estimate": 4,
 }
 
-# Forward / IV-driver categories that must be provenance-covered for "high".
-_FORWARD_COVER_KEYS = (
-    "assumption",
-    "assumptions",
-    "forecast",
-    "relative",
-    "wacc",
-    "beta",
-    "terminal",
-    "eps",
-    "model",
+METHOD_KEYS = ("ddm_gordon", "ddm_pe", "fcff_gordon", "fcff_pe", "relative")
+FCFF_FORECAST_KEYS = (
+    "fcff_pat",
+    "depreciation",
+    "current_assets",
+    "current_liabilities",
+    "employee_benefit_obligations",
+    "fixed_assets_at_cost",
+    "finance_cost",
+    "other_income",
 )
 
 
@@ -39,6 +45,7 @@ class StandardsResult:
     checks: list[dict[str, Any]]
     unresolved_blockers: list[str]
     notes: list[str]
+    method_quality: dict[str, Any] = field(default_factory=dict)
 
 
 def _check(name: str, passed: bool, severity: str = "error", detail: str = "") -> dict[str, Any]:
@@ -57,11 +64,9 @@ def _iter_source_notes(pack: UploadPack, meta: dict[str, Any]) -> list[dict[str,
     """Collect unique source notes from manifest standards and provenance file."""
     notes: list[dict[str, Any]] = []
     seen: set[tuple[str, str, str]] = set()
-    for item in list(meta.get("source_notes") or []) + list(
-        (pack.extra_metadata.get("provenance_file") or {}).get("source_notes") or []
-        if isinstance(pack.extra_metadata.get("provenance_file"), dict)
-        else []
-    ):
+    prov = pack.extra_metadata.get("provenance_file")
+    extra_notes = prov.get("source_notes") or [] if isinstance(prov, dict) else []
+    for item in list(meta.get("source_notes") or []) + list(extra_notes):
         if not isinstance(item, dict):
             continue
         key = _note_key(item)
@@ -72,15 +77,154 @@ def _iter_source_notes(pack: UploadPack, meta: dict[str, Any]) -> list[dict[str,
     return notes
 
 
-def _covers_forward_inputs(source_note_rows: list[dict[str, Any]]) -> bool:
-    """True when provenance explicitly addresses assumptions/forecast/relative IV drivers."""
-    for item in source_note_rows:
-        covers = item.get("covers") or []
-        cover_blob = " ".join(str(c).lower() for c in covers) if isinstance(covers, list) else str(covers).lower()
-        blob = f"{item.get('name', '')} {item.get('detail', '')} {cover_blob}".lower()
-        if any(k in blob for k in _FORWARD_COVER_KEYS):
-            return True
-    return False
+def _is_demo_or_manual_only(source_note_rows: list[dict[str, Any]], pack: UploadPack) -> bool:
+    """Fail-closed demo packs: only manual_estimate and/or explicit demo markers."""
+    types = [
+        str(item.get("source_type") or "").strip()
+        for item in source_note_rows
+        if isinstance(item.get("source_type"), str) and str(item.get("source_type")).strip()
+    ]
+    if not types:
+        return True
+    only_manual = all(t == "manual_estimate" for t in types)
+    blob = " ".join(
+        f"{item.get('name', '')} {item.get('detail', '')}".lower() for item in source_note_rows
+    )
+    demo_named = "demo" in blob
+    prov = pack.extra_metadata.get("provenance_file")
+    used_live = None
+    if isinstance(prov, dict):
+        used_live = (prov.get("fetch_context") or {}).get("used_live_data")
+    return only_manual and (demo_named or used_live is False or used_live is None)
+
+
+def score_method_quality(pack: UploadPack, snapshot: dict[str, Any]) -> dict[str, Any]:
+    """
+    Primary confidence driver: methods used and how defensible the blend is.
+
+    Score components (max 100):
+      - coverage of weighted methods with positive IVs (40)
+      - DDM / FCFF / relative family weight balance (25)
+      - weights sum to 1.0 (10)
+      - forecast/relative inputs complete for weighted families (15)
+      - low inter-method IV contradiction (10)
+    """
+    methods = snapshot.get("methods") or {}
+    weights = snapshot.get("weights") or {}
+    forecast = pack.forecast or {}
+    relative = pack.relative or {}
+    notes: list[str] = []
+    score = 0.0
+
+    active: list[str] = []
+    unused_computed: list[str] = []
+    weighted_missing: list[str] = []
+    for key in METHOD_KEYS:
+        try:
+            iv = float(methods.get(key) or 0)
+        except (TypeError, ValueError):
+            iv = 0.0
+        try:
+            w = float(weights.get(key) or 0)
+        except (TypeError, ValueError):
+            w = 0.0
+        if iv > 0 and w > 0:
+            active.append(key)
+            score += 8.0
+        elif w > 0:
+            weighted_missing.append(key)
+            notes.append(f"Method {key} is weighted but IV is missing/nonpositive.")
+        elif iv > 0:
+            unused_computed.append(key)
+            notes.append(f"Method {key} is computed but weight is zero (unused in blend).")
+
+    w_ddm = float(weights.get("ddm_gordon") or 0) + float(weights.get("ddm_pe") or 0)
+    w_fcff = float(weights.get("fcff_gordon") or 0) + float(weights.get("fcff_pe") or 0)
+    w_rel = float(weights.get("relative") or 0)
+    family_weights = {"ddm": w_ddm, "fcff": w_fcff, "relative": w_rel}
+    families_ok: list[str] = []
+    for name, w in family_weights.items():
+        if w >= 0.15:
+            score += 25.0 / 3.0
+            families_ok.append(name)
+        elif w >= 0.05:
+            score += 10.0 / 3.0
+            notes.append(f"Method family '{name}' underweighted in blend (w={w:.2f} < 0.15).")
+        else:
+            notes.append(f"Method family '{name}' missing/near-zero in blend (w={w:.2f}).")
+
+    try:
+        total_w = sum(float(weights.get(k) or 0) for k in METHOD_KEYS)
+    except (TypeError, ValueError):
+        total_w = 0.0
+    if abs(total_w - 1.0) <= 1e-6:
+        score += 10.0
+    else:
+        notes.append(f"Weights must sum to 1.0 for a defensible blend (got {total_w:.4f}).")
+
+    # Forecast / input completeness for families that actually receive weight.
+    if w_ddm > 0:
+        if (
+            len(forecast.get("ddm_years") or []) >= 5
+            and len(forecast.get("ddm_pat") or []) >= 5
+            and len(forecast.get("ddm_dividends") or []) >= 5
+        ):
+            score += 5.0
+        else:
+            notes.append("DDM forecast arrays incomplete for weighted DDM methods.")
+    if w_fcff > 0:
+        years_ok = len(forecast.get("fcff_years") or []) >= 6
+        arrays_ok = all(len(forecast.get(k) or []) >= 6 for k in FCFF_FORECAST_KEYS)
+        if years_ok and arrays_ok:
+            score += 5.0
+        else:
+            notes.append("FCFF bridge arrays incomplete for weighted FCFF methods.")
+    if w_rel > 0:
+        if all(relative.get(k) not in (None, "", []) for k in ("q1_eps", "q2_eps", "q3_eps", "fy_eps")):
+            score += 5.0
+        else:
+            notes.append("Relative EPS inputs incomplete for weighted relative method.")
+
+    ivs = []
+    for key in active:
+        try:
+            ivs.append(float(methods[key]))
+        except (TypeError, ValueError, KeyError):
+            continue
+    iv_ratio = None
+    if len(ivs) >= 2 and min(ivs) > 0:
+        iv_ratio = max(ivs) / min(ivs)
+        if iv_ratio <= 3.0:
+            score += 10.0
+        elif iv_ratio <= 5.0:
+            score += 6.0
+            notes.append(f"Material method IV dispersion (max/min={iv_ratio:.2f}).")
+        elif iv_ratio <= 8.0:
+            score += 2.0
+            notes.append(f"High method IV contradiction (max/min={iv_ratio:.2f}).")
+        else:
+            notes.append(f"Severe method IV contradiction (max/min={iv_ratio:.2f}).")
+
+    # High eligibility: all three method families meaningfully used + not severely contradictory.
+    balanced_families = all(family_weights[f] >= 0.15 for f in ("ddm", "fcff", "relative"))
+    low_contradiction = iv_ratio is not None and iv_ratio <= 5.0
+    full_coverage = len(active) == len(METHOD_KEYS)
+
+    return {
+        "score": round(score, 2),
+        "active_methods": active,
+        "unused_computed_methods": unused_computed,
+        "weighted_missing_methods": weighted_missing,
+        "family_weights": family_weights,
+        "families_balanced": balanced_families,
+        "full_method_coverage": full_coverage,
+        "iv_max_min_ratio": None if iv_ratio is None else round(iv_ratio, 4),
+        "low_contradiction": low_contradiction,
+        "eligible_for_high": bool(
+            score >= 80 and full_coverage and balanced_families and low_contradiction
+        ),
+        "notes": notes,
+    }
 
 
 def evaluate_standards(pack: UploadPack, snapshot: dict[str, Any]) -> StandardsResult:
@@ -96,13 +240,23 @@ def evaluate_standards(pack: UploadPack, snapshot: dict[str, Any]) -> StandardsR
     source_note_rows = _iter_source_notes(pack, meta)
     warnings = snapshot.get("meta", {}).get("warnings", [])
 
-    # 1) Source hierarchy / provenance presence
+    # 1) Provenance presence (ingest hashes and/or declared notes)
     checks.append(
         _check(
             "provenance_present",
             bool(pack.provenance or source_note_rows),
             "error",
             "At least one provenance/source note must be attached.",
+        )
+    )
+
+    # Declared source notes are required for decision-grade (fail-closed).
+    checks.append(
+        _check(
+            "source_notes_declared",
+            bool(source_note_rows),
+            "error",
+            "Declared source_notes required for decision-grade; file hashes alone are insufficient.",
         )
     )
 
@@ -163,10 +317,10 @@ def evaluate_standards(pack: UploadPack, snapshot: dict[str, Any]) -> StandardsR
     for section, fields in required.items():
         data = getattr(pack, section, None)
         if isinstance(data, dict):
-            for field in fields:
-                val = data.get(field)
+            for field_name in fields:
+                val = data.get(field_name)
                 if val in (None, "", []):
-                    missing_required.append(f"{section}.{field}")
+                    missing_required.append(f"{section}.{field_name}")
     checks.append(
         _check(
             "required_fields_complete",
@@ -176,60 +330,65 @@ def evaluate_standards(pack: UploadPack, snapshot: dict[str, Any]) -> StandardsR
         )
     )
 
-    # 5) Source confidence approximation
-    # Fail-closed: undeclared sources default to manual_estimate (low), not an optimistic vendor label.
-    source_types: list[str] = []
-    for item in source_note_rows:
-        st = item.get("source_type")
-        if isinstance(st, str) and st.strip():
-            source_types.append(st.strip())
-    if not source_types:
-        source_types = ["manual_estimate"]
-        notes.append("No source_notes declared; confidence treated as low until provenance is attached.")
+    # 5) Method-first confidence (primary ranking signal)
+    method_quality = score_method_quality(pack, snapshot)
+    notes.extend(method_quality.get("notes") or [])
 
-    avg_rank = sum(SOURCE_RANK.get(s, 4) for s in source_types) / max(len(source_types), 1)
     warning_blob = " ".join(str(w).lower() for w in warnings)
-    # Soft-fail transport notes (yahoo/sec/reddit HTTP errors) are not imputation.
     has_imputation_note = any(
         token in warning_blob
         for token in ("imput", "fabricat", "placeholder market", "demo market")
     )
-    has_manual = "manual_estimate" in source_types
-    forward_covered = _covers_forward_inputs(source_note_rows)
+    demo_fail_closed = _is_demo_or_manual_only(source_note_rows, pack)
 
-    # High requires primary-leaning ranks, no imputation, no manual_estimate tags, and
-    # explicit provenance for forward/IV drivers — market+audit filings alone cannot earn high.
-    eligible_for_high = (
-        avg_rank <= 1.8
-        and not has_imputation_note
-        and not has_manual
-        and forward_covered
-    )
-    if eligible_for_high:
-        confidence = "high"
-    elif avg_rank <= 3.0:
+    method_score = float(method_quality.get("score") or 0)
+    if demo_fail_closed:
+        confidence = "low"
+        notes.append(
+            "Demo/manual-only provenance fail-closed for publication confidence; "
+            "method score retained for diagnostics only."
+        )
+    elif has_imputation_note and method_score >= 80 and method_quality.get("eligible_for_high"):
         confidence = "medium"
-        if has_manual:
+        notes.append("Imputation warnings present; method confidence capped at medium.")
+    elif method_quality.get("eligible_for_high"):
+        confidence = "high"
+    elif method_score >= 55:
+        confidence = "medium"
+        if not method_quality.get("families_balanced"):
             notes.append(
-                "manual_estimate present in source_notes; confidence capped at medium (not high)."
+                "Confidence medium: method blend underweights a core family "
+                "(DDM/FCFF/relative); methods used drive ranking over provenance labels."
             )
-        elif not forward_covered:
+        elif not method_quality.get("low_contradiction"):
             notes.append(
-                "Forward/IV-driver provenance (assumptions/forecast/relative) not declared; "
-                "confidence capped at medium — market/statements alone cannot earn high."
+                "Confidence medium: method IV contradiction keeps score below high."
             )
     else:
         confidence = "low"
+        notes.append("Method coverage/weights/forecast completeness too weak for medium confidence.")
 
-    if has_imputation_note:
+    if has_imputation_note and "Imputation" not in ";".join(notes):
         notes.append("Imputation detected in warnings; disclose sensitivity before recommendation.")
 
+    checks.append(
+        _check(
+            "method_blend_defensible",
+            method_score >= 55 and not demo_fail_closed,
+            "warning",
+            (
+                f"method_quality_score={method_score:.1f}; "
+                f"families={method_quality.get('family_weights')}; "
+                f"iv_max_min={method_quality.get('iv_max_min_ratio')}"
+            ),
+        )
+    )
     checks.append(
         _check(
             "confidence_not_low",
             confidence != "low",
             "warning",
-            f"Estimated confidence = {confidence} (avg_source_rank={avg_rank:.2f})",
+            f"Estimated confidence = {confidence} (method_quality_score={method_score:.1f})",
         )
     )
 
@@ -239,13 +398,20 @@ def evaluate_standards(pack: UploadPack, snapshot: dict[str, Any]) -> StandardsR
 
     if missing_required:
         notes.append("Required field gate failed; decision-grade status must be NO.")
+    if demo_fail_closed and "source_notes_declared" not in blockers:
+        # Keep decision_grade false for demo-only packs even when notes exist.
+        notes.append("Demo/manual-only pack cannot be decision-grade.")
 
-    # Low confidence blocks decision-grade even when error blockers are empty.
-    decision_grade = len(blockers) == 0 and confidence in {"high", "medium"}
+    decision_grade = (
+        len(blockers) == 0
+        and confidence in {"high", "medium"}
+        and not demo_fail_closed
+    )
     return StandardsResult(
         decision_grade=decision_grade,
         confidence_label=confidence,
         checks=checks,
         unresolved_blockers=blockers,
         notes=notes,
+        method_quality=method_quality,
     )

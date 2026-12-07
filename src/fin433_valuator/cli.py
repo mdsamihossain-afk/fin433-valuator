@@ -175,6 +175,13 @@ def cmd_run(args: argparse.Namespace) -> int:
     if standards:
         print(f"  decision_grade={standards.get('decision_grade')}")
         print(f"  confidence={standards.get('confidence_label')}")
+        mq = standards.get("method_quality") or {}
+        if mq:
+            print(
+                f"  method_quality_score={mq.get('score')} "
+                f"families={mq.get('family_weights')} "
+                f"iv_max_min={mq.get('iv_max_min_ratio')}"
+            )
         if standards.get("unresolved_blockers"):
             print(f"  blockers={standards.get('unresolved_blockers')}")
     print(f"  snapshot={json_path}")
