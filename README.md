@@ -143,7 +143,7 @@ The run snapshot now includes:
 
 Orange cells = locked inputs; green cells = formulas.
 
-## Peer decision-diff & optional Reddit context
+## Peer decision-diff, BD news, & optional Reddit context
 
 ```bash
 # Peer relative positioning is always computed into the snapshot + Peer_Diff sheet
@@ -152,10 +152,19 @@ python -m fin433_valuator run --uploads fixtures/square --out out
 # Optional: enrich peer PE/PB/ROA/ROE from Yahoo public quoteSummary
 python -m fin433_valuator run --uploads fixtures/us_aapl --out out --refresh-peers
 
+# Optional: 12-month Bangladeshi news/filings sidecar (never flips decision_grade)
+python -m fin433_valuator run --uploads fixtures/square --out out --news-context
+
+# Batch/offline BD news across data/dse symbols (rate-limit with --sleep / --limit)
+python -m fin433_valuator fetch-dse-news --universe data/dse --codes SQURPHARMA,ACMELAB --out data/dse/news
+python -m fin433_valuator fetch-dse-news --universe data/dse --limit 20 --out data/dse/news
+
 # Optional: qualitative Reddit context via builtin agent hook (never flips decision_grade)
 python -m fin433_valuator run --uploads fixtures/square --out out --reddit-context
 python -m fin433_valuator agent invoke --agent builtin-reddit-public --capability reddit_context --out out --job out --query "AAPL stock"
 ```
+
+`--news-context` attaches `news_context` on the snapshot plus `standards.news_context_sidecar` (themes, sentiment, source_count, as_of, soft-fail notes). Content is **Bangladeshi sources only** (DSE live news + BD press RSS). Blocked portals soft-fail; foreign wires/Yahoo/global aggregators are never used. See qualitative files under `out/qualitative/bd_news_context.*`.
 
 User AI agents (stdio / OpenAI-compatible HTTP) register via `agent register --manifest …` (HTTP requires a non-empty egress allowlist). See `examples/adapters/`.
 

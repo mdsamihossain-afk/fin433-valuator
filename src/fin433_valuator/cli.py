@@ -16,6 +16,13 @@ from fin433_valuator.agents.host import (
     register_agent,
     reject_proposals,
 )
+from fin433_valuator.bd_news import (
+    attach_news_to_snapshot,
+    build_news_context,
+    codes_from_universe,
+    collect_news_batch,
+    write_news_sidecars,
+)
 from fin433_valuator.engine import run_valuation
 from fin433_valuator.excel_export import export_workbook
 from fin433_valuator.ingest import load_upload_pack
@@ -85,6 +92,58 @@ def cmd_fetch_us(args: argparse.Namespace) -> int:
     for note in result.notes:
         print(f"  note={note}")
     print(f"  next: fin433-valuator validate --uploads {result.fixture_dir}")
+    return 0
+
+
+def cmd_fetch_dse_news(args: argparse.Namespace) -> int:
+    """Batch/offline BD news collector over data/dse symbols."""
+    universe = Path(args.universe)
+    try:
+        sleep_s = float(args.sleep)
+        timeout = float(args.timeout)
+        limit = int(args.limit or 0)
+    except ValueError:
+        print("error: --sleep, --timeout, and --limit must be numeric", file=sys.stderr)
+        return 1
+    codes = parse_code_list(args.codes)
+    if not codes:
+        try:
+            codes = codes_from_universe(universe, limit=limit)
+        except FileNotFoundError as exc:
+            print(f"error: {exc}", file=sys.stderr)
+            return 1
+    elif limit and limit > 0:
+        codes = codes[:limit]
+    if not codes:
+        print("error: no trading codes to fetch", file=sys.stderr)
+        return 1
+
+    def _log(msg: str) -> None:
+        print(msg)
+
+    try:
+        summary = collect_news_batch(
+            codes,
+            out_dir=Path(args.out),
+            universe_dir=universe if universe.is_dir() else None,
+            timeout=timeout,
+            sleep_s=sleep_s,
+            log=_log,
+        )
+    except Exception as exc:
+        print(f"error: BD news collect failed: {exc}", file=sys.stderr)
+        return 1
+
+    print("DSE NEWS DATASET")
+    print(f"  dir={args.out}")
+    print(f"  requested={summary.get('requested')}")
+    print(f"  with_articles={summary.get('with_articles')}")
+    print(f"  empty_or_blocked={summary.get('empty_or_blocked')}")
+    print(f"  collection={summary.get('collection_path')}")
+    print(
+        "  note=Bangladeshi sources only; soft-fails recorded per code; "
+        "does not affect decision_grade"
+    )
     return 0
 
 
@@ -225,6 +284,35 @@ def cmd_run(args: argparse.Namespace) -> int:
     json_path = out_dir / f"FIN433-{ticker}-{as_of}-snapshot.json"
     xlsx_path = out_dir / f"FIN433-{ticker}-{as_of}.xlsx"
 
+    news_paths: dict[str, Path] | None = None
+    if getattr(args, "news_context", False):
+        news_ticker = (
+            getattr(args, "news_ticker", None)
+            or pack.manifest.get("ticker")
+            or pack.company.get("ticker")
+            or ticker
+        )
+        universe = getattr(args, "news_universe", None) or "data/dse"
+        try:
+            grade_before = (snapshot.get("standards") or {}).get("decision_grade")
+            artifact = build_news_context(
+                str(news_ticker),
+                company_name=pack.company.get("name"),
+                universe_dir=Path(universe) if universe else None,
+                timeout=float(getattr(args, "news_timeout", 30) or 30),
+                max_articles=int(getattr(args, "news_limit", 40) or 40),
+            )
+            attach_news_to_snapshot(snapshot, artifact)
+            news_paths = write_news_sidecars(out_dir, artifact)
+            grade_after = (snapshot.get("standards") or {}).get("decision_grade")
+            if grade_before != grade_after:
+                print(
+                    "warning: decision_grade changed after news attach (unexpected)",
+                    file=sys.stderr,
+                )
+        except Exception as exc:
+            print(f"warning: BD news context skipped: {exc}")
+
     json_path.write_text(json.dumps(snapshot, indent=2), encoding="utf-8")
     export_workbook(snapshot, xlsx_path)
 
@@ -232,6 +320,7 @@ def cmd_run(args: argparse.Namespace) -> int:
     wacc = snapshot["wacc"]["wacc"]
     standards = snapshot.get("standards", {})
     pdiff = snapshot.get("peer_decision_diff") or {}
+    news = snapshot.get("news_context") or {}
     print("OK")
     print(f"  WACC={wacc * 100:.4f}%")
     print(f"  methods={ {k: round(v, 2) for k, v in snapshot['methods'].items()} }")
@@ -252,6 +341,24 @@ def cmd_run(args: argparse.Namespace) -> int:
             )
         if standards.get("unresolved_blockers"):
             print(f"  blockers={standards.get('unresolved_blockers')}")
+    if news:
+        print(
+            f"  news_context articles={news.get('article_count')} "
+            f"sources={news.get('source_count')} "
+            f"sentiment={(news.get('sentiment') or {}).get('label')} "
+            f"as_of={news.get('as_of')}"
+        )
+        themes = news.get("themes") or []
+        if themes:
+            top = ", ".join(
+                f"{t.get('label')}({t.get('article_count')})" for t in themes[:4]
+            )
+            print(f"  news_themes={top}")
+        if news.get("soft_fail_notes"):
+            print(f"  news_soft_fail={len(news['soft_fail_notes'])} note(s)")
+        if news_paths:
+            print(f"  news_sidecar={news_paths['json']}")
+        print("  note=BD news is qualitative only; decision_grade unchanged")
     print(f"  snapshot={json_path}")
     print(f"  workbook={xlsx_path}")
 
@@ -505,6 +612,45 @@ def build_parser() -> argparse.ArgumentParser:
     )
     p_dse.set_defaults(func=cmd_fetch_dse)
 
+    p_news = sub.add_parser(
+        "fetch-dse-news",
+        help=(
+            "Collect 12-month Bangladeshi news/filings for DSE symbols "
+            "(offline/batch; does not run valuation)"
+        ),
+    )
+    p_news.add_argument(
+        "--universe",
+        default="data/dse",
+        help="DSE universe dir with companies.csv (default: data/dse)",
+    )
+    p_news.add_argument(
+        "--out",
+        default="data/dse/news",
+        help="Output directory for per-code JSON (default: data/dse/news)",
+    )
+    p_news.add_argument(
+        "--codes",
+        default="",
+        help="Comma-separated trading codes (default: every code in companies.csv)",
+    )
+    p_news.add_argument(
+        "--limit",
+        default="0",
+        help="Fetch at most N symbols after sorting (0 = all). For smoke tests.",
+    )
+    p_news.add_argument(
+        "--sleep",
+        default="0.4",
+        help="Seconds between symbols (default: 0.4)",
+    )
+    p_news.add_argument(
+        "--timeout",
+        default="30",
+        help="Per-request timeout in seconds (default: 30)",
+    )
+    p_news.set_defaults(func=cmd_fetch_dse_news)
+
     p_val = sub.add_parser("validate", help="Validate an upload pack")
     p_val.add_argument(
         "--uploads",
@@ -555,6 +701,34 @@ def build_parser() -> argparse.ArgumentParser:
         "--reddit-limit",
         default="8",
         help="Max Reddit hits to store (default 8)",
+    )
+    p_run.add_argument(
+        "--news-context",
+        action="store_true",
+        help=(
+            "Optional: attach 12-month Bangladeshi news/filings sidecar "
+            "(themes/sentiment; never flips decision_grade)"
+        ),
+    )
+    p_run.add_argument(
+        "--news-ticker",
+        default=None,
+        help="Override DSE trading code for news (default: pack ticker)",
+    )
+    p_run.add_argument(
+        "--news-universe",
+        default="data/dse",
+        help="DSE universe dir for company name lookup (default: data/dse)",
+    )
+    p_run.add_argument(
+        "--news-limit",
+        default="40",
+        help="Max news articles to store in sidecar (default 40)",
+    )
+    p_run.add_argument(
+        "--news-timeout",
+        default="30",
+        help="HTTP timeout seconds for BD news fetches (default 30)",
     )
     p_run.set_defaults(func=cmd_run)
 

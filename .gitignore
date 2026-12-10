@@ -12,6 +12,7 @@ venv/
 out/
 uploads/
 data/dse/.cache/
+data/dse/news/
 *.xlsx~
 .DS_Store
 Thumbs.db
