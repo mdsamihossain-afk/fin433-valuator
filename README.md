@@ -48,6 +48,10 @@ python -m fin433_valuator validate --uploads fixtures/square
 # run → JSON snapshot + Excel
 python -m fin433_valuator run --uploads fixtures/square --out out --check-targets
 
+# decision-grade trial table (offline fixtures; ACMELAB skipped if missing)
+python -m fin433_valuator trial
+python -m fin433_valuator trial --include-demo
+
 # US workflow bootstrap from Yahoo + SEC (with demo fallback if fetch fails)
 python -m fin433_valuator fetch-us --ticker AAPL --dir fixtures/us_aapl
 python -m fin433_valuator validate --uploads fixtures/us_aapl

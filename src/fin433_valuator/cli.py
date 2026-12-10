@@ -1,4 +1,4 @@
-"""CLI: init / validate / run / agent for FIN433 valuation packs."""
+"""CLI: init / validate / run / trial / agent for FIN433 valuation packs."""
 
 from __future__ import annotations
 
@@ -7,6 +7,7 @@ import json
 import shutil
 import sys
 from pathlib import Path
+from typing import Any
 
 from fin433_valuator import __version__
 from fin433_valuator.agents.host import (
@@ -25,6 +26,11 @@ from fin433_valuator.peer_diff import compute_peer_decision_diff, enrich_peers_f
 from fin433_valuator.us_workflow import build_us_fixture
 from fin433_valuator.validate import validate_pack
 
+# Core decision-grade trial packs. ACMELAB is included only when a real fixture
+# directory exists (never invented). us_demo is opt-in via --include-demo.
+TRIAL_CORE_FIXTURES = ("square", "ACMELAB", "us_aapl")
+TRIAL_OPTIONAL_DEMO = "us_demo"
+
 
 def _package_root() -> Path:
     return Path(__file__).resolve().parents[2]
@@ -36,6 +42,173 @@ def _fixtures_square() -> Path:
 
 def _fixtures_us_demo() -> Path:
     return _package_root() / "fixtures" / "us_demo"
+
+
+def _fixtures_root() -> Path:
+    return _package_root() / "fixtures"
+
+
+def resolve_fixture_dir(fixtures_root: Path, name: str) -> Path | None:
+    """Return an existing fixture directory matching name (case-insensitive)."""
+    direct = fixtures_root / name
+    if direct.is_dir() and (direct / "manifest.json").is_file():
+        return direct
+    wanted = name.casefold()
+    if not fixtures_root.is_dir():
+        return None
+    for child in sorted(fixtures_root.iterdir()):
+        if child.is_dir() and child.name.casefold() == wanted and (child / "manifest.json").is_file():
+            return child
+    return None
+
+
+def trial_fixture_names(*, include_demo: bool = False) -> list[str]:
+    names = list(TRIAL_CORE_FIXTURES)
+    if include_demo:
+        names.append(TRIAL_OPTIONAL_DEMO)
+    return names
+
+
+def run_one_trial(uploads: Path) -> dict[str, Any]:
+    """
+    Run validate + valuation for one upload pack (offline fixtures only).
+
+    Fail-closed: validation errors and engine exceptions surface as status=error
+    without inventing market data or bypassing standards gates.
+    """
+    pack = load_upload_pack(uploads)
+    result = validate_pack(pack)
+    if result.errors:
+        return {
+            "status": "error",
+            "decision_grade": None,
+            "confidence": None,
+            "method_score": None,
+            "failing_checks": [],
+            "blockers": [],
+            "error": "; ".join(result.errors),
+        }
+
+    snapshot = run_valuation(pack, warnings=result.warnings)
+    standards = snapshot.get("standards") or {}
+    checks = standards.get("checks") or []
+    failing = [str(c.get("name")) for c in checks if isinstance(c, dict) and not c.get("passed")]
+    mq = standards.get("method_quality") or {}
+    score = mq.get("score")
+    return {
+        "status": "ok",
+        "decision_grade": standards.get("decision_grade"),
+        "confidence": standards.get("confidence_label"),
+        "method_score": None if score is None else float(score),
+        "failing_checks": failing,
+        "blockers": list(standards.get("unresolved_blockers") or []),
+        "error": None,
+    }
+
+
+def collect_trial_rows(
+    fixtures_root: Path,
+    names: list[str],
+) -> list[dict[str, Any]]:
+    rows: list[dict[str, Any]] = []
+    for name in names:
+        path = resolve_fixture_dir(fixtures_root, name)
+        if path is None:
+            rows.append(
+                {
+                    "fixture": name,
+                    "path": None,
+                    "status": "skipped",
+                    "decision_grade": None,
+                    "confidence": None,
+                    "method_score": None,
+                    "failing_checks": [],
+                    "blockers": [],
+                    "error": "fixture not present (not invented)",
+                }
+            )
+            continue
+        try:
+            outcome = run_one_trial(path)
+        except (OSError, ValueError, FileNotFoundError, KeyError, TypeError) as exc:
+            outcome = {
+                "status": "error",
+                "decision_grade": None,
+                "confidence": None,
+                "method_score": None,
+                "failing_checks": [],
+                "blockers": [],
+                "error": str(exc),
+            }
+        rows.append({"fixture": name, "path": str(path), **outcome})
+    return rows
+
+
+def format_trial_table(rows: list[dict[str, Any]]) -> str:
+    headers = (
+        "fixture",
+        "decision_grade",
+        "confidence",
+        "method_score",
+        "failing_checks",
+        "blockers",
+    )
+    display: list[tuple[str, ...]] = []
+    for row in rows:
+        if row.get("status") == "skipped":
+            display.append(
+                (
+                    str(row["fixture"]),
+                    "n/a",
+                    "n/a",
+                    "n/a",
+                    "(skipped)",
+                    str(row.get("error") or "missing"),
+                )
+            )
+            continue
+        if row.get("status") == "error":
+            display.append(
+                (
+                    str(row["fixture"]),
+                    "error",
+                    "error",
+                    "n/a",
+                    str(row.get("error") or "failed"),
+                    "-",
+                )
+            )
+            continue
+        failing = ",".join(row.get("failing_checks") or []) or "-"
+        blockers = ",".join(row.get("blockers") or []) or "-"
+        score = row.get("method_score")
+        score_s = "n/a" if score is None else f"{float(score):.1f}"
+        dg = row.get("decision_grade")
+        display.append(
+            (
+                str(row["fixture"]),
+                "True" if dg is True else "False" if dg is False else "n/a",
+                str(row.get("confidence") or "n/a"),
+                score_s,
+                failing,
+                blockers,
+            )
+        )
+
+    widths = [len(h) for h in headers]
+    for cells in display:
+        for i, cell in enumerate(cells):
+            widths[i] = max(widths[i], len(cell))
+
+    def fmt(cells: tuple[str, ...] | list[str]) -> str:
+        return " | ".join(str(c).ljust(widths[i]) for i, c in enumerate(cells))
+
+    lines = [
+        fmt(headers),
+        "-+-".join("-" * w for w in widths),
+        *[fmt(cells) for cells in display],
+    ]
+    return "\n".join(lines)
 
 
 def cmd_init(args: argparse.Namespace) -> int:
@@ -176,6 +349,49 @@ def cmd_validate(args: argparse.Namespace) -> int:
     print(f"  upload_hash={pack.upload_hash}")
     if result.warnings:
         print(f"  warnings={len(result.warnings)}")
+    return 0
+
+
+def cmd_trial(args: argparse.Namespace) -> int:
+    """Run decision-grade / valuation trial across known offline fixtures."""
+    fixtures_root = Path(args.fixtures_dir) if args.fixtures_dir else _fixtures_root()
+    names = trial_fixture_names(include_demo=bool(args.include_demo))
+    if args.only:
+        requested = [x.strip() for x in str(args.only).split(",") if x.strip()]
+        if not requested:
+            print("error: --only must list at least one fixture name", file=sys.stderr)
+            return 1
+        names = requested
+
+    print("DECISION-GRADE TRIAL")
+    print(f"  fixtures_dir={fixtures_root}")
+    print(f"  packs={','.join(names)}")
+    print("  note=offline fixtures only; missing packs are skipped (no invented market data)")
+    print()
+
+    rows = collect_trial_rows(fixtures_root, names)
+    print(format_trial_table(rows))
+    print()
+
+    ran = [r for r in rows if r.get("status") == "ok"]
+    skipped = [r for r in rows if r.get("status") == "skipped"]
+    errored = [r for r in rows if r.get("status") == "error"]
+    print(f"SUMMARY ran={len(ran)} skipped={len(skipped)} errors={len(errored)}")
+    for r in skipped:
+        print(f"  skip {r['fixture']}: {r.get('error')}")
+    for r in errored:
+        print(f"  error {r['fixture']}: {r.get('error')}", file=sys.stderr)
+
+    # Required core packs when present under default names must evaluate.
+    # ACMELAB / us_demo may be absent. Fail the command only on hard errors.
+    if errored:
+        return 1
+    if not ran and not skipped:
+        print("error: no fixtures evaluated", file=sys.stderr)
+        return 1
+    # If user asked for a specific pack that is missing (via --only), treat as error.
+    if args.only and skipped:
+        return 1
     return 0
 
 
@@ -395,7 +611,10 @@ def cmd_agent_reject(args: argparse.Namespace) -> int:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="fin433-valuator",
-        description="DSE-first FIN433 valuation CLI, Excel exporter, and DSE market-data collector",
+        description=(
+            "DSE-first FIN433 valuation CLI, Excel exporter, "
+            "decision-grade trial, and DSE market-data collector"
+        ),
     )
     parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -512,6 +731,30 @@ def build_parser() -> argparse.ArgumentParser:
         help="Directory containing manifest.json + upload files",
     )
     p_val.set_defaults(func=cmd_validate)
+
+    p_trial = sub.add_parser(
+        "trial",
+        help=(
+            "Run decision-grade valuation trial on offline fixtures "
+            "(square, ACMELAB if present, us_aapl; us_demo optional)"
+        ),
+    )
+    p_trial.add_argument(
+        "--fixtures-dir",
+        default=None,
+        help="Fixture root directory (default: package fixtures/)",
+    )
+    p_trial.add_argument(
+        "--include-demo",
+        action="store_true",
+        help="Also evaluate fixtures/us_demo (fail-closed demo pack)",
+    )
+    p_trial.add_argument(
+        "--only",
+        default=None,
+        help="Comma-separated fixture names to evaluate (default: square,ACMELAB,us_aapl)",
+    )
+    p_trial.set_defaults(func=cmd_trial)
 
     p_run = sub.add_parser("run", help="Run valuation and export Excel + JSON snapshot")
     p_run.add_argument("--uploads", required=True, help="Upload pack directory")
