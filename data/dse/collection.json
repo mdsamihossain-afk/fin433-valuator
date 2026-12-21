@@ -1,20 +1,20 @@
 {
-  "fetched_at": "2026-12-07T06:20:18+06:00",
-  "session_day": "2026-12-07",
+  "fetched_at": "2026-12-22T01:16:58+06:00",
+  "session_day": "2026-12-22",
   "source": "https://dse.com.bd/",
   "price_probe_start": "1990-01-01",
-  "companies_listed": 685,
-  "universe_codes": 685,
-  "live_board": 629,
-  "selected_this_run": 685,
-  "on_live_board": 629,
+  "companies_listed": 683,
+  "universe_codes": 683,
+  "live_board": 628,
+  "selected_this_run": 683,
+  "on_live_board": 628,
   "asset_types": {
     "CB": 16,
     "DB": 8,
     "EQ": 360,
-    "GOVDBT": 210,
+    "GOVDBT": 209,
     "MF": 35,
-    "unknown": 56
+    "unknown": 55
   },
   "sectors": {
     "Bank": 36,
@@ -34,29 +34,26 @@
     "PaperPrint": 6,
     "PharmaChem": 34,
     "ServRealEst": 4,
-    "TBond": 210,
+    "TBond": 209,
     "Tannery": 6,
     "Telecom": 3,
     "Textile": 58,
     "TravelLeisur": 5,
-    "unknown": 56
+    "unknown": 55
   },
   "prices": {
-    "symbols_with_rows": 685,
-    "rows": 1632823,
+    "symbols_with_rows": 683,
+    "symbols_empty": 0,
+    "rows": 1639108,
     "earliest": "1999-01-03",
-    "latest": "2026-12-06",
-    "median_symbol_start": "2019-01-17",
-    "equity_median_start": "2007-09-24",
-    "symbols_starting_on_1999_01_03": 36,
-    "symbols_before_dse_archive": 424,
-    "amarstock_sessions": 6765,
-    "amarstock_failed_days": 0,
-    "source_note": "Sessions before 2024-12-08 are unadjusted Amarstock EOD. From 2024-12-08 they are the official dse.com.bd day-end archive."
+    "latest": "2026-12-21",
+    "median_symbol_start": "2018-11-12",
+    "symbols_starting_on_earliest": 36,
+    "failed": 0
   },
   "fundamentals": {
     "symbols": 419,
-    "failed": 6,
+    "failed": 0,
     "with_annual_financials": 397,
     "with_dividends": 397,
     "with_eps": 387,
@@ -65,43 +62,11 @@
     "annual_year_max": 2026,
     "median_annual_rows": 8
   },
-  "failures": [
-    {
-      "code": "ATCSLGF",
-      "stage": "fundamentals",
-      "error": "Company record not found in page for ATCSLGF"
-    },
-    {
-      "code": "BNICL",
-      "stage": "fundamentals",
-      "error": "Company record not found in page for BNICL"
-    },
-    {
-      "code": "PAPERPROC",
-      "stage": "fundamentals",
-      "error": "Company record not found in page for PAPERPROC"
-    },
-    {
-      "code": "SALVOCHEM",
-      "stage": "fundamentals",
-      "error": "Company record not found in page for SALVOCHEM"
-    },
-    {
-      "code": "SEMLLECMF",
-      "stage": "fundamentals",
-      "error": "Company record not found in page for SEMLLECMF"
-    },
-    {
-      "code": "SLIPLC",
-      "stage": "fundamentals",
-      "error": "Company record not found in page for SLIPLC"
-    }
-  ],
+  "failures": [],
   "notes": [
     "Prices come from the dse.com.bd day-end archive. A wide lookback is requested; the archive itself currently starts on 2024-12-08.",
     "old.dsebd.org exposes the same archive window (date picker minimum 2024-12-07) and was not used as a second source.",
     "Fundamentals are the company-page figures (capital, EPS, NAV, P/E, dividends, annual profit). They are not full financial statements.",
-    "This dataset does not run a valuation.",
-    "Older sessions (1999-01-03 through 2024-12-05) come from Amarstock's public unadjusted EOD file. The file has no rows before 1999-01-03."
+    "This dataset does not run a valuation."
   ]
 }
