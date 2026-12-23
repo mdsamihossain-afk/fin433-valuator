@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-22T23:02:16+06:00",
-  "session_day": "2026-12-22",
+  "fetched_at": "2026-12-23T22:47:49+06:00",
+  "session_day": "2026-12-23",
   "source": "https://dse.com.bd/",
   "price_probe_start": "1990-01-01",
   "companies_listed": 683,
@@ -44,9 +44,9 @@
   "prices": {
     "symbols_with_rows": 683,
     "symbols_empty": 0,
-    "rows": 1639736,
+    "rows": 1640364,
     "earliest": "1999-01-03",
-    "latest": "2026-12-22",
+    "latest": "2026-12-23",
     "median_symbol_start": "2018-11-12",
     "symbols_starting_on_earliest": 36,
     "failed": 0
